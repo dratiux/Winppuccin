@@ -1,27 +1,38 @@
-<h3 align="center">
-	<img src="https://github.com/dratiux/Winppuccin/blob/main/assets/logos/winppuccin.png" width="100" alt="Winppuccin Logo"/><br/>
-	<img src="https://github.com/dratiux/Winppuccin/blob/main/assets/logos/winppuccin.png" height="30" width="0px"/>
-	Winppuccin
-	<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/misc/transparent.png" height="30" width="0px"/>
-</h3>
+<div align="center">
+
+<a href="https://github.com/dratiux/Winppuccin">
+  <img src="https://github.com/dratiux/Winppuccin/blob/main/assets/logos/winppuccin.png?raw=true" width="120" alt="Winppuccin" />
+</a>
+
+<p>&nbsp;</p>
+
+**Winppuccin — Catppuccin-Inspired Themes for Windows**
+
+[![OS](https://img.shields.io/badge/OS-Windows_10_%2F_11-1A2332?style=flat&logo=windows&logoColor=0078D6)](https://github.com/dratiux/Winppuccin)
+[![Palette](https://img.shields.io/badge/Palette-Catppuccin_Macchiato-1A2332?style=flat&logo=catppuccin&logoColor=CBA6F7)](https://github.com/catppuccin/catppuccin)
+[![License](https://img.shields.io/badge/License-MIT-1A2332?style=flat)](https://github.com/dratiux/Winppuccin/blob/main/LICENSE)
+
+[Repository](https://github.com/dratiux/Winppuccin) · [Setup](#setup) · [Wallpapers](#wallpapers)
+
+<p>&nbsp;</p>
+
+<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/palette/macchiato.png" width="400" alt="Catppuccin Macchiato Palette" />
+
+</div>
+
+---
+
+## Overview
+
+Winppuccin is a Windows customization project inspired by the [Catppuccin](https://github.com/catppuccin/) color palette, focused on delivering a cozy, elegant, and visually consistent desktop experience.
 
 <p align="center">
-    Winppuccin — <a href="https://github.com/catppuccin/">Catppuccin</a>-inspired themes for Windows, crafted for a cozy and consistent desktop experience.
+  <img src="https://github.com/dratiux/Winppuccin/blob/main/assets/banners/banner-01.webp?raw=true" width="800" alt="Winppuccin Preview" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/palette/macchiato.png" width="400" />
-</p>
+## Supported Software
 
-## About
-> _Winppuccin is a Windows customization project inspired by the <a href="https://github.com/catppuccin/">Catppuccin</a> color palette, focused on delivering a cozy, elegant, and visually consistent desktop experience._
-
-<p align="center">
-  <img src="https://github.com/dratiux/Winppuccin/blob/main/assets/banners/banner-01.webp" width="auto" />
-</p>
-
-## Softwares
-> _A curated list of Windows applications and tools themed or configured to match the Catppuccin aesthetic, ensuring visual harmony across your workflow._
+A curated list of Windows applications and tools themed or configured to match the Catppuccin aesthetic, ensuring visual harmony across your workflow:
 
 - **SecureUxTheme** — Enables custom Windows themes
 - **ExplorerBlurMica** — Mica and blur effects for File Explorer
@@ -35,7 +46,8 @@
 - **Flow Launcher** — Fast and minimal application launcher
 
 ## Setup
-> _Step-by-step guides and configuration files to help you apply Winppuccin themes easily and achieve a clean, unified Windows setup._
+
+Step-by-step guides and configuration files to help you apply Winppuccin themes easily and achieve a clean, unified Windows setup.
 
 <details>
 <summary><strong>SecureUxTheme</strong></summary>
@@ -239,10 +251,11 @@ For a personalized Catppuccin start page:
 </details>
 
 ## Wallpapers
-> _A collection of carefully selected wallpapers designed to complement the Catppuccin color palette and complete the Winppuccin desktop look._
+
+A collection of carefully selected wallpapers designed to complement the Catppuccin color palette and complete the Winppuccin desktop look.
 
 <p align="center">
-  <img src="https://github.com/dratiux/Winppuccin/blob/main/assets/banners/banner-02.webp" width="auto" />
+  <img src="https://github.com/dratiux/Winppuccin/blob/main/assets/banners/banner-02.webp?raw=true" width="800" alt="Winppuccin Wallpapers" />
 </p>
 
 ### Download
