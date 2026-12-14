@@ -1,0 +1,446 @@
+{
+  "schemaVersion": 1,
+  "baselineCommit": "8cedf6054e0d1b77d27571a9819fc35624c9662a",
+  "exclusions": [
+    "provenance/registry.json",
+    "provenance/inventory.json",
+    "tools/validate_provenance.py",
+    ".github/workflows/validate.yml",
+    "NOTICE.md"
+  ],
+  "evidence": [
+    {"refId": "EV-DEC-D0", "evidenceKind": "owner-decision", "locator": "D0: link-first; Hold = retain in tree, exclude future distribution, no promotion", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-DEC-D1", "evidenceKind": "owner-decision", "locator": "D1: owner-created designs and screenshot captures; Settings.json personal configuration only", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-DEC-D2", "evidenceKind": "owner-decision", "locator": "D2: shellstyle.dll Hold, exclude future distribution", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-DEC-D3", "evidenceKind": "owner-decision", "locator": "D3: cat wallpapers pinned upstream link, exclude local copies from future distribution, no creator message", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-DEC-D4", "evidenceKind": "owner-decision", "locator": "D4: gradient wallpapers Hold, exclude future distribution", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-DEC-D5", "evidenceKind": "owner-decision", "locator": "D5: Qogir local files Hold; upstream candidate reference temporary and name-only, trigger unset", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-DEC-D6", "evidenceKind": "owner-decision", "locator": "D6: Capitaine local Windows files Hold; base project only; no URL or pin asserted", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-DEC-D7", "evidenceKind": "owner-decision", "locator": "D7: Rainmeter package Hold, exclude future distribution", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-DEC-D8A", "evidenceKind": "owner-decision", "locator": "D8a: Stylus local export Hold, no refresh", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-DEC-D8B", "evidenceKind": "owner-decision", "locator": "D8b: Catppuccin palette pinned upstream link with attribution, no vendoring", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-DEC-D9", "evidenceKind": "owner-decision", "locator": "D9: Catppuccin logo Credits-only display, local Hold, never identity mark", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-DEC-D10", "evidenceKind": "owner-decision", "locator": "D10: Architecture B approved; root LICENSE unchanged and deferred", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-AUTH-OWNER", "evidenceKind": "authorship-attestation", "locator": "D1: owner personally created the listed banners, Winppuccin logo and Orb PNG, .af files, line.svg, and made the screenshot captures", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-AUTH-TEXT", "evidenceKind": "authorship-attestation", "locator": "D1/NOTICE: owner personally authored original passages in README.md and .github/FUNDING.yml (excluding quoted, copied, adapted, template — including the template comment at .github/FUNDING.yml:1 — and third-party passages) and the LICENSE holder line only", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-AUTH-PERSONAL", "evidenceKind": "authorship-attestation", "locator": "D1: Settings.json is owner-supplied personal configuration only, not authored design", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-AUTH-NOMOD", "evidenceKind": "authorship-attestation", "locator": "D8a: owner states no personal modifications were made to the Stylus export (informational only; not an authorship or origin claim)", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-LIC-PROJECT", "evidenceKind": "licence-text", "locator": "LICENSE (root MIT text) as scoped for owner-created material by NOTICE.md", "pinnedCommit": null, "holderString": "Copyright (c) 2026 Abdullah Khaled", "scopedArtefact": null, "observation": null},
+    {"refId": "EV-LIC-PALETTE", "evidenceKind": "licence-text", "locator": "catppuccin/catppuccin LICENSE at pinned commit d09787dd98ca6fba08af5ef2ae94a7e09f17daca (identifies upstream licence terms; coverage of the palette PNG file is not claimed)", "pinnedCommit": "d09787dd98ca6fba08af5ef2ae94a7e09f17daca", "holderString": "Copyright (c) 2021 Catppuccin", "scopedArtefact": null, "observation": null},
+    {"refId": "EV-LIC-DAYLIN", "evidenceKind": "licence-text", "locator": "daylinmorgan/assets MIT licence (repo-level; coverage of generated wallpaper output unresolved)", "pinnedCommit": "c02dd7f8adfa6ddfb826dfc7af9756cc91023906", "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-LIC-CCBYNC", "evidenceKind": "licence-text", "locator": "CC BY-NC-SA licence terms for the embedded RainRGB4 component", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-PERM-OWNER-DESIGNS", "evidenceKind": "permission-evidence", "locator": "Owner-created application of the listed design files under the project MIT scope in NOTICE.md", "pinnedCommit": null, "holderString": null, "scopedArtefact": "cd6ad58cf42a36b56c6d17bf71b17e17a7396509dc076c1e4d6ee333b3cc02ee", "observation": null},
+    {"refId": "EV-PERM-CAPTURES", "evidenceKind": "permission-evidence", "locator": "Owner-made screenshot captures only; depicted third-party content not cleared (NOTICE.md)", "pinnedCommit": null, "holderString": null, "scopedArtefact": "6f59219e23e77852364882472536b2148f2449f1a0b0417b1a64307cbd1bb2a6", "observation": null},
+    {"refId": "EV-PERM-RAINRGB4", "evidenceKind": "permission-evidence", "locator": "CC BY-NC-SA restriction recorded for the embedded RainRGB4 component", "pinnedCommit": null, "holderString": null, "scopedArtefact": "c1822ef3db8d7b5de42f56dc954fd5e85c8c80244f77e4bcaf82106e0f5dccec", "observation": null},
+    {"refId": "EV-ATTR-PALETTE", "evidenceKind": "attribution-text", "locator": "catppuccin/catppuccin README footer at pinned commit d09787dd98ca6fba08af5ef2ae94a7e09f17daca (holder discrepancy unresolved, not harmonised)", "pinnedCommit": null, "holderString": "Copyright © 2021-present Catppuccin Org", "scopedArtefact": null, "observation": null},
+    {"refId": "EV-ATTR-D9", "evidenceKind": "attribution-text", "locator": "D9 Credits disclaimer in README.md", "pinnedCommit": null, "holderString": "Catppuccin marks belong to the Catppuccin project. Winppuccin is unofficial and not affiliated.", "scopedArtefact": null, "observation": null},
+    {"refId": "EV-UP-PALETTE", "evidenceKind": "upstream-source", "locator": "https://github.com/catppuccin/catppuccin @ d09787dd98ca6fba08af5ef2ae94a7e09f17daca", "pinnedCommit": "d09787dd98ca6fba08af5ef2ae94a7e09f17daca", "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-UP-DAYLIN", "evidenceKind": "upstream-source", "locator": "https://github.com/daylinmorgan/assets @ c02dd7f8adfa6ddfb826dfc7af9756cc91023906", "pinnedCommit": "c02dd7f8adfa6ddfb826dfc7af9756cc91023906", "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-UP-QOGIR", "evidenceKind": "upstream-source", "locator": "TeddyBearKilla upstream Qogir cursors (name-only, unconfirmed; no URL or pin asserted)", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-UP-CAPITAINE", "evidenceKind": "upstream-source", "locator": "Keefer Rourke Capitaine cursor base artwork (base project only; no URL or pin asserted)", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-UP-LOGO", "evidenceKind": "upstream-source", "locator": "Catppuccin logo upstream mark (Credits display only, D9)", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-UP-RAINRGB4", "evidenceKind": "upstream-source", "locator": "RainRGB4 embedded component upstream identity", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": null},
+    {"refId": "EV-INSP-GITATTR", "evidenceKind": "file-inspection", "locator": "inspected .gitattributes", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": ".gitattributes"}},
+    {"refId": "EV-INSP-LOGO", "evidenceKind": "file-inspection", "locator": "inspected assets/logos/catppuccin.png", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "assets/logos/catppuccin.png"}},
+    {"refId": "EV-INSP-CATBYTE", "evidenceKind": "file-inspection", "locator": "byte-identity comparison against daylinmorgan/assets pinned commit", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "byte-identical-to", "value": "c02dd7f8adfa6ddfb826dfc7af9756cc91023906", "artefact": "wallpapers/cat/"}},
+    {"refId": "EV-INSP-THEME-FRAPPE", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin - Frappe.theme", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin - Frappe.theme"}},
+    {"refId": "EV-INSP-THEME-FRAPPE-NA", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin - Frappe NA.theme", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin - Frappe NA.theme"}},
+    {"refId": "EV-INSP-THEME-FRAPPE-NIGHT", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin - Frappe Night.theme", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin - Frappe Night.theme"}},
+    {"refId": "EV-INSP-THEME-FRAPPE-NIGHT-NA", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin - Frappe Night NA.theme", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin - Frappe Night NA.theme"}},
+    {"refId": "EV-INSP-THEME-LATTE", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin - Latte.theme", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin - Latte.theme"}},
+    {"refId": "EV-INSP-THEME-LATTE-NA", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin - Latte NA.theme", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin - Latte NA.theme"}},
+    {"refId": "EV-INSP-THEME-MACCHIATO", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin - Macchiato.theme", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin - Macchiato.theme"}},
+    {"refId": "EV-INSP-THEME-MACCHIATO-NA", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin - Macchiato NA.theme", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin - Macchiato NA.theme"}},
+    {"refId": "EV-INSP-THEME-MACCHIATO-NIGHT", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin - Macchiato Night.theme", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin - Macchiato Night.theme"}},
+    {"refId": "EV-INSP-THEME-MACCHIATO-NIGHT-NA", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin - Macchiato Night NA.theme", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin - Macchiato Night NA.theme"}},
+    {"refId": "EV-INSP-THEME-MOCHA", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin - Mocha.theme", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin - Mocha.theme"}},
+    {"refId": "EV-INSP-THEME-MOCHA-NA", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin - Mocha NA.theme", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin - Mocha NA.theme"}},
+    {"refId": "EV-INSP-THEME-MOCHA-NIGHT", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin - Mocha Night.theme", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin - Mocha Night.theme"}},
+    {"refId": "EV-INSP-THEME-MOCHA-NIGHT-NA", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin - Mocha Night NA.theme", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin - Mocha Night NA.theme"}},
+    {"refId": "EV-INSP-PAY-ICONS", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin/Icons/", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin/Icons/"}},
+    {"refId": "EV-INSP-PAY-PREVIEWS", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin/Previews/", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin/Previews/"}},
+    {"refId": "EV-INSP-PAY-WALLPAPERS", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin/Wallpapers/", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin/Wallpapers/"}},
+    {"refId": "EV-INSP-MS-FRAPPE", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin/Catppuccin - Frappe.msstyles", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin/Catppuccin - Frappe.msstyles"}},
+    {"refId": "EV-INSP-MS-FRAPPE-NA", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin/Catppuccin - Frappe NA.msstyles", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin/Catppuccin - Frappe NA.msstyles"}},
+    {"refId": "EV-INSP-MS-FRAPPE-NIGHT", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin/Catppuccin - Frappe Night.msstyles", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin/Catppuccin - Frappe Night.msstyles"}},
+    {"refId": "EV-INSP-MS-FRAPPE-NIGHT-NA", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin/Catppuccin - Frappe Night NA.msstyles", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin/Catppuccin - Frappe Night NA.msstyles"}},
+    {"refId": "EV-INSP-MS-LATTE", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin/Catppuccin - Latte.msstyles", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin/Catppuccin - Latte.msstyles"}},
+    {"refId": "EV-INSP-MS-LATTE-NA", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin/Catppuccin - Latte NA.msstyles", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin/Catppuccin - Latte NA.msstyles"}},
+    {"refId": "EV-INSP-MS-MACCHIATO", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin/Catppuccin - Macchiato.msstyles", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin/Catppuccin - Macchiato.msstyles"}},
+    {"refId": "EV-INSP-MS-MACCHIATO-NA", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin/Catppuccin - Macchiato NA.msstyles", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin/Catppuccin - Macchiato NA.msstyles"}},
+    {"refId": "EV-INSP-MS-MACCHIATO-NIGHT", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin/Catppuccin - Macchiato Night.msstyles", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin/Catppuccin - Macchiato Night.msstyles"}},
+    {"refId": "EV-INSP-MS-MACCHIATO-NIGHT-NA", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin/Catppuccin - Macchiato Night NA.msstyles", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin/Catppuccin - Macchiato Night NA.msstyles"}},
+    {"refId": "EV-INSP-MS-MOCHA", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin/Catppuccin - Mocha.msstyles", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin/Catppuccin - Mocha.msstyles"}},
+    {"refId": "EV-INSP-MS-MOCHA-NA", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin/Catppuccin - Mocha NA.msstyles", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin/Catppuccin - Mocha NA.msstyles"}},
+    {"refId": "EV-INSP-MS-MOCHA-NIGHT", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin/Catppuccin - Mocha Night.msstyles", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin/Catppuccin - Mocha Night.msstyles"}},
+    {"refId": "EV-INSP-MS-MOCHA-NIGHT-NA", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin/Catppuccin - Mocha Night NA.msstyles", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin/Catppuccin - Mocha Night NA.msstyles"}},
+    {"refId": "EV-INSP-SHELLSTYLE", "evidenceKind": "file-inspection", "locator": "inspected themes/Catppuccin/Shell/NormalColor/shellstyle.dll", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "themes/Catppuccin/Shell/NormalColor/shellstyle.dll"}},
+    {"refId": "EV-INSP-SAB", "evidenceKind": "file-inspection", "locator": "inspected startisback/Styles/", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "startisback/Styles/"}},
+    {"refId": "EV-INSP-ORB-DARK", "evidenceKind": "file-inspection", "locator": "inspected startisback/Orbs/Catppuccin Dark mode.svg", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "startisback/Orbs/Catppuccin Dark mode.svg"}},
+    {"refId": "EV-INSP-ORB-LIGHT", "evidenceKind": "file-inspection", "locator": "inspected startisback/Orbs/Catppuccin Light mode.svg", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "startisback/Orbs/Catppuccin Light mode.svg"}},
+    {"refId": "EV-INSP-QOGIR-BLUE", "evidenceKind": "file-inspection", "locator": "inspected cursors/qogir-catppuccin-blue/", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "cursors/qogir-catppuccin-blue/"}},
+    {"refId": "EV-INSP-QOGIR-FLAMINGO", "evidenceKind": "file-inspection", "locator": "inspected cursors/qogir-catppuccin-flamingo/", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "cursors/qogir-catppuccin-flamingo/"}},
+    {"refId": "EV-INSP-QOGIR-GREEN", "evidenceKind": "file-inspection", "locator": "inspected cursors/qogir-catppuccin-green/", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "cursors/qogir-catppuccin-green/"}},
+    {"refId": "EV-INSP-QOGIR-MACCHIATO", "evidenceKind": "file-inspection", "locator": "inspected cursors/qogir-catppuccin-macchiato/", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "cursors/qogir-catppuccin-macchiato/"}},
+    {"refId": "EV-INSP-QOGIR-MAROON", "evidenceKind": "file-inspection", "locator": "inspected cursors/qogir-catppuccin-maroon/", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "cursors/qogir-catppuccin-maroon/"}},
+    {"refId": "EV-INSP-QOGIR-MAUVE", "evidenceKind": "file-inspection", "locator": "inspected cursors/qogir-catppuccin-mauve/", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "cursors/qogir-catppuccin-mauve/"}},
+    {"refId": "EV-INSP-QOGIR-PEACH", "evidenceKind": "file-inspection", "locator": "inspected cursors/qogir-catppuccin-peach/", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "cursors/qogir-catppuccin-peach/"}},
+    {"refId": "EV-INSP-QOGIR-PINK", "evidenceKind": "file-inspection", "locator": "inspected cursors/qogir-catppuccin-pink/", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "cursors/qogir-catppuccin-pink/"}},
+    {"refId": "EV-INSP-QOGIR-RED", "evidenceKind": "file-inspection", "locator": "inspected cursors/qogir-catppuccin-red/", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "cursors/qogir-catppuccin-red/"}},
+    {"refId": "EV-INSP-QOGIR-ROSEWATER", "evidenceKind": "file-inspection", "locator": "inspected cursors/qogir-catppuccin-rosewater/", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "cursors/qogir-catppuccin-rosewater/"}},
+    {"refId": "EV-INSP-QOGIR-SAPPHIRE", "evidenceKind": "file-inspection", "locator": "inspected cursors/qogir-catppuccin-sapphire/", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "cursors/qogir-catppuccin-sapphire/"}},
+    {"refId": "EV-INSP-QOGIR-SKY", "evidenceKind": "file-inspection", "locator": "inspected cursors/qogir-catppuccin-sky/", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "cursors/qogir-catppuccin-sky/"}},
+    {"refId": "EV-INSP-QOGIR-TEAL", "evidenceKind": "file-inspection", "locator": "inspected cursors/qogir-catppuccin-teal/", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "cursors/qogir-catppuccin-teal/"}},
+    {"refId": "EV-INSP-QOGIR-YELLOW", "evidenceKind": "file-inspection", "locator": "inspected cursors/qogir-catppuccin-yellow/", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "cursors/qogir-catppuccin-yellow/"}},
+    {"refId": "EV-INSP-CAP", "evidenceKind": "file-inspection", "locator": "inspected cursors/capitaine/", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "cursors/capitaine/"}},
+    {"refId": "EV-INSP-CAPWHITE", "evidenceKind": "file-inspection", "locator": "inspected cursors/capitaine-white/", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "cursors/capitaine-white/"}},
+    {"refId": "EV-INSP-GRAD", "evidenceKind": "file-inspection", "locator": "inspected wallpapers/gradients/", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "wallpapers/gradients/"}},
+    {"refId": "EV-INSP-7TSP-DARK", "evidenceKind": "file-inspection", "locator": "inspected 7tsp/7tsp Catppuccin For Dark Themes.7z", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "7tsp/7tsp Catppuccin For Dark Themes.7z"}},
+    {"refId": "EV-INSP-7TSP-LATTE", "evidenceKind": "file-inspection", "locator": "inspected 7tsp/7tsp Catppuccin Latte Icons.7z", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "7tsp/7tsp Catppuccin Latte Icons.7z"}},
+    {"refId": "EV-INSP-RAIN", "evidenceKind": "file-inspection", "locator": "inspected rainmeter/winppuccin-vis.rmskin (package licence not identified)", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "rainmeter/winppuccin-vis.rmskin"}},
+    {"refId": "EV-INSP-STYLUS", "evidenceKind": "file-inspection", "locator": "inspected stylus/import.json", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "stylus/import.json"}},
+    {"refId": "EV-INSP-DEPICTED", "evidenceKind": "file-inspection", "locator": "inspected assets/screen-shots/ (depicted third-party content layer; depicted identities not inventoried)", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "assets/screen-shots/"}},
+    {"refId": "EV-INSP-FLOWTHEME", "evidenceKind": "file-inspection", "locator": "inspected flow-launcher/Themes/Catppuccin Mocha.xaml", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "flow-launcher/Themes/Catppuccin Mocha.xaml"}},
+    {"refId": "EV-INSP-FLOWSET", "evidenceKind": "file-inspection", "locator": "inspected flow-launcher/Settings/Settings.json", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "flow-launcher/Settings/Settings.json"}},
+    {"refId": "EV-INSP-NILE", "evidenceKind": "file-inspection", "locator": "inspected nilesoft-shell/theme.nss", "pinnedCommit": null, "holderString": null, "scopedArtefact": null, "observation": {"kind": "no-licence-identified", "value": null, "artefact": "nilesoft-shell/theme.nss"}}
+  ],
+  "families": [
+    {
+      "recordId": "repo-meta", "recordKind": "family",
+      "scope": "LICENSE (owner-authored holder line only), .gitattributes (origin unknown, not claimed), .github/FUNDING.yml and README.md (owner-authored passages only, excluding quoted, copied, adapted, template — including .github/FUNDING.yml:1 — and third-party passages) at baseline",
+      "paths": ["LICENSE", ".gitattributes", ".github/FUNDING.yml", "README.md"],
+      "presenceState": "present", "retentionDecision": "none-deferred", "retentionRefId": null,
+      "bundlingDecision": "none-deferred", "bundlingRefId": null, "intendedUse": "reference-only",
+      "layerInventoryStatus": "complete",
+      "components": [
+        {"componentId": "c-readme", "layerKind": "bundled-component", "pathPattern": "README.md", "containerPathPattern": null, "memberLabel": null, "originState": "established", "originRefId": "EV-AUTH-TEXT", "licenceRefId": "EV-LIC-PROJECT", "licenceInspectionRefId": null, "permissionRefId": null, "equivalenceState": "equivalent", "permissionState": "unknown", "complianceState": "satisfied"},
+        {"componentId": "c-funding", "layerKind": "bundled-component", "pathPattern": ".github/FUNDING.yml", "containerPathPattern": null, "memberLabel": null, "originState": "established", "originRefId": "EV-AUTH-TEXT", "licenceRefId": "EV-LIC-PROJECT", "licenceInspectionRefId": null, "permissionRefId": null, "equivalenceState": "equivalent", "permissionState": "unknown", "complianceState": "satisfied"},
+        {"componentId": "c-license", "layerKind": "bundled-component", "pathPattern": "LICENSE", "containerPathPattern": null, "memberLabel": null, "originState": "established", "originRefId": "EV-AUTH-TEXT", "licenceRefId": "EV-LIC-PROJECT", "licenceInspectionRefId": null, "permissionRefId": null, "equivalenceState": "equivalent", "permissionState": "unknown", "complianceState": "satisfied"},
+        {"componentId": "c-gitattributes", "layerKind": "bundled-component", "pathPattern": ".gitattributes", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-GITATTR", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"}
+      ],
+      "operations": [], "attribution": {"statementRefId": null}, "evidenceRefs": ["EV-AUTH-TEXT", "EV-LIC-PROJECT"], "promotionHistory": [], "testOnly": false
+    },
+    {
+      "recordId": "owner-designs", "recordKind": "family",
+      "scope": "Owner-created design files only; Catppuccin palette colour values are a separate non-aggregating layer and are not claimed",
+      "paths": ["assets/banners/", "assets/logos/winppuccin.png", "assets/footers/line.svg", "startisback/Orbs/StartIsBack-Winppuccin.png", "design/banner.af", "design/StartIsBack-Winppuccin.af"],
+      "presenceState": "present", "retentionDecision": "none-deferred", "retentionRefId": null,
+      "bundlingDecision": "none-deferred", "bundlingRefId": null, "intendedUse": "reference-only",
+      "layerInventoryStatus": "complete",
+      "components": [
+        {"componentId": "c-banners", "layerKind": "bundled-component", "pathPattern": "assets/banners/", "containerPathPattern": null, "memberLabel": null, "originState": "established", "originRefId": "EV-AUTH-OWNER", "licenceRefId": "EV-LIC-PROJECT", "licenceInspectionRefId": null, "permissionRefId": "EV-PERM-OWNER-DESIGNS", "equivalenceState": "equivalent", "permissionState": "verified", "complianceState": "satisfied"},
+        {"componentId": "c-palette", "layerKind": "palette-colour", "pathPattern": "assets/banners/", "containerPathPattern": null, "memberLabel": null, "originState": "established", "originRefId": "EV-UP-PALETTE", "licenceRefId": "EV-LIC-PALETTE", "licenceInspectionRefId": null, "permissionRefId": null},
+        {"componentId": "c-line", "layerKind": "bundled-component", "pathPattern": "assets/footers/line.svg", "containerPathPattern": null, "memberLabel": null, "originState": "established", "originRefId": "EV-AUTH-OWNER", "licenceRefId": "EV-LIC-PROJECT", "licenceInspectionRefId": null, "permissionRefId": "EV-PERM-OWNER-DESIGNS", "equivalenceState": "equivalent", "permissionState": "verified", "complianceState": "satisfied"},
+        {"componentId": "c-logo", "layerKind": "bundled-component", "pathPattern": "assets/logos/winppuccin.png", "containerPathPattern": null, "memberLabel": null, "originState": "established", "originRefId": "EV-AUTH-OWNER", "licenceRefId": "EV-LIC-PROJECT", "licenceInspectionRefId": null, "permissionRefId": "EV-PERM-OWNER-DESIGNS", "equivalenceState": "equivalent", "permissionState": "verified", "complianceState": "satisfied"},
+        {"componentId": "c-orb", "layerKind": "bundled-component", "pathPattern": "startisback/Orbs/StartIsBack-Winppuccin.png", "containerPathPattern": null, "memberLabel": null, "originState": "established", "originRefId": "EV-AUTH-OWNER", "licenceRefId": "EV-LIC-PROJECT", "licenceInspectionRefId": null, "permissionRefId": "EV-PERM-OWNER-DESIGNS", "equivalenceState": "equivalent", "permissionState": "verified", "complianceState": "satisfied"},
+        {"componentId": "c-banner-af", "layerKind": "bundled-component", "pathPattern": "design/banner.af", "containerPathPattern": null, "memberLabel": null, "originState": "established", "originRefId": "EV-AUTH-OWNER", "licenceRefId": "EV-LIC-PROJECT", "licenceInspectionRefId": null, "permissionRefId": "EV-PERM-OWNER-DESIGNS", "equivalenceState": "equivalent", "permissionState": "verified", "complianceState": "satisfied"},
+        {"componentId": "c-start-af", "layerKind": "bundled-component", "pathPattern": "design/StartIsBack-Winppuccin.af", "containerPathPattern": null, "memberLabel": null, "originState": "established", "originRefId": "EV-AUTH-OWNER", "licenceRefId": "EV-LIC-PROJECT", "licenceInspectionRefId": null, "permissionRefId": "EV-PERM-OWNER-DESIGNS", "equivalenceState": "equivalent", "permissionState": "verified", "complianceState": "satisfied"}
+      ],
+      "operations": [], "attribution": {"statementRefId": null}, "evidenceRefs": ["EV-AUTH-OWNER", "EV-LIC-PROJECT", "EV-PERM-OWNER-DESIGNS", "EV-LIC-PALETTE"], "promotionHistory": [], "testOnly": false
+    },
+    {
+      "recordId": "screenshots", "recordKind": "family",
+      "scope": "Screenshot captures only (making of each capture); depicted third-party content is not claimed, not covered, and not cleared, and is inventoried separately as component c-depicted-content (individual depicted identities not inventoried)",
+      "paths": ["assets/screen-shots/"],
+      "presenceState": "present", "retentionDecision": "none-deferred", "retentionRefId": null,
+      "bundlingDecision": "none-deferred", "bundlingRefId": null, "intendedUse": "reference-only",
+      "layerInventoryStatus": "incomplete",
+      "components": [
+        {"componentId": "c-captures", "layerKind": "bundled-component", "pathPattern": "assets/screen-shots/", "containerPathPattern": null, "memberLabel": null, "originState": "established", "originRefId": "EV-AUTH-OWNER", "licenceRefId": "EV-LIC-PROJECT", "licenceInspectionRefId": null, "permissionRefId": "EV-PERM-CAPTURES", "equivalenceState": "equivalent", "permissionState": "verified", "complianceState": "satisfied"},
+        {"componentId": "c-depicted-content", "layerKind": "bundled-component", "pathPattern": "assets/screen-shots/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-DEPICTED", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"}
+      ],
+      "operations": [], "attribution": {"statementRefId": null}, "evidenceRefs": ["EV-AUTH-OWNER", "EV-LIC-PROJECT", "EV-PERM-CAPTURES", "EV-INSP-DEPICTED"], "promotionHistory": [], "testOnly": false
+    },
+    {
+      "recordId": "catppuccin-logo", "recordKind": "family",
+      "scope": "assets/logos/catppuccin.png Credits-only display under the D9 disclaimer; never an identity mark",
+      "paths": ["assets/logos/catppuccin.png"],
+      "presenceState": "present", "retentionDecision": "retain", "retentionRefId": "EV-DEC-D9",
+      "bundlingDecision": "credits-only", "bundlingRefId": "EV-DEC-D9", "intendedUse": "credits-display",
+      "layerInventoryStatus": "complete",
+      "components": [
+        {"componentId": "c-logo", "layerKind": "bundled-component", "pathPattern": "assets/logos/catppuccin.png", "containerPathPattern": null, "memberLabel": null, "originState": "established", "originRefId": "EV-UP-LOGO", "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-LOGO", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"}
+      ],
+      "operations": [
+        {"operationKind": "credits-display", "authorizationState": "deferred", "artefactHashOrPin": "0080a4bbbb3e4514142acfb133b11dadfb20b8f20be2cc49af9aaf67626e44b3", "approver": null, "date": null, "refId": "EV-DEC-D9", "implementationState": "not-implemented"},
+        {"operationKind": "retain-in-tree", "authorizationState": "deferred", "artefactHashOrPin": "0080a4bbbb3e4514142acfb133b11dadfb20b8f20be2cc49af9aaf67626e44b3", "approver": null, "date": null, "refId": "EV-DEC-D9", "implementationState": "not-implemented"}
+      ],
+      "attribution": {"statementRefId": "EV-ATTR-D9"}, "evidenceRefs": ["EV-UP-LOGO", "EV-INSP-LOGO"], "promotionHistory": [], "testOnly": false
+    },
+    {
+      "recordId": "themes-root", "recordKind": "family",
+      "scope": "Root themes/*.theme files only; licence and origin not established in recorded evidence",
+      "paths": ["themes/Catppuccin - Frappe NA.theme", "themes/Catppuccin - Frappe Night NA.theme", "themes/Catppuccin - Frappe Night.theme", "themes/Catppuccin - Frappe.theme", "themes/Catppuccin - Latte NA.theme", "themes/Catppuccin - Latte.theme", "themes/Catppuccin - Macchiato NA.theme", "themes/Catppuccin - Macchiato Night NA.theme", "themes/Catppuccin - Macchiato Night.theme", "themes/Catppuccin - Macchiato.theme", "themes/Catppuccin - Mocha NA.theme", "themes/Catppuccin - Mocha Night NA.theme", "themes/Catppuccin - Mocha Night.theme", "themes/Catppuccin - Mocha.theme"],
+      "presenceState": "present", "retentionDecision": "none-deferred", "retentionRefId": null,
+      "bundlingDecision": "none-deferred", "bundlingRefId": null, "intendedUse": "reference-only",
+      "layerInventoryStatus": "complete",
+      "components": [
+        {"componentId": "c-theme-frappe", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin - Frappe.theme", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-THEME-FRAPPE", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-theme-frappe-na", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin - Frappe NA.theme", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-THEME-FRAPPE-NA", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-theme-frappe-night", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin - Frappe Night.theme", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-THEME-FRAPPE-NIGHT", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-theme-frappe-night-na", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin - Frappe Night NA.theme", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-THEME-FRAPPE-NIGHT-NA", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-theme-latte", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin - Latte.theme", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-THEME-LATTE", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-theme-latte-na", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin - Latte NA.theme", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-THEME-LATTE-NA", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-theme-macchiato", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin - Macchiato.theme", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-THEME-MACCHIATO", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-theme-macchiato-na", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin - Macchiato NA.theme", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-THEME-MACCHIATO-NA", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-theme-macchiato-night", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin - Macchiato Night.theme", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-THEME-MACCHIATO-NIGHT", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-theme-macchiato-night-na", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin - Macchiato Night NA.theme", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-THEME-MACCHIATO-NIGHT-NA", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-theme-mocha", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin - Mocha.theme", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-THEME-MOCHA", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-theme-mocha-na", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin - Mocha NA.theme", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-THEME-MOCHA-NA", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-theme-mocha-night", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin - Mocha Night.theme", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-THEME-MOCHA-NIGHT", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-theme-mocha-night-na", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin - Mocha Night NA.theme", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-THEME-MOCHA-NIGHT-NA", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"}
+      ],
+      "operations": [], "attribution": {"statementRefId": null}, "evidenceRefs": [], "promotionHistory": [], "testOnly": false
+    },
+    {
+      "recordId": "themes-payload", "recordKind": "family",
+      "scope": "themes/Catppuccin payload (msstyles, Icons, Previews, Wallpapers); shellstyle.dll is a separate family",
+      "paths": ["themes/Catppuccin/Icons/", "themes/Catppuccin/Previews/", "themes/Catppuccin/Wallpapers/", "themes/Catppuccin/Catppuccin - Frappe NA.msstyles", "themes/Catppuccin/Catppuccin - Frappe Night NA.msstyles", "themes/Catppuccin/Catppuccin - Frappe Night.msstyles", "themes/Catppuccin/Catppuccin - Frappe.msstyles", "themes/Catppuccin/Catppuccin - Latte NA.msstyles", "themes/Catppuccin/Catppuccin - Latte.msstyles", "themes/Catppuccin/Catppuccin - Macchiato NA.msstyles", "themes/Catppuccin/Catppuccin - Macchiato Night NA.msstyles", "themes/Catppuccin/Catppuccin - Macchiato Night.msstyles", "themes/Catppuccin/Catppuccin - Macchiato.msstyles", "themes/Catppuccin/Catppuccin - Mocha NA.msstyles", "themes/Catppuccin/Catppuccin - Mocha Night NA.msstyles", "themes/Catppuccin/Catppuccin - Mocha Night.msstyles", "themes/Catppuccin/Catppuccin - Mocha.msstyles"],
+      "presenceState": "present", "retentionDecision": "none-deferred", "retentionRefId": null,
+      "bundlingDecision": "none-deferred", "bundlingRefId": null, "intendedUse": "reference-only",
+      "layerInventoryStatus": "complete",
+      "components": [
+        {"componentId": "c-icons", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin/Icons/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-PAY-ICONS", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-previews", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin/Previews/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-PAY-PREVIEWS", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-wallpapers", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin/Wallpapers/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-PAY-WALLPAPERS", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-ms-frappe", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin/Catppuccin - Frappe.msstyles", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-MS-FRAPPE", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-ms-frappe-na", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin/Catppuccin - Frappe NA.msstyles", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-MS-FRAPPE-NA", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-ms-frappe-night", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin/Catppuccin - Frappe Night.msstyles", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-MS-FRAPPE-NIGHT", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-ms-frappe-night-na", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin/Catppuccin - Frappe Night NA.msstyles", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-MS-FRAPPE-NIGHT-NA", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-ms-latte", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin/Catppuccin - Latte.msstyles", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-MS-LATTE", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-ms-latte-na", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin/Catppuccin - Latte NA.msstyles", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-MS-LATTE-NA", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-ms-macchiato", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin/Catppuccin - Macchiato.msstyles", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-MS-MACCHIATO", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-ms-macchiato-na", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin/Catppuccin - Macchiato NA.msstyles", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-MS-MACCHIATO-NA", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-ms-macchiato-night", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin/Catppuccin - Macchiato Night.msstyles", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-MS-MACCHIATO-NIGHT", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-ms-macchiato-night-na", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin/Catppuccin - Macchiato Night NA.msstyles", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-MS-MACCHIATO-NIGHT-NA", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-ms-mocha", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin/Catppuccin - Mocha.msstyles", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-MS-MOCHA", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-ms-mocha-na", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin/Catppuccin - Mocha NA.msstyles", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-MS-MOCHA-NA", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-ms-mocha-night", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin/Catppuccin - Mocha Night.msstyles", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-MS-MOCHA-NIGHT", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-ms-mocha-night-na", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin/Catppuccin - Mocha Night NA.msstyles", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-MS-MOCHA-NIGHT-NA", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"}
+      ],
+      "operations": [], "attribution": {"statementRefId": null}, "evidenceRefs": [], "promotionHistory": [], "testOnly": false
+    },
+    {
+      "recordId": "shellstyle", "recordKind": "family",
+      "scope": "themes/Catppuccin/Shell/NormalColor/shellstyle.dll only (D2)",
+      "paths": ["themes/Catppuccin/Shell/NormalColor/shellstyle.dll"],
+      "presenceState": "present", "retentionDecision": "retain", "retentionRefId": "EV-DEC-D2",
+      "bundlingDecision": "hold", "bundlingRefId": "EV-DEC-D2", "intendedUse": "reference-only",
+      "layerInventoryStatus": "complete",
+      "components": [
+        {"componentId": "c-shellstyle", "layerKind": "bundled-component", "pathPattern": "themes/Catppuccin/Shell/NormalColor/shellstyle.dll", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-SHELLSTYLE", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"}
+      ],
+      "operations": [
+        {"operationKind": "retain-in-tree", "authorizationState": "deferred", "artefactHashOrPin": "8a16097b761221a98ff7686adae63b52c17b711eed05780d1a63b2821d7604d4", "approver": null, "date": null, "refId": "EV-DEC-D2", "implementationState": "not-implemented"}
+      ],
+      "attribution": {"statementRefId": null}, "evidenceRefs": [], "promotionHistory": [], "testOnly": false
+    },
+    {
+      "recordId": "sab-styles", "recordKind": "family",
+      "scope": "startisback/Styles/ StartAllBack styles; licence and origin not established in recorded evidence",
+      "paths": ["startisback/Styles/"],
+      "presenceState": "present", "retentionDecision": "none-deferred", "retentionRefId": null,
+      "bundlingDecision": "none-deferred", "bundlingRefId": null, "intendedUse": "reference-only",
+      "layerInventoryStatus": "complete",
+      "components": [
+        {"componentId": "c-sab", "layerKind": "bundled-component", "pathPattern": "startisback/Styles/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-SAB", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"}
+      ],
+      "operations": [], "attribution": {"statementRefId": null}, "evidenceRefs": [], "promotionHistory": [], "testOnly": false
+    },
+    {
+      "recordId": "orb-svgs-unconfirmed", "recordKind": "family",
+      "scope": "startisback/Orbs Catppuccin Dark/Light SVG files only; authorship unconfirmed",
+      "paths": ["startisback/Orbs/Catppuccin Dark mode.svg", "startisback/Orbs/Catppuccin Light mode.svg"],
+      "presenceState": "present", "retentionDecision": "none-deferred", "retentionRefId": null,
+      "bundlingDecision": "none-deferred", "bundlingRefId": null, "intendedUse": "reference-only",
+      "layerInventoryStatus": "complete",
+      "components": [
+        {"componentId": "c-orb-dark", "layerKind": "bundled-component", "pathPattern": "startisback/Orbs/Catppuccin Dark mode.svg", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-ORB-DARK", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-orb-light", "layerKind": "bundled-component", "pathPattern": "startisback/Orbs/Catppuccin Light mode.svg", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-ORB-LIGHT", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"}
+      ],
+      "operations": [], "attribution": {"statementRefId": null}, "evidenceRefs": [], "promotionHistory": [], "testOnly": false
+    },
+    {
+      "recordId": "qogir-local", "recordKind": "family",
+      "scope": "Local Qogir cursor directories only (D5); upstream equivalence and redistribution permission not established",
+      "paths": ["cursors/qogir-catppuccin-blue/", "cursors/qogir-catppuccin-flamingo/", "cursors/qogir-catppuccin-green/", "cursors/qogir-catppuccin-macchiato/", "cursors/qogir-catppuccin-maroon/", "cursors/qogir-catppuccin-mauve/", "cursors/qogir-catppuccin-peach/", "cursors/qogir-catppuccin-pink/", "cursors/qogir-catppuccin-red/", "cursors/qogir-catppuccin-rosewater/", "cursors/qogir-catppuccin-sapphire/", "cursors/qogir-catppuccin-sky/", "cursors/qogir-catppuccin-teal/", "cursors/qogir-catppuccin-yellow/"],
+      "presenceState": "present", "retentionDecision": "retain", "retentionRefId": "EV-DEC-D5",
+      "bundlingDecision": "hold", "bundlingRefId": "EV-DEC-D5", "intendedUse": "reference-only",
+      "layerInventoryStatus": "complete",
+      "components": [
+        {"componentId": "c-qogir-blue", "layerKind": "bundled-component", "pathPattern": "cursors/qogir-catppuccin-blue/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-QOGIR-BLUE", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-qogir-flamingo", "layerKind": "bundled-component", "pathPattern": "cursors/qogir-catppuccin-flamingo/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-QOGIR-FLAMINGO", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-qogir-green", "layerKind": "bundled-component", "pathPattern": "cursors/qogir-catppuccin-green/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-QOGIR-GREEN", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-qogir-macchiato", "layerKind": "bundled-component", "pathPattern": "cursors/qogir-catppuccin-macchiato/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-QOGIR-MACCHIATO", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-qogir-maroon", "layerKind": "bundled-component", "pathPattern": "cursors/qogir-catppuccin-maroon/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-QOGIR-MAROON", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-qogir-mauve", "layerKind": "bundled-component", "pathPattern": "cursors/qogir-catppuccin-mauve/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-QOGIR-MAUVE", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-qogir-peach", "layerKind": "bundled-component", "pathPattern": "cursors/qogir-catppuccin-peach/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-QOGIR-PEACH", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-qogir-pink", "layerKind": "bundled-component", "pathPattern": "cursors/qogir-catppuccin-pink/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-QOGIR-PINK", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-qogir-red", "layerKind": "bundled-component", "pathPattern": "cursors/qogir-catppuccin-red/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-QOGIR-RED", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-qogir-rosewater", "layerKind": "bundled-component", "pathPattern": "cursors/qogir-catppuccin-rosewater/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-QOGIR-ROSEWATER", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-qogir-sapphire", "layerKind": "bundled-component", "pathPattern": "cursors/qogir-catppuccin-sapphire/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-QOGIR-SAPPHIRE", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-qogir-sky", "layerKind": "bundled-component", "pathPattern": "cursors/qogir-catppuccin-sky/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-QOGIR-SKY", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-qogir-teal", "layerKind": "bundled-component", "pathPattern": "cursors/qogir-catppuccin-teal/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-QOGIR-TEAL", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-qogir-yellow", "layerKind": "bundled-component", "pathPattern": "cursors/qogir-catppuccin-yellow/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-QOGIR-YELLOW", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"}
+      ],
+      "operations": [
+        {"operationKind": "retain-in-tree", "authorizationState": "deferred", "artefactHashOrPin": "09a1a444d1b2ea994c6bba39041706ac1a2aeabfc103bff546b4e5ded89f75b5", "approver": null, "date": null, "refId": "EV-DEC-D5", "implementationState": "not-implemented"}
+      ],
+      "attribution": {"statementRefId": null}, "evidenceRefs": ["EV-UP-QOGIR"], "promotionHistory": [], "testOnly": false
+    },
+    {
+      "recordId": "capitaine-local", "recordKind": "family",
+      "scope": "Local Capitaine Windows cursor files only (D6); upstream base project only — no URL or pin asserted; base artwork does not establish local port origin or permission",
+      "paths": ["cursors/capitaine/", "cursors/capitaine-white/"],
+      "presenceState": "present", "retentionDecision": "retain", "retentionRefId": "EV-DEC-D6",
+      "bundlingDecision": "hold", "bundlingRefId": "EV-DEC-D6", "intendedUse": "reference-only",
+      "layerInventoryStatus": "complete",
+      "components": [
+        {"componentId": "c-capitaine", "layerKind": "bundled-component", "pathPattern": "cursors/capitaine/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-CAP", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-capitaine-white", "layerKind": "bundled-component", "pathPattern": "cursors/capitaine-white/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-CAPWHITE", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"}
+      ],
+      "operations": [
+        {"operationKind": "retain-in-tree", "authorizationState": "deferred", "artefactHashOrPin": "4f15ccb70327d497324f0448bf3a6280c4c0dd0d83afaf248df5dba8d008e550", "approver": null, "date": null, "refId": "EV-DEC-D6", "implementationState": "not-implemented"}
+      ],
+      "attribution": {"statementRefId": null}, "evidenceRefs": ["EV-UP-CAPITAINE"], "promotionHistory": [], "testOnly": false
+    },
+    {
+      "recordId": "cat-wallpapers", "recordKind": "family",
+      "scope": "Local wallpapers/cat files only (D3); upstream pinned link, local copies excluded from future distribution",
+      "paths": ["wallpapers/cat/"],
+      "presenceState": "present", "retentionDecision": "retain", "retentionRefId": "EV-DEC-D3",
+      "bundlingDecision": "link", "bundlingRefId": "EV-DEC-D3", "intendedUse": "link-publication",
+      "layerInventoryStatus": "complete",
+      "components": [
+        {"componentId": "c-cat", "layerKind": "bundled-component", "pathPattern": "wallpapers/cat/", "containerPathPattern": null, "memberLabel": null, "originState": "established", "originRefId": "EV-INSP-CATBYTE", "licenceRefId": "EV-LIC-DAYLIN", "licenceInspectionRefId": null, "permissionRefId": null, "equivalenceState": "equivalent", "permissionState": "unknown", "complianceState": "unknown"}
+      ],
+      "operations": [
+        {"operationKind": "link-publication", "authorizationState": "deferred", "artefactHashOrPin": "4603bb79f496a80c0950fd2668c2cc1e4fbcd22806f13d12a45f59dda0910fbc", "approver": null, "date": null, "refId": "EV-DEC-D3", "implementationState": "not-implemented"},
+        {"operationKind": "retain-in-tree", "authorizationState": "deferred", "artefactHashOrPin": "4603bb79f496a80c0950fd2668c2cc1e4fbcd22806f13d12a45f59dda0910fbc", "approver": null, "date": null, "refId": "EV-DEC-D3", "implementationState": "not-implemented"}
+      ],
+      "attribution": {"statementRefId": null}, "evidenceRefs": ["EV-INSP-CATBYTE", "EV-LIC-DAYLIN"], "promotionHistory": [], "testOnly": false
+    },
+    {
+      "recordId": "gradients", "recordKind": "family",
+      "scope": "wallpapers/gradients files only (D4)",
+      "paths": ["wallpapers/gradients/"],
+      "presenceState": "present", "retentionDecision": "retain", "retentionRefId": "EV-DEC-D4",
+      "bundlingDecision": "hold", "bundlingRefId": "EV-DEC-D4", "intendedUse": "reference-only",
+      "layerInventoryStatus": "complete",
+      "components": [
+        {"componentId": "c-gradients", "layerKind": "bundled-component", "pathPattern": "wallpapers/gradients/", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-GRAD", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"}
+      ],
+      "operations": [
+        {"operationKind": "retain-in-tree", "authorizationState": "deferred", "artefactHashOrPin": "a1fcc6025ef7b074746db417da41385d47c9bf456e268e41365e5dcac8c6e307", "approver": null, "date": null, "refId": "EV-DEC-D4", "implementationState": "not-implemented"}
+      ],
+      "attribution": {"statementRefId": null}, "evidenceRefs": [], "promotionHistory": [], "testOnly": false
+    },
+    {
+      "recordId": "7tsp-packs", "recordKind": "family",
+      "scope": "7tsp container packs only; archive members are not inventoried (incomplete)",
+      "paths": ["7tsp/"],
+      "presenceState": "present", "retentionDecision": "none-deferred", "retentionRefId": null,
+      "bundlingDecision": "none-deferred", "bundlingRefId": null, "intendedUse": "reference-only",
+      "layerInventoryStatus": "incomplete",
+      "components": [
+        {"componentId": "c-7tsp-dark", "layerKind": "bundled-component", "pathPattern": "7tsp/7tsp Catppuccin For Dark Themes.7z", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-7TSP-DARK", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-7tsp-dark-members", "layerKind": "container-member", "pathPattern": null, "containerPathPattern": "7tsp/7tsp Catppuccin For Dark Themes.7z", "memberLabel": "archive members (not inventoried)", "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-7TSP-DARK", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown", "presenceState": "unknown"},
+        {"componentId": "c-7tsp-latte", "layerKind": "bundled-component", "pathPattern": "7tsp/7tsp Catppuccin Latte Icons.7z", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-7TSP-LATTE", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-7tsp-latte-members", "layerKind": "container-member", "pathPattern": null, "containerPathPattern": "7tsp/7tsp Catppuccin Latte Icons.7z", "memberLabel": "archive members (not inventoried)", "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-7TSP-LATTE", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown", "presenceState": "unknown"}
+      ],
+      "operations": [], "attribution": {"statementRefId": null}, "evidenceRefs": [], "promotionHistory": [], "testOnly": false
+    },
+    {
+      "recordId": "rainmeter-package", "recordKind": "family",
+      "scope": "rainmeter/winppuccin-vis.rmskin package (D7); package licence unknown, embedded RainRGB4 component recorded separately",
+      "paths": ["rainmeter/winppuccin-vis.rmskin"],
+      "presenceState": "present", "retentionDecision": "retain", "retentionRefId": "EV-DEC-D7",
+      "bundlingDecision": "hold", "bundlingRefId": "EV-DEC-D7", "intendedUse": "reference-only",
+      "layerInventoryStatus": "complete",
+      "components": [
+        {"componentId": "c-package", "layerKind": "bundled-component", "pathPattern": "rainmeter/winppuccin-vis.rmskin", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-RAIN", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"},
+        {"componentId": "c-embedded-rainrgb4", "layerKind": "embedded-component", "pathPattern": "rainmeter/winppuccin-vis.rmskin", "containerPathPattern": null, "memberLabel": null, "originState": "established", "originRefId": "EV-UP-RAINRGB4", "licenceRefId": "EV-LIC-CCBYNC", "licenceInspectionRefId": null, "permissionRefId": "EV-PERM-RAINRGB4", "equivalenceState": "equivalent", "permissionState": "restricted", "complianceState": "satisfied"}
+      ],
+      "operations": [
+        {"operationKind": "retain-in-tree", "authorizationState": "deferred", "artefactHashOrPin": "c1822ef3db8d7b5de42f56dc954fd5e85c8c80244f77e4bcaf82106e0f5dccec", "approver": null, "date": null, "refId": "EV-DEC-D7", "implementationState": "not-implemented"}
+      ],
+      "attribution": {"statementRefId": null}, "evidenceRefs": ["EV-LIC-CCBYNC", "EV-UP-RAINRGB4"], "promotionHistory": [], "testOnly": false
+    },
+    {
+      "recordId": "stylus-local", "recordKind": "family",
+      "scope": "stylus/import.json local export only (D8a); owner states no personal modifications (informational, not origin evidence)",
+      "paths": ["stylus/import.json"],
+      "presenceState": "present", "retentionDecision": "retain", "retentionRefId": "EV-DEC-D8A",
+      "bundlingDecision": "hold", "bundlingRefId": "EV-DEC-D8A", "intendedUse": "reference-only",
+      "layerInventoryStatus": "complete",
+      "components": [
+        {"componentId": "c-stylus", "layerKind": "bundled-component", "pathPattern": "stylus/import.json", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-STYLUS", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"}
+      ],
+      "operations": [
+        {"operationKind": "retain-in-tree", "authorizationState": "deferred", "artefactHashOrPin": "26885464aaa16109a280a8525b6e6911ca826bc4fafc622e57502a377bc5476e", "approver": null, "date": null, "refId": "EV-DEC-D8A", "implementationState": "not-implemented"}
+      ],
+      "attribution": {"statementRefId": null}, "evidenceRefs": ["EV-AUTH-NOMOD"], "promotionHistory": [], "testOnly": false
+    },
+    {
+      "recordId": "flow-theme", "recordKind": "family",
+      "scope": "flow-launcher/Themes/Catppuccin Mocha.xaml only; authorship unconfirmed",
+      "paths": ["flow-launcher/Themes/Catppuccin Mocha.xaml"],
+      "presenceState": "present", "retentionDecision": "none-deferred", "retentionRefId": null,
+      "bundlingDecision": "none-deferred", "bundlingRefId": null, "intendedUse": "reference-only",
+      "layerInventoryStatus": "complete",
+      "components": [
+        {"componentId": "c-flow-theme", "layerKind": "bundled-component", "pathPattern": "flow-launcher/Themes/Catppuccin Mocha.xaml", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-FLOWTHEME", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"}
+      ],
+      "operations": [], "attribution": {"statementRefId": null}, "evidenceRefs": [], "promotionHistory": [], "testOnly": false
+    },
+    {
+      "recordId": "flow-settings", "recordKind": "family",
+      "scope": "flow-launcher/Settings/Settings.json owner-supplied personal configuration only (D1); not authored design",
+      "paths": ["flow-launcher/Settings/Settings.json"],
+      "presenceState": "present", "retentionDecision": "none-deferred", "retentionRefId": null,
+      "bundlingDecision": "none-deferred", "bundlingRefId": null, "intendedUse": "reference-only",
+      "layerInventoryStatus": "complete",
+      "components": [
+        {"componentId": "c-settings", "layerKind": "bundled-component", "pathPattern": "flow-launcher/Settings/Settings.json", "containerPathPattern": null, "memberLabel": null, "originState": "established", "originRefId": "EV-AUTH-PERSONAL", "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-FLOWSET", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"}
+      ],
+      "operations": [],
+      "attribution": {"statementRefId": null}, "evidenceRefs": ["EV-AUTH-PERSONAL"], "promotionHistory": [], "testOnly": false
+    },
+    {
+      "recordId": "nilesoft-theme", "recordKind": "family",
+      "scope": "nilesoft-shell/theme.nss only; authorship unconfirmed",
+      "paths": ["nilesoft-shell/theme.nss"],
+      "presenceState": "present", "retentionDecision": "none-deferred", "retentionRefId": null,
+      "bundlingDecision": "none-deferred", "bundlingRefId": null, "intendedUse": "reference-only",
+      "layerInventoryStatus": "complete",
+      "components": [
+        {"componentId": "c-nilesoft", "layerKind": "bundled-component", "pathPattern": "nilesoft-shell/theme.nss", "containerPathPattern": null, "memberLabel": null, "originState": "unknown", "originRefId": null, "licenceRefId": null, "licenceInspectionRefId": "EV-INSP-NILE", "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"}
+      ],
+      "operations": [], "attribution": {"statementRefId": null}, "evidenceRefs": [], "promotionHistory": [], "testOnly": false
+    }
+  ],
+  "candidates": [
+    {
+      "recordId": "cand-palette", "recordKind": "candidate",
+      "scope": "Upstream Catppuccin palette image at pinned commit (D8b); holder strings recorded separately and unresolved",
+      "canonicalUrl": "https://github.com/catppuccin/catppuccin", "pinKind": "commit-pinned-source", "pinValue": "d09787dd98ca6fba08af5ef2ae94a7e09f17daca",
+      "layerInventoryStatus": "complete",
+      "components": [
+        {"componentId": "c-palette-png", "layerKind": "bundled-component", "pathPattern": "assets/palette/macchiato.png", "containerPathPattern": null, "memberLabel": null, "originState": "established", "originRefId": "EV-UP-PALETTE", "licenceRefId": "EV-LIC-PALETTE", "licenceInspectionRefId": null, "permissionRefId": null, "equivalenceState": "unknown", "permissionState": "unknown", "complianceState": "unknown"}
+      ],
+      "attribution": {"statementRefId": "EV-ATTR-PALETTE"}, "evidenceRefs": ["EV-UP-PALETTE", "EV-LIC-PALETTE", "EV-ATTR-PALETTE"], "testOnly": false
+    },
+    {
+      "recordId": "cand-cat-daylin", "recordKind": "candidate",
+      "scope": "Upstream daylinmorgan/assets snapshot at pinned commit (D3); upstream internal inventory not asserted",
+      "canonicalUrl": "https://github.com/daylinmorgan/assets", "pinKind": "commit-pinned-source", "pinValue": "c02dd7f8adfa6ddfb826dfc7af9756cc91023906",
+      "layerInventoryStatus": "incomplete",
+      "components": [],
+      "attribution": {"statementRefId": null}, "evidenceRefs": ["EV-UP-DAYLIN", "EV-LIC-DAYLIN"], "testOnly": false
+    }
+  ],
+  "relationships": [
+    {"relationshipId": "rel-palette", "type": "palette-of", "fromRecordId": "owner-designs", "toRecordId": "cand-palette", "refId": "EV-DEC-D8B"},
+    {"relationshipId": "rel-cat", "type": "evidence-for", "fromRecordId": "cat-wallpapers", "toRecordId": "cand-cat-daylin", "refId": "EV-DEC-D3"}
+  ]
+}

@@ -1,0 +1,3693 @@
+{
+  "baselineCommit": "8cedf6054e0d1b77d27571a9819fc35624c9662a",
+  "exclusions": [
+    "provenance/registry.json",
+    "provenance/inventory.json",
+    "tools/validate_provenance.py",
+    ".github/workflows/validate.yml",
+    "NOTICE.md"
+  ],
+  "files": [
+    {
+      "blobId": "36eaad9fbdd7e532b1f5a2bd82827335204fe5fb",
+      "contentSha256": "a8947a63ab7a54f2cd69b64bdcd564f51334335d38bf5024931ca71865e8e8ac",
+      "duplicateGroup": null,
+      "familyId": "repo-meta",
+      "path": ".gitattributes",
+      "size": 20
+    },
+    {
+      "blobId": "3f898a07f9a23f27c828cfbf13661d063b14e42b",
+      "contentSha256": "a9ae9dec1d7257b5c4d506438feb48e09f8bb1ab4d5955ba87cf06d9df3c0896",
+      "duplicateGroup": null,
+      "familyId": "repo-meta",
+      "path": ".github/FUNDING.yml",
+      "size": 115
+    },
+    {
+      "blobId": "cabcc2ff0f916e80882611cd3e0cbfe199771510",
+      "contentSha256": "02d4ab8e753311a2862d0c2c7c5aeeb4ee13dda97b46a1fceb351d11fd01a429",
+      "duplicateGroup": null,
+      "familyId": "7tsp-packs",
+      "path": "7tsp/7tsp Catppuccin For Dark Themes.7z",
+      "size": 719254
+    },
+    {
+      "blobId": "d7e2ce25bdc7c42580388bdac5d8c936229a1c53",
+      "contentSha256": "8c518994a5f25c2d2fa3cd1f113a271f0ecaa558055e48972236cd1fdc5e2c94",
+      "duplicateGroup": null,
+      "familyId": "7tsp-packs",
+      "path": "7tsp/7tsp Catppuccin Latte Icons.7z",
+      "size": 718925
+    },
+    {
+      "blobId": "fa8c122a986f28da7126b2157767e266412b4c76",
+      "contentSha256": "b36575dd2679b101cfd861c4639512003be944911e09d1dcf4d22ff6d7fdabb8",
+      "duplicateGroup": null,
+      "familyId": "repo-meta",
+      "path": "LICENSE",
+      "size": 1072
+    },
+    {
+      "blobId": "a0a87a13fe4372ca5bc05b9c4c8ccd68a5f4549b",
+      "contentSha256": "1b929e01dbec197fb737157062bb324d73615e6a9ea810219c91c5525f5bdd66",
+      "duplicateGroup": null,
+      "familyId": "repo-meta",
+      "path": "README.md",
+      "size": 9984
+    },
+    {
+      "blobId": "ca80ac4c27b15c4ba0d3137eeadba16d621a4bb2",
+      "contentSha256": "4b0381dc01007c4997b199ed9b7260b4250f07b7e1107b7a595511f3ad1e1a02",
+      "duplicateGroup": null,
+      "familyId": "owner-designs",
+      "path": "assets/banners/banner-01.webp",
+      "size": 282950
+    },
+    {
+      "blobId": "e5152eb0575cde1e9a642fec119ae4e21201000b",
+      "contentSha256": "e2524e66b23dbfa5be32065c9040f4a6311da1e3b3f74f72d467d66dac176cd1",
+      "duplicateGroup": null,
+      "familyId": "owner-designs",
+      "path": "assets/banners/banner-02.webp",
+      "size": 237366
+    },
+    {
+      "blobId": "5b5ee0249e5663e533395f5e6835ad92ae5fc396",
+      "contentSha256": "19c270110e81d836ebfca4789b32e779aa24da4811e1c354e6ae91caaaae7a50",
+      "duplicateGroup": null,
+      "familyId": "owner-designs",
+      "path": "assets/footers/line.svg",
+      "size": 1730
+    },
+    {
+      "blobId": "7d29e39669c609bd90d60a40090e516a1fe93229",
+      "contentSha256": "03ce7005d2764ad9203839b1b4d19f6cdabc3d4dc6de4aa7040c16bd05d5b6aa",
+      "duplicateGroup": null,
+      "familyId": "catppuccin-logo",
+      "path": "assets/logos/catppuccin.png",
+      "size": 106255
+    },
+    {
+      "blobId": "92c1bda522e7fb4faf4d1c2db3df515b1bdd9803",
+      "contentSha256": "1402c986c9169fa50ac026ca78dc36c029c73c3d33aa99032bc91166da320b0f",
+      "duplicateGroup": null,
+      "familyId": "owner-designs",
+      "path": "assets/logos/winppuccin.png",
+      "size": 82402
+    },
+    {
+      "blobId": "f4704c0cadc27278b1536e88a94cf9e5ee8883ca",
+      "contentSha256": "23f57e5705378ed587174cc9e8cb096e4a3fb3c90e5541a5483f7fdcdec43f8a",
+      "duplicateGroup": null,
+      "familyId": "screenshots",
+      "path": "assets/screen-shots/01.png",
+      "size": 1543682
+    },
+    {
+      "blobId": "38d537daf3eec8334d631453e690fb4f40b4f405",
+      "contentSha256": "bc438a61ff76b58819692b5945130679d2e44a6ff895465a6680093dd94c3230",
+      "duplicateGroup": null,
+      "familyId": "screenshots",
+      "path": "assets/screen-shots/02.png",
+      "size": 1564672
+    },
+    {
+      "blobId": "ca207386dba435ada9a20578133619685a6060d8",
+      "contentSha256": "ed6973790110b36272d99cdaa14f4a35636388184779ff0ad18af43fb5d3c8e4",
+      "duplicateGroup": null,
+      "familyId": "screenshots",
+      "path": "assets/screen-shots/03.png",
+      "size": 1169821
+    },
+    {
+      "blobId": "d24929e0bc6510ab3718314e86dc36603058f4d2",
+      "contentSha256": "b206cef179ae9e155a014f6d988c9308a23c5983225128e4f7518f6b28c5575e",
+      "duplicateGroup": null,
+      "familyId": "screenshots",
+      "path": "assets/screen-shots/04.png",
+      "size": 750519
+    },
+    {
+      "blobId": "dd17ab28324f4649dd7675539cf6463a1a47a7a4",
+      "contentSha256": "694499a6839f239cda341852e6f21f2aefa5740e9a67cf9719ef1b23b1a3eefc",
+      "duplicateGroup": null,
+      "familyId": "screenshots",
+      "path": "assets/screen-shots/05.png",
+      "size": 806879
+    },
+    {
+      "blobId": "ce14b89e5e018c76f5df0e50ea25590f7156ba50",
+      "contentSha256": "b4c87fbc03d2c0e373e10b5871ec65900b5e0ff5d261bfa74bd6bc19ce180fa3",
+      "duplicateGroup": null,
+      "familyId": "screenshots",
+      "path": "assets/screen-shots/06.png",
+      "size": 1050879
+    },
+    {
+      "blobId": "7b6c70dbbba79067de98bb0b65698940b98edd03",
+      "contentSha256": "19876527f9f4078de1e94845eca10f037988fc3def6242e1dc160579cd75ae40",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine-white/Alternate.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "1833f6e6b6eedefcf392842d476524d86fdcfe6e",
+      "contentSha256": "144f369bbf635e4b4c67f6e255d1f7dbd57dadb31c6dffeeacb4d62f27ba18b0",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine-white/Busy.ani",
+      "size": 1623764
+    },
+    {
+      "blobId": "a6f80ffb046a5af393972e91056da07485aa914d",
+      "contentSha256": "5e106463999849a1c47aa7f35fee54689a70e1d928ecdf190756bddeeb8ff3b3",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine-white/Diagonal Resize 1.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "8650af082a189502b95ca5c8217f28b6550d6cf9",
+      "contentSha256": "93bec711908adccac56a61f96853980d0274c17f34ff0bfa32b794174bb143a1",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine-white/Diagonal Resize 2.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "269b2447a795a978722e0ec6c505ad4ac695bf70",
+      "contentSha256": "770e6deb9252daa4c4dfc20bf518ff37f387e1101f9885bbb964b7003f02880d",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine-white/Handwriting.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "deeb6e5b44c1b602b4d0eca166f3c18c80015cf1",
+      "contentSha256": "a53b1eab7465e1c2bf8966de51c73a6b73b277b469b73bd08a67da78fbf60f3f",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine-white/Help.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "98db0558120dfb1f500f37991ace8f6297ef805e",
+      "contentSha256": "90b9239f948d8d6392257de4b234632bcb4256254ded64aa67d455441263be1a",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine-white/Horizontal Resize.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "5593007caf040d071daae656d5ff09dc28d014be",
+      "contentSha256": "7abb68cd559bd087e8acfd88a63a7ed66964615b5030bdf9add80f3d4f082688",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine-white/Install.inf",
+      "size": 1433
+    },
+    {
+      "blobId": "aea6d25e98eeaf20f1064c7ee134210f19be2214",
+      "contentSha256": "a8ef804b485cdc4b73dc86eaa1271f4b4f648a8f6026d60ee6686091ebb4e965",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine-white/Install_1x.inf",
+      "size": 1439
+    },
+    {
+      "blobId": "d926cc01df71688010440ef70397aae41799aec4",
+      "contentSha256": "1f4f44345042a51c9681c4a051f4e9e19c0d01e519c372ff327f64e66680e568",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine-white/Link.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "7b48ded13a9e0990b6f2e5dfa60eef6ab0bdf815",
+      "contentSha256": "4f6480c7955fc6afb808c95edbd08d3d62b095659d58d3e82856e1ce8da1ffd1",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine-white/Move.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "f9fbee06bbdb84afe44fccfa6b3cf0a7d0cedaa8",
+      "contentSha256": "c4e193e0737123d5b7a3d306e28ccf2ffab27283020bfbdefc2fd33fa8398404",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine-white/Normal.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "d19f9265a6093f9092ecbf04530abc5d86a2ff0c",
+      "contentSha256": "7b1466abd0bfd9d4e18802cccf0c2cd5473f381cd8cc03a3cc243567e8c8a31c",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine-white/Precision.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "7bba80f0cac197921041a8b204d1776eabd4050a",
+      "contentSha256": "c4c00d37ac6e9557a45245ec6779a947b20330d0161cf1378fdd78f2c031e89d",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine-white/Text.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "ea7f2be4426047cb844f6c37816bdaab1e192bd3",
+      "contentSha256": "43035545204af4b1411a66ec5c3b69e0a513f5d6bbcdfda52bba4b019bb16678",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine-white/Unavailable.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "8bc9ce54faff49a6132ee7dddef1abd5b326719a",
+      "contentSha256": "e999276a9cdd372ac026d87e907a05ecc6da689975088701a286fb11a5224135",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine-white/Vertical Resize.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "79c3145e20f03e4fa95e26e4fdc1a8a7d70b45a2",
+      "contentSha256": "038a3be25bb2fb1b7352998cad99a623f678ca0a12d76e99cfaa2539c93a5596",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine-white/Working.ani",
+      "size": 1623764
+    },
+    {
+      "blobId": "e72dd499bb20859fc2b9d68a75eef66b2ddf0e3a",
+      "contentSha256": "6b7774af96198df3b1a14704cdbdd41c2d3787caad1b433f4db7e8d9a7dd3c52",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine-white/Working_1x.ani",
+      "size": 103124
+    },
+    {
+      "blobId": "7ed2ce465f5f5240a81c551677b1d597d359123c",
+      "contentSha256": "3cdfdd2b046ac51c58312814f5bcb21cbe332bc0d866419f21466258c9b9e03d",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine/Alternate.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "06f4cf8d9ad5302b1a2d52c61129894d03d9b25c",
+      "contentSha256": "520d732f1600aa8173de9e00053b65737146a5d281f4b1044b31dffc04aa38a0",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine/Busy.ani",
+      "size": 1623764
+    },
+    {
+      "blobId": "c9b0e7d55ac6d0b806f93e52ca6a688653bcccd4",
+      "contentSha256": "ebc2c2534572f29b3ba2d5ea96d4da4e074580142ff050ff018ece526125367b",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine/Default.png",
+      "size": 41339
+    },
+    {
+      "blobId": "0c5cd0363c8d03f55f6e3b612d1cf7c9ad675a1e",
+      "contentSha256": "400b1dc71f690b5ea0a2d1f34eb86ac3c9afac4dac62540900ae6f605012582e",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine/Diagonal Resize 1.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "f3d5c3305cab94372b043a76260f3632e1ee8d3a",
+      "contentSha256": "06fd74c673166cd45a07309914dc5e8865b5dd76344c6d96761e1c3580af44a1",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine/Diagonal Resize 2.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "bdb1c3b9f78d404960313c8e490dbd8f8cff01ad",
+      "contentSha256": "0e6242559aa2d2cf1013a8be9fc28445e523d0a6d11f16d039b26118708cd795",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine/Handwriting.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "dc985e15e1d60f6a7ab5560da861975dd1ab8be6",
+      "contentSha256": "fbf14801137925cb07f1ad6eac1bdb12b55cb326ff1b24b0c67ed19940e2804b",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine/Help.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "e7ddbfdd926e619658332aefd99030c2740b23cd",
+      "contentSha256": "900726a155a636ebae1037a1d11880176b620a469ce60f70140f840fd8da7356",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine/Horizontal Resize.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "14ce69509de7d6575c8339aa5f63b262ece7ac43",
+      "contentSha256": "8a1009cf8e7ccca6448e9171c22c1508985b5be0aabaca9d16f1421e40c9d863",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine/Install.inf",
+      "size": 1417
+    },
+    {
+      "blobId": "6d554ad9238f4eadb1c427efb254ea70dd23fae5",
+      "contentSha256": "1e77292cd6679436504bab9f6b8ec9d38fe8000d91aff9192e6e9f5c09c0d2f4",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine/Install_1x.inf",
+      "size": 1423
+    },
+    {
+      "blobId": "4d6562593912d2c32b904f03bd582f4113499ff0",
+      "contentSha256": "360806f9322262186bd916d000f79c7489c0bf26966785c1edd6dc95aac818ce",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine/Link.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "172471f5a5317209ebb74f1cef9831d4babbb1d2",
+      "contentSha256": "5972be506803e98b4b352505e8a5237b466fb58225c89256f22aa720d1e7414c",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine/Move.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "3f2617d0cc807e86b16a40d125efd8fe6526fb94",
+      "contentSha256": "d7c8309debfd3912d059cc4c5d207e4c5c73b4ee66e80620aadd3be23fb0ea14",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine/Normal.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "1a0d518f95beed7dccb1ce03c93e562a2b7a4434",
+      "contentSha256": "e88bc25e49cc3a323738d4381e76648f528919c568dee959713a34ea4c9f86ae",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine/Precision.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "2a741d67e72988372d0c795d43ea2a931b1eb925",
+      "contentSha256": "cb809bec3845a9f9e253d95167588e41d2a08d59f2f664655ffe98104ca86458",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine/Readme.txt",
+      "size": 213
+    },
+    {
+      "blobId": "81b96659c2b31c8fbba57018367acfcb1894c90b",
+      "contentSha256": "f6b9b95114a794d350f2ebd843e5392b5556acd764f47c8df4894693f83e427f",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine/Text.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "95ac0b783321dbf431938492c25a7faf84be2743",
+      "contentSha256": "65b7c4b8546666b89189930fcca5ed46b1802554380764bfddf6b629e7e7c36d",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine/Unavailable.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "eadaa2911e4b2da2393a38fd3ef9f9336bebcd35",
+      "contentSha256": "8d686b8c85cbd81c422c892addd92b457110125e14a8f8b5da8f1c4dc560f714",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine/Vertical Resize.cur",
+      "size": 71926
+    },
+    {
+      "blobId": "ce7106d25c304c7a633b75adc90a20d8e93196f3",
+      "contentSha256": "15ed1476e331de34b48dcb76b39df73ee7771545064ec9dfcfc5de5216004203",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine/Working.ani",
+      "size": 1623764
+    },
+    {
+      "blobId": "c63d41cebc07034b5f13e1a1e2c9492e596a466e",
+      "contentSha256": "69d81d6db94895853324f180edd30b7299f846a7e7c84e45d301f8cba363857e",
+      "duplicateGroup": null,
+      "familyId": "capitaine-local",
+      "path": "cursors/capitaine/Working_1x.ani",
+      "size": 103124
+    },
+    {
+      "blobId": "b46f803499ac3defa1225a634a163e8b31908e77",
+      "contentSha256": "eb7245fe1f9157110ab265105d2b0bb9aa4ccc8704e9c3f17d295e03e398318e",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-blue/Install.inf",
+      "size": 1441
+    },
+    {
+      "blobId": "bde36dfb7619323186ffe08f6774cf8712dce3fe",
+      "contentSha256": "484dd81ec512ac5209f6d45067e06e76daedc1762f7b363444ee34612771b0cc",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-blue/cross.cur",
+      "size": 3267
+    },
+    {
+      "blobId": "5516e6bb402557799a7e4484f8e11e7adaceb515",
+      "contentSha256": "db5bff01d3f444ef560b6b7fa0367979e003a7410b8bbb16dec14ae31eee5560",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-blue/default.cur",
+      "size": 4419
+    },
+    {
+      "blobId": "f7e7c06a56bc1d45e25405a95455e9fc734f25a9",
+      "contentSha256": "d1ce4cea2e67dfef14d1313665ce70677bed7d0c9dac66f4af2633572202d8fd",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-blue/fleur.cur",
+      "size": 11092
+    },
+    {
+      "blobId": "6530006c40c2d66ad055606f9b1380611767c61e",
+      "contentSha256": "651e2498d93de11ac7c43e8df02b4077c88a778743ab26a91d1c269df7cb5473",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-blue/forbidden.cur",
+      "size": 8396
+    },
+    {
+      "blobId": "1ab5e17ab2ca670a53a719efc66100df61d13dd9",
+      "contentSha256": "0ebecb9f11c4626e00b822b6da53bdc74816e0c02cc243bfcc26b230e683f93a",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-blue/half-busy.ani",
+      "size": 96080
+    },
+    {
+      "blobId": "5d88e5e3a421225645f98e293fb5cb403b421e45",
+      "contentSha256": "822a7377ff00756322c03700e16063507d7b906c2b5452cc65e624a63cb79906",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-blue/hand1.cur",
+      "size": 4040
+    },
+    {
+      "blobId": "2ca0c2a0a298c63eb31db2ce56a456a428147e0c",
+      "contentSha256": "b987d058f88f4f39b17500993ea274a22c5d298926510dc1dda8cf9ff0c15d85",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-blue/help.cur",
+      "size": 7756
+    },
+    {
+      "blobId": "be753cbbf7e1703adad7923925696336d992bed8",
+      "contentSha256": "c088d2e64ab6483c4edc2f00760b3de4352ae3c5d6a3c39d6682daedfe0b5501",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-blue/pencil.cur",
+      "size": 3593
+    },
+    {
+      "blobId": "bf0647b1bbd664dda69bc098d51f4e03d8bf2467",
+      "contentSha256": "db2cb973b83fb5e932ba2a8fe112bb8406854dd6563504cfb634a1499a41342d",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-blue/size_bdiag.cur",
+      "size": 7254
+    },
+    {
+      "blobId": "848c5c10d8ed2da847816552ef88bd5d2bfa5d58",
+      "contentSha256": "1d7965f908fc7ed8cb663ff5a06b1a146dbf8dd8745ad2e182b0294413532fd3",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-blue/size_fdiag.cur",
+      "size": 7504
+    },
+    {
+      "blobId": "caf5cc8f1df1c4ab8451bcd52d1aa52c6e859ec5",
+      "contentSha256": "628497c39709011d5d9ff1a059451e944e1711f70300856826fecfb43bf8060b",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-blue/size_hor.cur",
+      "size": 5794
+    },
+    {
+      "blobId": "7dd66b0e9f8bbf58fcbfd1ae5c65f26161257d0d",
+      "contentSha256": "dd67c392a20fd55ac42dfebd0c91b48f62d2b07445ce58eb7a17a72fa4c531e5",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-blue/size_ver.cur",
+      "size": 6030
+    },
+    {
+      "blobId": "a4a02fe600abadcdaba81f40702b72e00140237c",
+      "contentSha256": "b9454f18b9cc517c37db0eb7b6d198dd218c03df1208794f772243a192bd14c2",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-blue/text.cur",
+      "size": 3493
+    },
+    {
+      "blobId": "c8717dc86380f7df03ff602860e9b406e6004edf",
+      "contentSha256": "9eb5a22dded12001f04f8a58d0492a60bf4e512d3644568ee7e7846a10f1f0f4",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-blue/up-arrow.cur",
+      "size": 5832
+    },
+    {
+      "blobId": "81cb49837c65540454a89b12b196f5d4f4952446",
+      "contentSha256": "033e8fa32715dc4b3612d728177e19e15564485f0b7c872af105898fae94098c",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-blue/wait.ani",
+      "size": 92430
+    },
+    {
+      "blobId": "d3d2f6bde07edc04e8913922591859e140664bbb",
+      "contentSha256": "e7db78380788c4c6e9037c0861575e5c33c010dcf91bba022601c13858c6f12d",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-flamingo/Install.inf",
+      "size": 1453
+    },
+    {
+      "blobId": "50032b5eaa9a21a4872cc1dfeccf017a162df4b8",
+      "contentSha256": "e6cf0a8491c6c2e3b3ecc6c9aeef46fc24ba10367470a5e84a1c21c6bedecef4",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-flamingo/cross.cur",
+      "size": 3272
+    },
+    {
+      "blobId": "19c16cf947686f3336ac4edcf8c5e60315751cea",
+      "contentSha256": "f2be675ced1bba0dbdd9a6619d40168d7256fc05aa1e08d653a08d7f4c2f603e",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-flamingo/default.cur",
+      "size": 4391
+    },
+    {
+      "blobId": "8f61d5854262d6e4b7105540a308bfd52c9cfa94",
+      "contentSha256": "309d2a0851c20e0f3baa1c2c7a6271b3487ecbc692c0d5a132e8c252a5c2d367",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-flamingo/fleur.cur",
+      "size": 11165
+    },
+    {
+      "blobId": "7647ac325e3e3d8ba7db38667da33be76bc23097",
+      "contentSha256": "de68324875ed665c4db2869dc73a160ed17d0df334adede5428912434f7373b5",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-flamingo/forbidden.cur",
+      "size": 8386
+    },
+    {
+      "blobId": "f630fb7a3919e45bae4edbe860c92b871590e0da",
+      "contentSha256": "7ea03fd713c3e8be899225d42d98766685e08d3fd4c92a9c85d219d0af56f713",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-flamingo/half-busy.ani",
+      "size": 95996
+    },
+    {
+      "blobId": "2f9c1889d469eb309959c9b7fa282f8a313675f3",
+      "contentSha256": "83cfb840a053d696bb1347981704c7eb542b6b39cf7576fcadb4205eb6c575ab",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-flamingo/hand1.cur",
+      "size": 4069
+    },
+    {
+      "blobId": "9dda5b7599421087bf22082d6c49c4e3d60a2072",
+      "contentSha256": "00879c393fad6710a2cb7a30383d4f713c66a6320d1f9fd145da584f839aaa7f",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-flamingo/help.cur",
+      "size": 7781
+    },
+    {
+      "blobId": "ba3f3ed61b97e79cb93f226edc09bc97c913b041",
+      "contentSha256": "fa7ffc30472dcc2389c52c5e118258a1b9c5c7585e643a948e53b3c7d6c7b591",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-flamingo/pencil.cur",
+      "size": 3593
+    },
+    {
+      "blobId": "0d5cca2541cc43f54bd96d284c0ea924415de907",
+      "contentSha256": "4d3e10023954ef4425639738e720a5b91cbc629b2a50fd33f75615d523ca50fe",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-flamingo/size_bdiag.cur",
+      "size": 7210
+    },
+    {
+      "blobId": "e7e8c561bddff7916fae1e88ab3eee89b740e91d",
+      "contentSha256": "8ed269fd7003ebb6192076f9a3e4ee9c31a98bc54ca372119c1fea95710d474e",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-flamingo/size_fdiag.cur",
+      "size": 7473
+    },
+    {
+      "blobId": "f8db1439ebf95440165c6b9e87cf415c265b3204",
+      "contentSha256": "c9cb6ef4d8e6f05f6f5e20760248f5dbedcb87fda6e3a2ff969191e9f6cac695",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-flamingo/size_hor.cur",
+      "size": 5768
+    },
+    {
+      "blobId": "a7566caf8b902ba819a46153f402f907f4b7e5dc",
+      "contentSha256": "c8d972157ca72d87bed6b811117fcfeaa4ad8f134c48b8f43a6efc7f28062700",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-flamingo/size_ver.cur",
+      "size": 5968
+    },
+    {
+      "blobId": "c33c70e7b802268847cd30ae5a7d6e92b42db7c7",
+      "contentSha256": "2d33e73b6b4ff19672a1ac7918af633c97039320ea9c1fe430b3a6627afc1745",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-flamingo/text.cur",
+      "size": 3493
+    },
+    {
+      "blobId": "dff56e8fdea00ac2bad0ff483df0d2db6e5c879a",
+      "contentSha256": "eb943e437e9fca996a083e809825f7f51715a5d7cb24cda8747b7fee30c087a8",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-flamingo/up-arrow.cur",
+      "size": 5767
+    },
+    {
+      "blobId": "5f49ac895cecae6db4adcefde6928df5fea18b91",
+      "contentSha256": "d52557df5b3a5a5315720abadf877655aac501da1cfe792514a26411f7f2d1eb",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-flamingo/wait.ani",
+      "size": 92162
+    },
+    {
+      "blobId": "ac8e65b8049371c18b621bb39d0c3da93ed74dad",
+      "contentSha256": "11499c4befe4879c2de20422a25aa9da23abbc419f5ff10726da87d32957567a",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-green/Install.inf",
+      "size": 1444
+    },
+    {
+      "blobId": "c2b007536c70319e8314aa0b53203d2101dfa3ea",
+      "contentSha256": "82295139804939f1bf4c34a955a1790747f1967103d394d59c4241170caed89a",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-green/cross.cur",
+      "size": 3267
+    },
+    {
+      "blobId": "c3fbeaad29e114a70fd7f9058c211b61890421c0",
+      "contentSha256": "9717489f60178c6982f636f195ccfaabaf28142e589f1f8216bb9482f8de2977",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-green/default.cur",
+      "size": 4429
+    },
+    {
+      "blobId": "e0193dc597efe8330fe6029a1f1dff3e76eebbb9",
+      "contentSha256": "783fb4245c53ed39850e48b4355680921ff09fc1c19bb38031e84384989682ab",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-green/fleur.cur",
+      "size": 11108
+    },
+    {
+      "blobId": "93d513d46f68da0a715e1450bd1cd6bedd2b114c",
+      "contentSha256": "b9dbf88df089d240f371838a883299e357956618ece22d631045eaea8a21360c",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-green/forbidden.cur",
+      "size": 8372
+    },
+    {
+      "blobId": "1d8319f35e2951c506ca97baef42180aa4c91bd4",
+      "contentSha256": "1561122a0dcbba6bed8c202923b8f9dc9ef05df4f59e4e31743cbc08a3a12f0f",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-green/half-busy.ani",
+      "size": 95898
+    },
+    {
+      "blobId": "ee3821c83603afccacd4af633cdf91abed3cd46e",
+      "contentSha256": "f1fe9eecd53d9ed1fd3e7161b7fbca583c25eaaa95a95cbb8dc116bf2607c0c7",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-green/hand1.cur",
+      "size": 4040
+    },
+    {
+      "blobId": "d6dcdce0437fd244c42954623a73a76685ad3e71",
+      "contentSha256": "e416daecad07bd49ecc4238dcd8ac70ccc490452976b1de3c50915143a9d286e",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-green/help.cur",
+      "size": 7726
+    },
+    {
+      "blobId": "a6fdf962b8e92ebfa87c90ad381f386043423cf8",
+      "contentSha256": "6c52ac9fc67d27ab3f9ada78e65bfe2698074d0095a53d20b2b8f7d85c508ed1",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-green/pencil.cur",
+      "size": 3620
+    },
+    {
+      "blobId": "78526bdaea909fe835da90cae428f2771004edfe",
+      "contentSha256": "bad7a52038737e365a65890916467e8ff78f9fb27ace48dafd337cdfcb460883",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-green/size_bdiag.cur",
+      "size": 7268
+    },
+    {
+      "blobId": "f366ff5d16aba9cbf82754d2b28552253f61f8e5",
+      "contentSha256": "2d14c49a93f6666d4b1176ef41c5cac12023936aaadf0d84d3a151160f411af4",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-green/size_fdiag.cur",
+      "size": 7498
+    },
+    {
+      "blobId": "e5fdb5ce352a7ad3608977de7fb7bbbdd6c3a805",
+      "contentSha256": "01354114040eb8613117d9d2dd85cd7eaa9cb83ee81bcfc21fd389969ac717fd",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-green/size_hor.cur",
+      "size": 5797
+    },
+    {
+      "blobId": "3e7c2605827d908cf282aebd73209210d8e5d4c2",
+      "contentSha256": "da67b0fab94c5f9adeb57745e93f10beb054e9a992862923f540a3999d07ee22",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-green/size_ver.cur",
+      "size": 6009
+    },
+    {
+      "blobId": "08f5a48bdc8efe45e8da05c9cbe628f968c98d4d",
+      "contentSha256": "5a9fffcb20c191086f5a1ea7d5c1704a233a32bc7841d9b0f205a3d2b1d69fcd",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-green/text.cur",
+      "size": 3488
+    },
+    {
+      "blobId": "ea9d4991a01998a73947999792adbee6b30216f7",
+      "contentSha256": "64f3e05cd90fe53b9e363b85365226b7adcda34b216d0a0c67d8749e24ab6a69",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-green/up-arrow.cur",
+      "size": 5844
+    },
+    {
+      "blobId": "58449632d8092121bf2e35fa66358560a819e4c3",
+      "contentSha256": "5cecf5a3278c4101ecc637d5f2d1165488aec2b5185dbb363e6c761bd65209b9",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-green/wait.ani",
+      "size": 92468
+    },
+    {
+      "blobId": "36b69d250ec01c7fc66a223de1651f18aa647653",
+      "contentSha256": "fa1dbf72cb008e439f506adc30c386d98e8e6085a7a566c97a7cd404152b13ab",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-macchiato/Install.inf",
+      "size": 1456
+    },
+    {
+      "blobId": "0750268961951b37450aa2fceeead9c33b5cc315",
+      "contentSha256": "14c0b6eeed3b814b5df5b796b5e1a47d074b21c97d87a0281e781d7db0e59042",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-macchiato/cross.cur",
+      "size": 3276
+    },
+    {
+      "blobId": "c445b6c33bfc99105218d1846bcdb9f9bef97b27",
+      "contentSha256": "4d1336ccb79369d2185e240271820f5d485e25b53684f78be20bcba8a0bf350b",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-macchiato/default.cur",
+      "size": 4457
+    },
+    {
+      "blobId": "10af872e43c71f6c0fe0b3a3ab65f5e9e681b1f4",
+      "contentSha256": "95d08c667701b5c762d22f6caac351b575196fe4a3d19639b85d17b67a9d75e0",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-macchiato/fleur.cur",
+      "size": 11690
+    },
+    {
+      "blobId": "58fdce13c3ea854d1370ed009553e67dca00034a",
+      "contentSha256": "48374ceb41aa91db12a2936e6a4d031d93eb7f1e42c442c6a9c3bb55f4382bed",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-macchiato/forbidden.cur",
+      "size": 8760
+    },
+    {
+      "blobId": "8620fc1d3df86c7fb45f39f406ff677a81549404",
+      "contentSha256": "e4da36b794c08c13f9e4e72c1b5f5258a4d1d6c714b51a8122d3ea521286a5cf",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-macchiato/half-busy.ani",
+      "size": 108482
+    },
+    {
+      "blobId": "984e04d3cc3f6f6677c87eec6a0d4de3a1781f61",
+      "contentSha256": "9cf089e6a8eb081094a6dee00d95579c9759d9f2f809412a75c3c1d1036f6ed9",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-macchiato/hand1.cur",
+      "size": 4087
+    },
+    {
+      "blobId": "bf34661e2f04d689f2c9a9bdc9a9e92216202747",
+      "contentSha256": "49a41da2f8a8e908cc05f4f6a1a1db5e435a44c131b2683d1c1ebf193ef3e781",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-macchiato/help.cur",
+      "size": 8111
+    },
+    {
+      "blobId": "6cacec10fc6fea602038041f7c4fb0c39bd85bef",
+      "contentSha256": "09efc52250ec2b6bac4524462723c2276a2d1e4c3690764a5ebb7b11d919443f",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-macchiato/pencil.cur",
+      "size": 3703
+    },
+    {
+      "blobId": "081b0fb3dce8b8490ab0bf165eff9b98d9edab7e",
+      "contentSha256": "74cd1f9b13403b95cb57ca03a1e6e649b49d7811e6dc171b82e6ee5fd40145a4",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-macchiato/size_bdiag.cur",
+      "size": 7430
+    },
+    {
+      "blobId": "246dd4ef4c34ec29a1e6da3859d0afad31bd1bd5",
+      "contentSha256": "fa5f9583dc70110e0b72217cc454c1b27511acc101b3d724773f77a055e6851b",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-macchiato/size_fdiag.cur",
+      "size": 7695
+    },
+    {
+      "blobId": "3cd513eeb30480bd76b90e72bd8353410e381752",
+      "contentSha256": "bd2a17931dd9bf4fb8949d51b9abb43b5a64f2edea1029cca49c8c983cf5f2d9",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-macchiato/size_hor.cur",
+      "size": 5862
+    },
+    {
+      "blobId": "34d093d3da80959b7ead84678d05872521f29505",
+      "contentSha256": "8fa1888b8fe0174912ab5d3bfda3b8263154cfd93055b3457c539aa501bf70bc",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-macchiato/size_ver.cur",
+      "size": 6192
+    },
+    {
+      "blobId": "2afbfe3b56209d7925a892d869626e718c730018",
+      "contentSha256": "8d001d5e47d3761091364438afc79575eff2983143a6d5bb34b2113f48ea2153",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-macchiato/text.cur",
+      "size": 3502
+    },
+    {
+      "blobId": "6092671109aebf5c97066dfefab944b5d20de693",
+      "contentSha256": "2d3d5b981f1947e68acf01667b2ea15edffea90c758a0b9d61c3b55319b4dd14",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-macchiato/up-arrow.cur",
+      "size": 5921
+    },
+    {
+      "blobId": "18a0ce14a9fbee2c5f1230545f54705405c42ba2",
+      "contentSha256": "d642b7bbea12777eb29080651c2db69e8841b5f3f954d234c8b6a0043a52e0a3",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-macchiato/wait.ani",
+      "size": 96178
+    },
+    {
+      "blobId": "90516a783401d76861a8b1e5829e2a69368951da",
+      "contentSha256": "1379778386f7472a1602fa8658bc11f65218dd01b002caa0fe2d1ec0b68537f7",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-maroon/Install.inf",
+      "size": 1447
+    },
+    {
+      "blobId": "82947dd1c0f1d525877875688688b26c57b36175",
+      "contentSha256": "29dba14b78a6d655785ff1114e8a392d59575ea0a2afbfa8808d7cf778141115",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-maroon/cross.cur",
+      "size": 3267
+    },
+    {
+      "blobId": "628a544e8407bcc30f69bf3496d4fd7b24248e1c",
+      "contentSha256": "553dfe5dcd16517eeff8916dd336707e1399ec26a1c41e6e5cfd4b06a5582da2",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-maroon/default.cur",
+      "size": 4416
+    },
+    {
+      "blobId": "144bd4bd5cd3767362d71206a3a7a28837a32571",
+      "contentSha256": "12848da6b883ac36f6e1941725e1cbd63d0ca9b85ec803736f96d12cff460ef2",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-maroon/fleur.cur",
+      "size": 11133
+    },
+    {
+      "blobId": "b93421267e07413f38412eba25c3cd2d1aad15bd",
+      "contentSha256": "c62342fd1a74e93a16e86218e4403dacd5cdbec3d5e27b4383972be8d7150518",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-maroon/forbidden.cur",
+      "size": 8394
+    },
+    {
+      "blobId": "145abc57e76d4e786690078a5dba5e042a273ab2",
+      "contentSha256": "aa0d12d5c12dda771ab1f1cd6b28702e483d0c36d380caaa5448319b4996b37a",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-maroon/half-busy.ani",
+      "size": 95914
+    },
+    {
+      "blobId": "9fd2146f3db0c9e64aff4783127237d6b50b0cd5",
+      "contentSha256": "290d6ce489ab45ea3761300ad57a118055ca74b944f5600803acaf44842870dd",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-maroon/hand1.cur",
+      "size": 4037
+    },
+    {
+      "blobId": "15d92edbbe87b29db2e6b7877854c7e7b16b4e1d",
+      "contentSha256": "373577995165a4c4a741b41ce646254f15ac06854dc7b7f3a981a002785542e2",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-maroon/help.cur",
+      "size": 7749
+    },
+    {
+      "blobId": "d31094daf20c7d496809de8996c9db8734c7d0ab",
+      "contentSha256": "f850245b1e2f4907cc1a00580896a516be56472ceeee4367b8679008e4d93607",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-maroon/pencil.cur",
+      "size": 3583
+    },
+    {
+      "blobId": "db9a4eded0dabcf38bc7f962feebf54d690b0bc6",
+      "contentSha256": "1347536f005d640750a3691a16184385570e50b98452437ce78c3bccc156fe45",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-maroon/size_bdiag.cur",
+      "size": 7278
+    },
+    {
+      "blobId": "71616e057ba5e4bfd3fc5233b38304abbd229ac5",
+      "contentSha256": "1bc384e4313a1b4dddfafe04e2256163e84d96ba9967268d78e2e147cc9bd709",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-maroon/size_fdiag.cur",
+      "size": 7504
+    },
+    {
+      "blobId": "c44952d85e27b85bb9965299ea954b58f19c99f4",
+      "contentSha256": "8fe9d9fe64d26b1e6d90a4584c69915027d9a6f34ae0efb1a8694969242b6c42",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-maroon/size_hor.cur",
+      "size": 5810
+    },
+    {
+      "blobId": "611d0e76ae15aedaef57c998fae9178fa4c3555d",
+      "contentSha256": "f499cda5912a61a90884fce9958c6fe3ad1596d3e1b0c2097f273c4ad190c31d",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-maroon/size_ver.cur",
+      "size": 5986
+    },
+    {
+      "blobId": "06871f17bcc16c43a905d73b2d23f958d79c9ee5",
+      "contentSha256": "34f5e9dc2f2d3e4b2c086ec196940e2e00a57e06611b4804ed33679a8b0aa597",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-maroon/text.cur",
+      "size": 3488
+    },
+    {
+      "blobId": "3dce4ae8faa96d11aab50493b4596a69a6319032",
+      "contentSha256": "0fc7865592693966cd5d7f632390f9a8588afb22421e366ad095fecd75d18247",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-maroon/up-arrow.cur",
+      "size": 5805
+    },
+    {
+      "blobId": "707d2d4413680b4084f96616e3e4c8980f029942",
+      "contentSha256": "8378a926d788c0ff48b2fe8af653b3a7aab10b6fb11a92ce69b0ec5d0dab6a6e",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-maroon/wait.ani",
+      "size": 92304
+    },
+    {
+      "blobId": "9975629a6f50b190da81ec63fe974816a74f8114",
+      "contentSha256": "eae437263b6498ec85de3c2cc869eb1b25ab2b0ff1ad22e684ffc6fe07286e5a",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-mauve/Install.inf",
+      "size": 1444
+    },
+    {
+      "blobId": "75c505812fe8b84d7365c9dd75ec345e46cb5ce0",
+      "contentSha256": "a735ff402ba4fc4bec2be409cd75f546999f7fc0d22eb77c2c5895ad4f2ab38d",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-mauve/cross.cur",
+      "size": 3272
+    },
+    {
+      "blobId": "6065e639379d28658a33c6138456077871f65d7c",
+      "contentSha256": "7de653b982951afe7fc01e9c8303759b49a1598caf9c23ccb935a060dfad754c",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-mauve/default.cur",
+      "size": 4427
+    },
+    {
+      "blobId": "8cb2d1695441244c92142ae55fa374f69e7a2ab2",
+      "contentSha256": "ddc8762053cae3e582d7ea2df3a3ca16d6fc8cacaf71b9d145b3947104b53cd3",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-mauve/fleur.cur",
+      "size": 11190
+    },
+    {
+      "blobId": "5f33bcd4b883f9a6819a09fad89fb23fda3beda1",
+      "contentSha256": "2296d51844c24acbf26be35cbe5063fda91da626ae249d94d618945c43455a6d",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-mauve/forbidden.cur",
+      "size": 8450
+    },
+    {
+      "blobId": "2d5fc53fb0c4322cf658e76542af9dfbe1989ae9",
+      "contentSha256": "07803bb54a1f31eac0c39115993f7d6f3e388ecc1d4ee7fffab40bff65a81ef4",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-mauve/half-busy.ani",
+      "size": 96678
+    },
+    {
+      "blobId": "b4417d706f6abfc5c8741613bfae85434b124db1",
+      "contentSha256": "0517ce93c3569b25635449ada1b76ff9ee8a3ba404cc0875a0356779e8e9a3ec",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-mauve/hand1.cur",
+      "size": 4062
+    },
+    {
+      "blobId": "73a2e8ea9514a523caeb2eb0150247308a4a06e3",
+      "contentSha256": "74c1576106596edefa40b3467b6008de22c769b3b58d2e2224d9b422b38dea8e",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-mauve/help.cur",
+      "size": 7789
+    },
+    {
+      "blobId": "51f04259f9812afcd62abf248d0eb3eff9a73808",
+      "contentSha256": "3f3f74c7e69d87849f399f7958db93ea849f56f1bc9920d1b88979e78d83954e",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-mauve/pencil.cur",
+      "size": 3626
+    },
+    {
+      "blobId": "a14a21a578d898af518355fed89aa815e25e6ee6",
+      "contentSha256": "9c595435590ac905d0f10c6ba299ab91ca5b0ec514d7845a88c4c48907d7cba0",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-mauve/size_bdiag.cur",
+      "size": 7292
+    },
+    {
+      "blobId": "51dc9a5203179be531d60bd64a63238b43682f5c",
+      "contentSha256": "b9a5f394bd267ef9d8af1b8313f5eb876fd265c9907362ad9b244c4d056f3545",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-mauve/size_fdiag.cur",
+      "size": 7542
+    },
+    {
+      "blobId": "d530c6ef68b417af56a4883751cdf5b43c8e9874",
+      "contentSha256": "f379bc12a33408cd0219ce1cea8b92f465fd84b3b02423b9be492ff8af2b8145",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-mauve/size_hor.cur",
+      "size": 5808
+    },
+    {
+      "blobId": "57caa976df91806df0a4bb93539fa008e730fc61",
+      "contentSha256": "e471c3a42c0991a92b24dd49776a39190bafd180822024889251403ca51601d2",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-mauve/size_ver.cur",
+      "size": 6031
+    },
+    {
+      "blobId": "9f05ac7046c6ff119b7f66329745b626fe747b42",
+      "contentSha256": "0184abe0a60481c3353ba7e30cd72925ef93a126cc59bfa22816cfa74a6b6cea",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-mauve/text.cur",
+      "size": 3493
+    },
+    {
+      "blobId": "f4bd9b4ca966bdfd19e5cec0920c6d0977acf4c9",
+      "contentSha256": "7216a9787e66e2f59752b8740c28e0d22f5b37d1b668884485d4d2833472bd7f",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-mauve/up-arrow.cur",
+      "size": 5846
+    },
+    {
+      "blobId": "dfc38aee884d352bd8b6175ff0aab72cfa422cbc",
+      "contentSha256": "784f15b9fe09f3f1c8c8e8c995abb9c222e5b0c6aebd49c0d28cc7cb170f931f",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-mauve/wait.ani",
+      "size": 93240
+    },
+    {
+      "blobId": "df3d6cd379cbaca8eadbc427f223d896273a3129",
+      "contentSha256": "ab024423d8b9710b7f3813867012c241e5c831c8bb926c4f8a1cf7b1c2b6c3dc",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-peach/Install.inf",
+      "size": 1444
+    },
+    {
+      "blobId": "d1d00b1a267906e6ef3ef72ea693164875691bbc",
+      "contentSha256": "21dc4d774ece0c2b0c9f64b7932f49f183a455d8f1660017ebbc4c1096b91d00",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-peach/cross.cur",
+      "size": 3267
+    },
+    {
+      "blobId": "247e24be54e3f80cf64c76377dd5077af1cbfb62",
+      "contentSha256": "7ccbc6f0ab6e5b536e8bccc6ba07d8739ee55c5d0a376df136c9efe82fdab749",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-peach/default.cur",
+      "size": 4434
+    },
+    {
+      "blobId": "536357c6decaaa4ba359f1a394a9cd29ceedec68",
+      "contentSha256": "b5c51b8af00f77ef92495c322d1bfebaba47502efb9886f2b4569c398780008f",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-peach/fleur.cur",
+      "size": 11101
+    },
+    {
+      "blobId": "7f7d0706419877386bc8293f1d6028a843b49a34",
+      "contentSha256": "8ffc5c256e6c20113b05ff1eb8375d68012c4981b87fad994692554b65acbea2",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-peach/forbidden.cur",
+      "size": 8401
+    },
+    {
+      "blobId": "fa9a88aa2acce61ca4d752d07d9c0ddafa2d23a3",
+      "contentSha256": "3666793756549a2fe4a9a633d075918e0a3e8fad3d5a281990897ccd0ee34894",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-peach/half-busy.ani",
+      "size": 96258
+    },
+    {
+      "blobId": "510fe77dd0b6efa51a5a3c4fb83237d5e2f5a755",
+      "contentSha256": "80e04f0a8a82c3bf06b8cc78717110fe7d127e69e96ed7b3ae7ed85edd8fa387",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-peach/hand1.cur",
+      "size": 4034
+    },
+    {
+      "blobId": "b74a9dec07202a05d072c4e5568bfe5ad01a1530",
+      "contentSha256": "d6638bf45745b18a259ed1a0b02b9724a043b58d1dcfefd8cda4f30f169ce49f",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-peach/help.cur",
+      "size": 7745
+    },
+    {
+      "blobId": "f694cc3036aac249974070152d3d9fa65d271256",
+      "contentSha256": "d6a3b9fa0bd00da28bfd51c3c91a72a53a2da248297f2c83a9168967e0d243ae",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-peach/pencil.cur",
+      "size": 3606
+    },
+    {
+      "blobId": "01fd86ec8cc89832389b74b403fe40fce2bc2a1a",
+      "contentSha256": "5c1ec38868ff2aa0035bfbbe1d4546ef8d7b0eac05f9ee011852bad3222a9b7e",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-peach/size_bdiag.cur",
+      "size": 7270
+    },
+    {
+      "blobId": "61e5ea6021f604a05c39311407e8766e80071ebc",
+      "contentSha256": "89332a3fb10efa06877584530fac3bfbefa597809fe093bfd41df69dff3ff302",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-peach/size_fdiag.cur",
+      "size": 7500
+    },
+    {
+      "blobId": "5ef2a2e87392d3d973c5ff43abd5a7ea16fce03a",
+      "contentSha256": "17a15142f6b0876c1e631fb50c39b4d3afe488b3339ac28049683602329c341b",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-peach/size_hor.cur",
+      "size": 5800
+    },
+    {
+      "blobId": "1f87568249f93209e26a2c26675f2cbfd42d8ffd",
+      "contentSha256": "c83fc42f4d95ad3bd42cfb43f7c52a546f12840b6290041d49ddba44a6a25cc0",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-peach/size_ver.cur",
+      "size": 6026
+    },
+    {
+      "blobId": "e148b85803f4a39ee304573a667d0d9916b157c7",
+      "contentSha256": "7d9277169a0d31fa89cdf3938e7599e94085a00b004df80bace29a609c47825c",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-peach/text.cur",
+      "size": 3493
+    },
+    {
+      "blobId": "bdeed0ee3fb50f4c86d9cd758bed0b6654731dbb",
+      "contentSha256": "8ab9056f3dbfc3569158158b19a6d35ef86f5c4d5f45caa7e63de585ebf8045b",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-peach/up-arrow.cur",
+      "size": 5839
+    },
+    {
+      "blobId": "fad5bac478dde9f68bad597be2fc44217f47bf24",
+      "contentSha256": "208565ee1046ab90aaf8141f57b620530c030c9dec7cc66c9e1853350ef63228",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-peach/wait.ani",
+      "size": 92462
+    },
+    {
+      "blobId": "5b9e277f3794e729e57f482a6850c0ac90e4f76a",
+      "contentSha256": "a170202b9974375510e4d517947322efee39b07db2bb3fbd7786b0da1129ea4f",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-pink/Install.inf",
+      "size": 1441
+    },
+    {
+      "blobId": "a3d65fa7c2be78e4f275bf7733c5c89317371124",
+      "contentSha256": "99cb233915cd6af6a3f7f0eb23d1e632d725d6f6d4dfc21422d383f02e9f90aa",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-pink/cross.cur",
+      "size": 3272
+    },
+    {
+      "blobId": "c66a4cb2863d729274cd45d116e047b0aa38eae6",
+      "contentSha256": "734317e9aa2b3598223c75e29334c037e20f0f646b609395dbaa5fcad1bfc0a7",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-pink/default.cur",
+      "size": 4422
+    },
+    {
+      "blobId": "d91e8427c943071f5d26dd55a9b18d7d3b7298c3",
+      "contentSha256": "98d0ac5d9bb54eb040d2d3fedc46da00768d00bd73cfda6856370a3174ccfbff",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-pink/fleur.cur",
+      "size": 11236
+    },
+    {
+      "blobId": "019c83928b2169013be3878e8bb6985522f8f3ad",
+      "contentSha256": "cadcfc700d8101380b1ba0a0bc8c80169cf81a46c11146e7e9bacc45ae756cc7",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-pink/forbidden.cur",
+      "size": 8485
+    },
+    {
+      "blobId": "88821b0f7c38174054ec04260e0fdc7946cbd5a1",
+      "contentSha256": "61eb6ad7a9ea63c1c8edcb022f1c21db145e72887b20a45f69272ed4f91a081f",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-pink/half-busy.ani",
+      "size": 96980
+    },
+    {
+      "blobId": "568a8cdd51b38f06f05c90a29caadceb5e847f54",
+      "contentSha256": "8a449e2a6d472633d18664558854230466e85163842ae6e86345532a12495dec",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-pink/hand1.cur",
+      "size": 4070
+    },
+    {
+      "blobId": "d25b5c8fa38096a1aa80402ebbb8a3a4496404fa",
+      "contentSha256": "51d7610186ed819285f10ac300ec3e05330097bf14b001d53a3c12b620dcc482",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-pink/help.cur",
+      "size": 7830
+    },
+    {
+      "blobId": "e95ab6f6b52d550e32a4302aec59890650f3d7a2",
+      "contentSha256": "b7c67b615bee46bedd7c91c8322cfd8e816f34ad2e905399c6a86877f9ad21b1",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-pink/pencil.cur",
+      "size": 3623
+    },
+    {
+      "blobId": "7a1ae956919cb9cdce6b1abf67fc1a95ed5f40ad",
+      "contentSha256": "37a5b9aeab821129fbd6e2d2feac3aa008fe9071f14ca8c2df200c54d89e6fc0",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-pink/size_bdiag.cur",
+      "size": 7319
+    },
+    {
+      "blobId": "0e27836887deaee57125351daf9941987f2026d9",
+      "contentSha256": "55426c82f05ab90c48d29e0f4dcf9e4c84a38cc4082af883fc03c0cbe2950eb3",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-pink/size_fdiag.cur",
+      "size": 7541
+    },
+    {
+      "blobId": "7e9ff90ffc32f1daf68ce56027660ca3b580f9ec",
+      "contentSha256": "5b003d9c592b49336b34d0d81bcfd029a6f6265a8c6c77c16934614e6d91a507",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-pink/size_hor.cur",
+      "size": 5792
+    },
+    {
+      "blobId": "63b1ac1324198df3f1dcce9af9efa62c4768e575",
+      "contentSha256": "3af60d5f39ff21813b48072947e8ff5e4e4a9b6f5e2143b0bbae2350849fa83c",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-pink/size_ver.cur",
+      "size": 6005
+    },
+    {
+      "blobId": "030ce808d8c46a280e0765433e35ff4ee5d0fbb9",
+      "contentSha256": "3a6f18751d7e3c689b1403a6dca1bb3d00abb07416576db9d293cd8b7a3a6f86",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-pink/text.cur",
+      "size": 3493
+    },
+    {
+      "blobId": "a498d8ca76adab90fcfd88d31ed43a14dd509d27",
+      "contentSha256": "3c6853155bf23fd8dcbd45628b1f90ca3f4322fd446c0a3c9499e0f9c5cba169",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-pink/up-arrow.cur",
+      "size": 5838
+    },
+    {
+      "blobId": "00500bd7076d9a7ddd4335782019d89092b9e31e",
+      "contentSha256": "56661d4d3849228a53a73ba90cd20088463139aa1d3df45f26e6e9e364fb54c4",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-pink/wait.ani",
+      "size": 93200
+    },
+    {
+      "blobId": "dfbb01c371959bee1d311876d75b1d69ba4464a5",
+      "contentSha256": "ab82847d3e00c229ae5049d6ad23eb673da0bf17c9f76d7065773d7883479e33",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-red/Install.inf",
+      "size": 1438
+    },
+    {
+      "blobId": "539957fbb02b7ec07b0fc4e8428606c4eccdd159",
+      "contentSha256": "79f0e86d058204ec5f8cca487039829c1b70f52bda7c98ef7bd27d061b209ddf",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-red/cross.cur",
+      "size": 3267
+    },
+    {
+      "blobId": "f46c9bae9218b40690c76723b60acdd5cb768a1c",
+      "contentSha256": "28590952ce03da0138fefbfdd0a20492724b73366541e022bd63ce2c95b1f249",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-red/default.cur",
+      "size": 4430
+    },
+    {
+      "blobId": "c5f6aad986ddf7d8d8bdf4621b707135cd117668",
+      "contentSha256": "e9f796979a62ee8bd740c56b5c50b2a52c18afbbaa6ff04a1279dab6c35f6f5f",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-red/fleur.cur",
+      "size": 11092
+    },
+    {
+      "blobId": "9b415a48057059cbffa3c86d0178797f0b232e54",
+      "contentSha256": "7994e60fd19d8fffbf9013a3650d9961bacdb40886e862caf3b1e24155afd281",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-red/forbidden.cur",
+      "size": 8405
+    },
+    {
+      "blobId": "452f718b7c89c5d663b77d6ee366a65317528e4a",
+      "contentSha256": "23df750340912f9adf072235e81984a731aee5e4342b9d3eeeede189a5b51c87",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-red/half-busy.ani",
+      "size": 96128
+    },
+    {
+      "blobId": "767952ccaf66e4f0e4aa578da0116d7946093235",
+      "contentSha256": "088ea2befe6c84d41bf508152f67403fca9c959ffdc235c11bff9dbc2b1638d6",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-red/hand1.cur",
+      "size": 4027
+    },
+    {
+      "blobId": "8aab49c6d0ae90b26c762754e16b232a2c1b6016",
+      "contentSha256": "fc00d2cbddce83fbbaa4a1cdd942f662f722b04a680048ab8eee73975387b605",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-red/help.cur",
+      "size": 7757
+    },
+    {
+      "blobId": "7353b811538d0938826606ea33676f5045c409fb",
+      "contentSha256": "80a7c361385106dba7e0c4f732ec2a19197ac16dd947af14c822236e19a31405",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-red/pencil.cur",
+      "size": 3595
+    },
+    {
+      "blobId": "5c479486ad2f26cb31342a558edf3eddf9ec4159",
+      "contentSha256": "d72826dc81f8ab574035baf93354a91ce66dadc4ff48fe55b455bdecad2bd6bd",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-red/size_bdiag.cur",
+      "size": 7286
+    },
+    {
+      "blobId": "3d96b4dc43e6de50823414acaeea7bad776cf50f",
+      "contentSha256": "399974f98839dc9a6d763788479e9c2c0809f057e0b96db2a216c0fa9622cf5a",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-red/size_fdiag.cur",
+      "size": 7522
+    },
+    {
+      "blobId": "0a63b4833c4907cf0cc7b147af7fed7316b1a571",
+      "contentSha256": "d13ce88fa468c76cd237840701f0d6430a4b04a569bd6395c5880876a869a272",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-red/size_hor.cur",
+      "size": 5813
+    },
+    {
+      "blobId": "7677bdc1e04025654e06714b28894c003710f415",
+      "contentSha256": "e2cf63e2cb186f77bf4d1051814c8794ef522a03195033d59e64cb69498aa686",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-red/size_ver.cur",
+      "size": 6017
+    },
+    {
+      "blobId": "d1051f49848ee5f6bf69c30495cd5e26802eb9c0",
+      "contentSha256": "a6301b2474b706d62d373758adba0e1fb070e225209a4d210f4232e115030df2",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-red/text.cur",
+      "size": 3493
+    },
+    {
+      "blobId": "874ed6ebd41c3b4134d6278694f258cf107ad836",
+      "contentSha256": "7368017740b46ef41b64bf44fda6983944b0c02a2fd87032519b198d1a4bffb2",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-red/up-arrow.cur",
+      "size": 5851
+    },
+    {
+      "blobId": "943420353bbc7d8f3deae2b77cd42386e9886c6a",
+      "contentSha256": "82dc7209e9307acfed243e17396cfa3d2ef36576007f544bb7186c23dd61a8cc",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-red/wait.ani",
+      "size": 92288
+    },
+    {
+      "blobId": "8e4980a7f081f081b0a5047afcc6505f59477b76",
+      "contentSha256": "271be4201ffe3ff0042272ece264b2d1b0f84fd32a4f906b755d59a4a49abc76",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-rosewater/Install.inf",
+      "size": 1456
+    },
+    {
+      "blobId": "8e6a87d1f4c6fcd3c656678b724995c1056ef6bf",
+      "contentSha256": "14d8139e475a923abc3f9ff17c475499507a600fec574dbc5052ba7d28a2699c",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-rosewater/cross.cur",
+      "size": 3272
+    },
+    {
+      "blobId": "c9e1fb4f0a88badca92d968ce7174c1857b62bf2",
+      "contentSha256": "4d78b1184ab946189388a3e72a0baad71b44a9a025d31b728af77939fa56c6fc",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-rosewater/default.cur",
+      "size": 4436
+    },
+    {
+      "blobId": "b4b53f83dbb4495c5d9a444de45038f068f51e42",
+      "contentSha256": "792838e1fda67f5ffd519b7e89b57439d4e9936e46d1fbfdde39899cd643a876",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-rosewater/fleur.cur",
+      "size": 11223
+    },
+    {
+      "blobId": "d1a25c82ad98ce092b4cf8f3216a12e6eb563845",
+      "contentSha256": "00ff9b4896c9e53f9e905f11b5b28e538227c0c35a853c835b7e2b6e60b0c956",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-rosewater/forbidden.cur",
+      "size": 8490
+    },
+    {
+      "blobId": "953c9fa5f4f2cad2931991d55e81472fe639c065",
+      "contentSha256": "e523f6ddd12e4efc0c26a90a946aa64c21b08f697a51ba2e8cb4d542bdbe7694",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-rosewater/half-busy.ani",
+      "size": 96996
+    },
+    {
+      "blobId": "1245f1987421a57908a691ce3e58ef05a4282dc2",
+      "contentSha256": "a298073c3df8cdade2908d6b5c81b2d3fb9a84f24aca462079433b7c90e72c2f",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-rosewater/hand1.cur",
+      "size": 4062
+    },
+    {
+      "blobId": "25d185d8b75965745600ca5751f250fec614bd7b",
+      "contentSha256": "2dc7b47b34442b195d566d098e51bbdcf6c6020440294724998825b4badcbb75",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-rosewater/help.cur",
+      "size": 7828
+    },
+    {
+      "blobId": "eeb0b2b38fb6f6f071196670fa5429d372bcc8f7",
+      "contentSha256": "1aafbba69226debd360a7d4fc24ca2cb0cff83eefff14b0d5b7a8850b73f0863",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-rosewater/pencil.cur",
+      "size": 3624
+    },
+    {
+      "blobId": "f174b5126d24254fe5f8f938925745a4db230a23",
+      "contentSha256": "f3afdeed2ecfae198d9e113abe4aeaf746aaf0eb87ae03c8e738a9de7378b53f",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-rosewater/size_bdiag.cur",
+      "size": 7289
+    },
+    {
+      "blobId": "adff1d0a8d670de689c4844f2fc0ee4bf8518380",
+      "contentSha256": "49696dbdfac1fa1f8eaf2c0c30e343059cefcd45e3d16a5a2bbcd0a9faaa9eb6",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-rosewater/size_fdiag.cur",
+      "size": 7548
+    },
+    {
+      "blobId": "5d657166cb836a680dcaa1c7dcd6de075fb7aba5",
+      "contentSha256": "fc6aabacd0b32df781c4ab3e21c412ca4217b40fa8725f65698b4da02e5d208b",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-rosewater/size_hor.cur",
+      "size": 5811
+    },
+    {
+      "blobId": "4bd2224a13f1ed84da1b38fa1e8efa7810dc3911",
+      "contentSha256": "1c1a31b266642adcd00eb6cd9142bd15496f29dc74f83ca91c2ef4d1d5175595",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-rosewater/size_ver.cur",
+      "size": 6052
+    },
+    {
+      "blobId": "9b27bc40ebe07ac9e30fd91aa76fb14e134debb5",
+      "contentSha256": "2adbd9257eca497f84fb91cda459fd246fb1ef8cdfa41122cab0f24d8197e3db",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-rosewater/text.cur",
+      "size": 3493
+    },
+    {
+      "blobId": "9be979fd83d27c45ab220d648ead1e06992f25e9",
+      "contentSha256": "5ebd40ae5eda761eff87f86d46f1a52af4521631c768f35bfeb2c1eba3d10fed",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-rosewater/up-arrow.cur",
+      "size": 5831
+    },
+    {
+      "blobId": "67150e1f7533b45e339fd751718afb9d377e69ec",
+      "contentSha256": "68fa5a386902d5871e81680ee25a8d16fe087e63be176c80e82506cb0147dc32",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-rosewater/wait.ani",
+      "size": 93290
+    },
+    {
+      "blobId": "8624b3c0fccf14d6622978bb0372f4434ca7b8e4",
+      "contentSha256": "51a9e98b0481a6107f8123ead8a6e6b9446d4b34a2f4997f51546c20e3f0eca5",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sapphire/Install.inf",
+      "size": 1453
+    },
+    {
+      "blobId": "986c64fd4c16a072b8958655349f6edd980960b4",
+      "contentSha256": "b7d0b61fa170691d726316de9ee8ac555ce65bffd640bed1b173fe59ccfc0595",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sapphire/cross.cur",
+      "size": 3272
+    },
+    {
+      "blobId": "7e72b15c37b9e8fa7fcf2084ff8515afcd1059c6",
+      "contentSha256": "55961274b2cbfc971453fbbed6157fb015771ef7d49aee25d876149b8792c6f6",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sapphire/default.cur",
+      "size": 4402
+    },
+    {
+      "blobId": "6d7201a0288c6a781515a814e2f1ed18320b99a6",
+      "contentSha256": "241d08c455363cf04225db4fba23901b51090bcb6ae95db84cf3e03a049c2f8e",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sapphire/fleur.cur",
+      "size": 11060
+    },
+    {
+      "blobId": "fc8ff0d1681173da84e2f63e0a428b798862c7f4",
+      "contentSha256": "8d39ea855e7b1790e1f8aa2dd2617c4aecf1f4b49690fade55ec6f4326f165e7",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sapphire/forbidden.cur",
+      "size": 8356
+    },
+    {
+      "blobId": "3b2e7122cf8a3f4c9e7d00c6dded1807b398f9f7",
+      "contentSha256": "f4f06348bff2195d94dd3fee1ee1c22ad4af16b742a04e44abca0261ec8ad77d",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sapphire/half-busy.ani",
+      "size": 95722
+    },
+    {
+      "blobId": "bda024a08403c62bfe7a2b6e68d32c59478ed866",
+      "contentSha256": "5d0c1c68a084d63395c84aa1f1fb388976d6a43876fb628d40a480446e4ce386",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sapphire/hand1.cur",
+      "size": 4074
+    },
+    {
+      "blobId": "d40417470d065c763945e90785395f279f75f8f6",
+      "contentSha256": "1e1aa7be1e4cff08b3f082d3e1f95983774aea83fdece2169b1d0878d080d650",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sapphire/help.cur",
+      "size": 7725
+    },
+    {
+      "blobId": "79406f272c34fdcf60fdaff56cbc37766fe9db2e",
+      "contentSha256": "7523026393fa0c382537b77cb632d40f194b84aee37056b7535b972c59e94c2b",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sapphire/pencil.cur",
+      "size": 3608
+    },
+    {
+      "blobId": "0b5550388b984a76f1e3690106209ac641a73e8c",
+      "contentSha256": "1641aa13c5b7a74131a1b794b4d8c74f4928aa249b55bbc9e0b99d9f0eb9750c",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sapphire/size_bdiag.cur",
+      "size": 7265
+    },
+    {
+      "blobId": "7bc3645aa48a7e0cdebfb5f20c9ec8540cdfbe85",
+      "contentSha256": "b2a759584367f6cd2108ff87d1719ce5c0bbae4da724745a22e636c7a08af5dd",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sapphire/size_fdiag.cur",
+      "size": 7500
+    },
+    {
+      "blobId": "e7d6106fe1f4fed498252c6da87eb4098326ef8d",
+      "contentSha256": "396da3d2246bd9fb8d874908efc79d9342b886a6d45f09f06f7be284774ed180",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sapphire/size_hor.cur",
+      "size": 5784
+    },
+    {
+      "blobId": "b823190d2ffc7bfc812f585133b8ec37633e826e",
+      "contentSha256": "8dc5508095ee2cde8c34f52bb38bd9cd08d0f3218585e96dbddf6e97924e9553",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sapphire/size_ver.cur",
+      "size": 6022
+    },
+    {
+      "blobId": "e46e23282ddc69133f9b52e508dffdbefc47bc61",
+      "contentSha256": "2ffaa5a01382e3b5dc04846607988f901388f970fa85825dbb123a30f2544bda",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sapphire/text.cur",
+      "size": 3488
+    },
+    {
+      "blobId": "076e40d81ca13f0cb36b564360d01e71f032e6f7",
+      "contentSha256": "185487bcd1ff3b5508538210f42190002343cedee0528c733b11eeb5b6ff2da0",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sapphire/up-arrow.cur",
+      "size": 5806
+    },
+    {
+      "blobId": "d724ebb217c765ca2d20c0ef9d8f59ae7e03b343",
+      "contentSha256": "35d4ad0acb66b86748766f5c46d5a765c835831c489ecbeae3faeec55bce946b",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sapphire/wait.ani",
+      "size": 91774
+    },
+    {
+      "blobId": "b23c29545df28b10883963c99b5a79bdcc63e980",
+      "contentSha256": "96630cfd0750bc6eb2e4e1d84a39f43445aa41c09b6029ac64342e97247f9da2",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sky/Install.inf",
+      "size": 1438
+    },
+    {
+      "blobId": "7de7f92034c0955edb1372f32a8198a86d699e50",
+      "contentSha256": "fd700647b600f7f7f81d684012e1976929a395da8ab2978659ecfba040cdf812",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sky/cross.cur",
+      "size": 3267
+    },
+    {
+      "blobId": "5f1966d282447cc9ceeb5bc3fb686532f6f53a29",
+      "contentSha256": "044236f0753b2245a618a9d59bbf1e57719cee9f6d38f1333c7b7bcb850d165c",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sky/default.cur",
+      "size": 4405
+    },
+    {
+      "blobId": "101761e13f7ab1a59d68b72703b5f876cfc674c6",
+      "contentSha256": "df7584eece774517f73a42b3fdd6c5e8d861f744e91c21e8c27b028abbfbe8fa",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sky/fleur.cur",
+      "size": 11176
+    },
+    {
+      "blobId": "86274dc80b76bb12d0c85d7fe13791a36012ae5c",
+      "contentSha256": "2726e9d305cdb3a623b8a465514914d4be584f41b1a1883d4935ac68c20c639e",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sky/forbidden.cur",
+      "size": 8394
+    },
+    {
+      "blobId": "8dce4ad34e491e181f670b317160fba642c9615a",
+      "contentSha256": "8a19695e2d03103bbac309c4bc9e1b5b789d5343b0398c51fe57534c2fcfdc91",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sky/half-busy.ani",
+      "size": 96240
+    },
+    {
+      "blobId": "9a1f29269cda00827774bce452b54269e4e01ca3",
+      "contentSha256": "1368bad1be59d61a5a473f1c24267c17c6199f79c4c1f8830bc3c26c7c3a37c7",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sky/hand1.cur",
+      "size": 4051
+    },
+    {
+      "blobId": "fb5ddc8b19fe0ced0d4f7f8dbb83789273258aba",
+      "contentSha256": "fe3df0772f8c3d6e53d5c74bb9415a69e5fbe003438434e25e074cd47f2532cb",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sky/help.cur",
+      "size": 7773
+    },
+    {
+      "blobId": "4cafd4cfe242ae275cb88ed0c783cf5ef8145821",
+      "contentSha256": "39d1f4463fc715bb1899114504eab46a12ff43b66256e45399c23f581a753dd7",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sky/pencil.cur",
+      "size": 3615
+    },
+    {
+      "blobId": "8bc4212ff18e5e62a29162fbf22ae2a7cc52f6fb",
+      "contentSha256": "499d7edbac31ca1791c2965db65bc290609fb3be3ac435b7f540ca80b341cc2a",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sky/size_bdiag.cur",
+      "size": 7273
+    },
+    {
+      "blobId": "6ef0fad0f50a582e7cd1df18293b84e304a0a798",
+      "contentSha256": "bcd862022c406357fec70c6e32c36591b6c60efed3166b495c1aacabb849b128",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sky/size_fdiag.cur",
+      "size": 7515
+    },
+    {
+      "blobId": "007041792440551d1e3f5287c724a5ba686d7ec8",
+      "contentSha256": "770ac5263d91f25b73fde9063156dde96270492b93aa487c1a65ba3f93451a7e",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sky/size_hor.cur",
+      "size": 5801
+    },
+    {
+      "blobId": "884b830f7c785dd144fa1e45cb28efa6670adea3",
+      "contentSha256": "67442f84005360a573030a45c68fb28e7ff0e50e86a034cb48d92062af1f0447",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sky/size_ver.cur",
+      "size": 6019
+    },
+    {
+      "blobId": "e6ee0e8ec00ff2e07bd942da60a5e7d519712057",
+      "contentSha256": "cfc54263a9babf3d90c0c2df641311a0d2a34ae1fd0431264d5c6b5b390e84e6",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sky/text.cur",
+      "size": 3488
+    },
+    {
+      "blobId": "17a4e5b8c6b882ee5716825200be17db2c81f15e",
+      "contentSha256": "939e485c54dcd4be9591892127e994482d56d03da8f76eb5ab71a3f712d6b01c",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sky/up-arrow.cur",
+      "size": 5838
+    },
+    {
+      "blobId": "e6f4b81755f87138cea43cef841d35e8f1eb9bf7",
+      "contentSha256": "1c263d07db7cb95d8f93d13d547fdf12b50a929774b1b0c209d7e727ef98fd85",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-sky/wait.ani",
+      "size": 92464
+    },
+    {
+      "blobId": "eb678587e1140cbf279b30b711bd18671b1d3fb6",
+      "contentSha256": "f596c75706c81f2bf409aaa18a753d52ba4fecf28580011186bcddbc2d2fefbf",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-teal/Install.inf",
+      "size": 1441
+    },
+    {
+      "blobId": "888b6ae3fb6eed8c3455b15a45d87313e91bdd57",
+      "contentSha256": "b4bdb1519546c3efd7ac8f98726c02e413d256495e7879f4d84ef67f9529246f",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-teal/cross.cur",
+      "size": 3267
+    },
+    {
+      "blobId": "f6b42ec8520acd271559c32d03d688ecc5dfeda6",
+      "contentSha256": "6831c7c06e9216a0a047dba9ed2c828d4c7847f881093f740bfe9665467e4f03",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-teal/default.cur",
+      "size": 4415
+    },
+    {
+      "blobId": "953754eb215313596d6573ebea67b7cadd13cb49",
+      "contentSha256": "dfca760ca02cec36315277109a2770a7146cb2d0569f77f02aaa9e156eb3629f",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-teal/fleur.cur",
+      "size": 11163
+    },
+    {
+      "blobId": "833e1618194dcc5e6553eb3df77d61a7e3587c28",
+      "contentSha256": "d7f654379d8fdee705a229823777c61693702e13343d32c415a918e55be6fc58",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-teal/forbidden.cur",
+      "size": 8425
+    },
+    {
+      "blobId": "0a90dbce2d5424f289e6d8685e1f2002fc1ea020",
+      "contentSha256": "6d240b805ca57553d2a88cc463dbf173d5960990d803f86a568cbd64299f74e7",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-teal/half-busy.ani",
+      "size": 96390
+    },
+    {
+      "blobId": "3a18bd67c8455c7f4004d84142a7b5012ffa7f18",
+      "contentSha256": "1afd70922d216a2a70322e0a1c4585d7ee19a7eb80efa70fd1cef8646a183637",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-teal/hand1.cur",
+      "size": 4047
+    },
+    {
+      "blobId": "f10f1467de9749e42f0d83014644e598c3bda7a5",
+      "contentSha256": "83a884b5b7967aeb0f496798838f4c0fa71cad7857bfe58c7821b88886689e83",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-teal/help.cur",
+      "size": 7783
+    },
+    {
+      "blobId": "bcab8c4e12ba7b93f5402f7f2763bca861d6d37b",
+      "contentSha256": "2cef73e2800f057fc377d103dc80df222490fc855dbe58ddc6b9f0726b90a8cc",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-teal/pencil.cur",
+      "size": 3612
+    },
+    {
+      "blobId": "bcf879df03c82c2e6ca8ceb12eb2e796a3d08bfd",
+      "contentSha256": "cd4626a2ad1c3367697e68d1eb52e690d171126e84919efec6f5011c3aefed04",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-teal/size_bdiag.cur",
+      "size": 7292
+    },
+    {
+      "blobId": "b68ad27d1d79b1e3a812ddee9cb947d993a67ab8",
+      "contentSha256": "8fa194b9e7e363b99986cbf27a6dd747cf3140c8068b15cf91d187f51ac9234e",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-teal/size_fdiag.cur",
+      "size": 7509
+    },
+    {
+      "blobId": "3e235f233f7fb25d5cb4d4cc06aeeb3306c36e00",
+      "contentSha256": "32267017a9589f064c2143745e118c4e11d1ff3379918fd5adc70700ce908a85",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-teal/size_hor.cur",
+      "size": 5802
+    },
+    {
+      "blobId": "0aee40ce9430836d98d44170639a2af0cb9498f3",
+      "contentSha256": "062939e12089121e55d05af2f19d6335a4e2a4e8a58847ad0b3cc30daf1f3b5e",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-teal/size_ver.cur",
+      "size": 6030
+    },
+    {
+      "blobId": "f7ac4c8135783cc8e88ec09709218cff168defd7",
+      "contentSha256": "4e27ea3f534c29659ffd0f0bc53b33708af6907b87834eda0597b9db0aa89ec7",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-teal/text.cur",
+      "size": 3488
+    },
+    {
+      "blobId": "581fea8967b699459716ae138e510a0cc4bbbc82",
+      "contentSha256": "03bf5723dfcebb48a9f517c6afb8f12b54e0308826a8ae7c8d6819f198569efb",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-teal/up-arrow.cur",
+      "size": 5818
+    },
+    {
+      "blobId": "bac0015c59981a7b95f433d47c515edcd1f07c26",
+      "contentSha256": "b6f265ee51df5ffdb93c2f191f2c69d4ef75642f0cca0a38b9beb6c9e4853671",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-teal/wait.ani",
+      "size": 92640
+    },
+    {
+      "blobId": "51f383af9a48ce3c1452f41324083e85ec76b87c",
+      "contentSha256": "503f116a1c5457838e2d88cc5a5725fa02f1ca9c92a0a0176ed0f1fcbcb04371",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-yellow/Install.inf",
+      "size": 1447
+    },
+    {
+      "blobId": "50b324d67b987a8a70a51cc53e3bb924bb7f552e",
+      "contentSha256": "b9d627f053b44d21f446a86c0ab980291ad43324b837d54a114276149edfae87",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-yellow/cross.cur",
+      "size": 3267
+    },
+    {
+      "blobId": "0c893f8bcb76262123e6fe826ebd4c758253bbf9",
+      "contentSha256": "6917bb9a5358a21c5c3e6022612698cc76f0b50925c4257fba578207d40d8a77",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-yellow/default.cur",
+      "size": 4436
+    },
+    {
+      "blobId": "a35c48374e4648774ce5bdf7f329ef7ac374d9bd",
+      "contentSha256": "0422563a2ee867cd307a988ecbee4748a736a99b4f9bcdf979dfdbfcf0355e95",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-yellow/fleur.cur",
+      "size": 11228
+    },
+    {
+      "blobId": "cc6c4920269caf96db8b9feb9f4c0fce60b72537",
+      "contentSha256": "6e61eb2b9b49146f1b2121e5bb7726f7892551bff6b67c190b5d1883844e932d",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-yellow/forbidden.cur",
+      "size": 8473
+    },
+    {
+      "blobId": "8b84e4c6a1d8faaeea4cfb510fcb6070a51e2fdc",
+      "contentSha256": "8d6f57b695ee609ea96637d40ec61fb457e955fd5e47a67af88ce9e9b62ea916",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-yellow/half-busy.ani",
+      "size": 96956
+    },
+    {
+      "blobId": "941a8f7ab1a511c148856907906a7262bcbbce45",
+      "contentSha256": "be067022425063884c3a84d1afe65055789a1ff65a6df66491f02faa7d35e9eb",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-yellow/hand1.cur",
+      "size": 4047
+    },
+    {
+      "blobId": "d4493ebb9d7e83067152645575236a7f77a804b2",
+      "contentSha256": "6b619fe54f04651e0eba361f0e3185b4a16072be60257d27bb8fff2912f9b99e",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-yellow/help.cur",
+      "size": 7812
+    },
+    {
+      "blobId": "5e509e71e81dd7d74431e23b078700638f5cb874",
+      "contentSha256": "34e2ef5b3e5a12f583a172d70d82f8bc3fbc3d81d580402e750c9debbb682342",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-yellow/pencil.cur",
+      "size": 3628
+    },
+    {
+      "blobId": "c5e2d3337d7fe9aea6e4370941d453ca7bfa9a10",
+      "contentSha256": "1003dc4aab2b1906045a22e271c8963b10c78d993f15347213812dced222841f",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-yellow/size_bdiag.cur",
+      "size": 7309
+    },
+    {
+      "blobId": "db0c4b24e58913e3214afdcb636bed79b1b4899f",
+      "contentSha256": "f7107b353b06ec4cd347d149a6ed57239228bf02b10985bd09306a487cd41c5f",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-yellow/size_fdiag.cur",
+      "size": 7550
+    },
+    {
+      "blobId": "ce465e0c75b68a4a1ac19c517e7774a44e0c1f80",
+      "contentSha256": "fb252ec12ab88013882a79d42149df6bbed7de408c6562aebb592e435828eb9d",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-yellow/size_hor.cur",
+      "size": 5818
+    },
+    {
+      "blobId": "eaccd969fc4ca12281d44d7d12cdc7f03d337215",
+      "contentSha256": "28a21abb394cf7479e2ce739a1d82b26287b0c98f22d0f7e9a8272ce7f0c0c29",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-yellow/size_ver.cur",
+      "size": 6080
+    },
+    {
+      "blobId": "ee8bf7e08f906192a3dd4e834846b7b46078a663",
+      "contentSha256": "d63431d3477bfac0979beb73c281bb6e48793d3e1288353fcc1c6e8d05b8970b",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-yellow/text.cur",
+      "size": 3493
+    },
+    {
+      "blobId": "b2d533ae205ea60eb25fdc00fa8ea7ef76ae26b0",
+      "contentSha256": "ff62a40ad223eb1aec0c69f51fb268ce7bf02901bfd07865fa7c846570f76b5c",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-yellow/up-arrow.cur",
+      "size": 5851
+    },
+    {
+      "blobId": "c3908d3e2a72392e5137f7d796a86d25887070bf",
+      "contentSha256": "27590ef033e86aab3600d5d4bf9b1a96780066fa471e0e723a32c4bbd16e8ab3",
+      "duplicateGroup": null,
+      "familyId": "qogir-local",
+      "path": "cursors/qogir-catppuccin-yellow/wait.ani",
+      "size": 93290
+    },
+    {
+      "blobId": "291d17a36ff7ae93ce0b97ef80956e4e570d32ac",
+      "contentSha256": "8cec089a1edcaed656afc35925f87822949e6e61501eabea48029705857dcd8a",
+      "duplicateGroup": null,
+      "familyId": "owner-designs",
+      "path": "design/StartIsBack-Winppuccin.af",
+      "size": 25533
+    },
+    {
+      "blobId": "d2121488abc3bf0e9005b4b39dc9577833714b87",
+      "contentSha256": "6dd85a7f058c5a4b4d07caf0d78590f852a457e6431a548ab45780067b29ad1c",
+      "duplicateGroup": null,
+      "familyId": "owner-designs",
+      "path": "design/banner.af",
+      "size": 11123343
+    },
+    {
+      "blobId": "d89ce87140f0fe374baafa0bb02b23daacae2aeb",
+      "contentSha256": "8167771f2a0f757f4d5705a4f3424a95ed9e514697f69075800df3e54f75f527",
+      "duplicateGroup": null,
+      "familyId": "flow-settings",
+      "path": "flow-launcher/Settings/Settings.json",
+      "size": 9717
+    },
+    {
+      "blobId": "9ae8b2fe2ad7c1486c7a22921511025660066abc",
+      "contentSha256": "d5a1cac06c7a1acb2e8d524389c17358e02a908c3e827b637fc77c63232c8be8",
+      "duplicateGroup": null,
+      "familyId": "flow-theme",
+      "path": "flow-launcher/Themes/Catppuccin Mocha.xaml",
+      "size": 5734
+    },
+    {
+      "blobId": "c30440956e8a7f345ac55a2914ca43679364b85c",
+      "contentSha256": "937112e82daa1e01eaad4695d6dc55e8d1baf93a39e874643f215c7788183bc6",
+      "duplicateGroup": null,
+      "familyId": "nilesoft-theme",
+      "path": "nilesoft-shell/theme.nss",
+      "size": 830
+    },
+    {
+      "blobId": "5e4d4767991b0c6e717f6a335d0bcff858827c1f",
+      "contentSha256": "c5b68a634fbe65ca11030c83fa6d2fd6e28d9f4977a2ed5de5924de7d507d469",
+      "duplicateGroup": null,
+      "familyId": "rainmeter-package",
+      "path": "rainmeter/winppuccin-vis.rmskin",
+      "size": 694600
+    },
+    {
+      "blobId": "b043f2db413f8e32d23c8c531e3debdb2aac773e",
+      "contentSha256": "63ef85c8b7b2a1fb0495192a035cf8db15beebfe8d1ae46b2f7ed48d948e1e4d",
+      "duplicateGroup": null,
+      "familyId": "orb-svgs-unconfirmed",
+      "path": "startisback/Orbs/Catppuccin Dark mode.svg",
+      "size": 2108
+    },
+    {
+      "blobId": "beedefb854d2fa823861f724b224356e5577b0ec",
+      "contentSha256": "1938ddae30ec918554dbff5b110e94ceafb70a95c1e6c44fd55b6839c9f4f01f",
+      "duplicateGroup": null,
+      "familyId": "orb-svgs-unconfirmed",
+      "path": "startisback/Orbs/Catppuccin Light mode.svg",
+      "size": 2023
+    },
+    {
+      "blobId": "873ee08dc151a070288f92cd70bc3330741c29ab",
+      "contentSha256": "1c26f6e72d41360721b7ae8b65ea46bf95620b6187bb971def3905fe5f915f78",
+      "duplicateGroup": null,
+      "familyId": "owner-designs",
+      "path": "startisback/Orbs/StartIsBack-Winppuccin.png",
+      "size": 3856
+    },
+    {
+      "blobId": "7a982b707964d8029be4f09a8be24cdce5c51e42",
+      "contentSha256": "5aa30dad30ce960c863950063c2207b978285040f24fc215dd1c9e3351914e40",
+      "duplicateGroup": null,
+      "familyId": "sab-styles",
+      "path": "startisback/Styles/Catppuccin - Frappe (SAB).msstyles",
+      "size": 95744
+    },
+    {
+      "blobId": "dd067e971478047507708e7ec0a21f987b7b52d2",
+      "contentSha256": "030261b19fae178651a0f5a9c6c9b09697020d76f33fce0bcc06c55d8f7a0a0a",
+      "duplicateGroup": null,
+      "familyId": "sab-styles",
+      "path": "startisback/Styles/Catppuccin - Latte (SAB).msstyles",
+      "size": 95744
+    },
+    {
+      "blobId": "b50bafd760a7249c430868c96c4d19b88eb0790b",
+      "contentSha256": "c22025e242fdc1e5bfccb67004f5837f5ac2bc76f35f02ca23a14ac17db7b93a",
+      "duplicateGroup": null,
+      "familyId": "sab-styles",
+      "path": "startisback/Styles/Catppuccin - Macchiato (SAB).msstyles",
+      "size": 95744
+    },
+    {
+      "blobId": "b43c7708f89124f058548d40ec6b46b9e4ca1f50",
+      "contentSha256": "8c6f87dfff52f0776b037b8a41bf11502964b614c9c689a94074099ec047cdb1",
+      "duplicateGroup": null,
+      "familyId": "sab-styles",
+      "path": "startisback/Styles/Catppuccin - Mocha (SAB).msstyles",
+      "size": 95744
+    },
+    {
+      "blobId": "a6622cc466425eab079cdf0a328e446db71231a1",
+      "contentSha256": "e1a29ae42fe75b3689b2a9e72dfc68c43aa066a5386705cc3258198c1608466a",
+      "duplicateGroup": null,
+      "familyId": "stylus-local",
+      "path": "stylus/import.json",
+      "size": 2694086
+    },
+    {
+      "blobId": "7a4aa3026cf67c20c71437aa945e742f6ef506a3",
+      "contentSha256": "91fec5d61819c2d450cbad2f9ddd534c2b1edd733df4b8ae9dfbd982a99f5de8",
+      "duplicateGroup": null,
+      "familyId": "themes-root",
+      "path": "themes/Catppuccin - Frappe NA.theme",
+      "size": 2059
+    },
+    {
+      "blobId": "9508c9085d0f3fbc7d086eb2c8b4f29f3e0ca44c",
+      "contentSha256": "cec34166de2decbb2a460209a2ed49078a0c88c836ecb3f8b61fb6dad6b3e94a",
+      "duplicateGroup": null,
+      "familyId": "themes-root",
+      "path": "themes/Catppuccin - Frappe Night NA.theme",
+      "size": 2077
+    },
+    {
+      "blobId": "40528b9a16a38243c952f106cff139f39375b32c",
+      "contentSha256": "3bd33ad858f7e4fcd96fe386effb0b9f188f17a5b890ed0411dbb961533c9c6a",
+      "duplicateGroup": null,
+      "familyId": "themes-root",
+      "path": "themes/Catppuccin - Frappe Night.theme",
+      "size": 2065
+    },
+    {
+      "blobId": "9068dcc1f5ca53b8f22a4c4cdd3b122492482c7f",
+      "contentSha256": "526dc7106d228a9f1a0a85d03e2f63e342f93ab6e4e272bd52c05746e3a89d24",
+      "duplicateGroup": null,
+      "familyId": "themes-root",
+      "path": "themes/Catppuccin - Frappe.theme",
+      "size": 2047
+    },
+    {
+      "blobId": "bdcbb8a406116b65beb0c191eacaee6b3b6a8591",
+      "contentSha256": "d3005ca72091d44a47d207cb19bda50fada549465e6371ec2937f92c0e30bf62",
+      "duplicateGroup": null,
+      "familyId": "themes-root",
+      "path": "themes/Catppuccin - Latte NA.theme",
+      "size": 2054
+    },
+    {
+      "blobId": "f101ce8cff253e410242c6303f401b6949dae34c",
+      "contentSha256": "5f5d5bf0306e8355792a1ca7cd7b8b41748479f0db09605fa86ce1d6a20402a6",
+      "duplicateGroup": null,
+      "familyId": "themes-root",
+      "path": "themes/Catppuccin - Latte.theme",
+      "size": 2042
+    },
+    {
+      "blobId": "3ee582ad20670bac7a221897c7ccd0759350e1a9",
+      "contentSha256": "a7260c0fe8d86fbc353b627e6ae787455c2609aeee812072cfb47dc86fb5fdb1",
+      "duplicateGroup": null,
+      "familyId": "themes-root",
+      "path": "themes/Catppuccin - Macchiato NA.theme",
+      "size": 2080
+    },
+    {
+      "blobId": "616ba25b7b2041a4495f692c798bd2d4cecbf34c",
+      "contentSha256": "99477c93aec561013fa4cb42c3443b94dc68c8a891fc3815b127e13d75ce4b18",
+      "duplicateGroup": null,
+      "familyId": "themes-root",
+      "path": "themes/Catppuccin - Macchiato Night NA.theme",
+      "size": 2098
+    },
+    {
+      "blobId": "456aa2563b554de1f462704e15bd6e3cf1db1358",
+      "contentSha256": "0191eea836575a8d524ac4179e0cd8e5977a5bdd8722c4936c279cdbe52badc7",
+      "duplicateGroup": null,
+      "familyId": "themes-root",
+      "path": "themes/Catppuccin - Macchiato Night.theme",
+      "size": 2086
+    },
+    {
+      "blobId": "0576d649cb82b924c59e6a18859f59e61e9fa4a2",
+      "contentSha256": "a981b5fcd6151a70ccb1a730e28b320b7b2dd4bec792a42d213268da915dd925",
+      "duplicateGroup": null,
+      "familyId": "themes-root",
+      "path": "themes/Catppuccin - Macchiato.theme",
+      "size": 2068
+    },
+    {
+      "blobId": "eeb2ea181bfbcca34e0ac512a6affed817268054",
+      "contentSha256": "d6312234281b0cb927ea09838ce159e5d57ba33f22893d32017364f9d820a78b",
+      "duplicateGroup": null,
+      "familyId": "themes-root",
+      "path": "themes/Catppuccin - Mocha NA.theme",
+      "size": 2052
+    },
+    {
+      "blobId": "67b2b2155d7292376c568e21a34865b5dbc8e65f",
+      "contentSha256": "617c59313a256d7cd2399f3883c020f1deb6716de65fc4f223a0bb5635128a9b",
+      "duplicateGroup": null,
+      "familyId": "themes-root",
+      "path": "themes/Catppuccin - Mocha Night NA.theme",
+      "size": 2070
+    },
+    {
+      "blobId": "51026e118768905515fd0f8f1d5a6a6f60811053",
+      "contentSha256": "5870e327e268ca5ebbd44b2460d9c8c07474401b26b487221b642e3e9f619de9",
+      "duplicateGroup": null,
+      "familyId": "themes-root",
+      "path": "themes/Catppuccin - Mocha Night.theme",
+      "size": 2058
+    },
+    {
+      "blobId": "ce7c9e15a65f71b7218ed9bfdf8faeeaf0836ec6",
+      "contentSha256": "04e6c0795ed96b3dbc7c1ee6a9161d44c8c289cdcc575a86c264c31bd79cc120",
+      "duplicateGroup": null,
+      "familyId": "themes-root",
+      "path": "themes/Catppuccin - Mocha.theme",
+      "size": 2040
+    },
+    {
+      "blobId": "b6842e7456f0e1d627f705c6dd5fdde1d2d2f9a6",
+      "contentSha256": "9171b4a2833499520ce186d02edfdcff47b60504fa8d0f6974a9b55ed7765b69",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Catppuccin - Frappe NA.msstyles",
+      "size": 1250816
+    },
+    {
+      "blobId": "6412e02a4d94901e1014851aeaeee46660a4506f",
+      "contentSha256": "d9276e9632ce2b8ba3d3988915426b0b474c055240d3625e25afa8c67870743f",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Catppuccin - Frappe Night NA.msstyles",
+      "size": 1130496
+    },
+    {
+      "blobId": "8acf37ea09fb979fa059a4f8b11c8374b06fa247",
+      "contentSha256": "57bd77445bcf9164e8c5d9d868d6b5d324e9c6bedc664290341606efacdeb359",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Catppuccin - Frappe Night.msstyles",
+      "size": 1135616
+    },
+    {
+      "blobId": "c75a7d9687a7e837fc0a24376a2d4a4be7027d8c",
+      "contentSha256": "60e6431fc34ff6e6fdd5f1bc216c9ae0181ed92b8c677f1000604ae417c855f2",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Catppuccin - Frappe.msstyles",
+      "size": 1254912
+    },
+    {
+      "blobId": "7db37024af32e265c78c17119a9c612d0a8cac8f",
+      "contentSha256": "36175553209b88ad5dad89fc1cbbc0fddd925717392636e636b72d548ff8e819",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Catppuccin - Latte NA.msstyles",
+      "size": 1245696
+    },
+    {
+      "blobId": "24af6898454a7d183ba80c0b1cca221381a6b500",
+      "contentSha256": "14ab777663a2b6815045ca249aae96150e372aa7912e37eed465b950d78334d0",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Catppuccin - Latte.msstyles",
+      "size": 1252864
+    },
+    {
+      "blobId": "c45c52f68f36d26702f6987f16761fbecc3c876b",
+      "contentSha256": "4490685ec2ad1579fec40a2ecf5aaa95d68227109d9529f9249b4d5af4e42387",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Catppuccin - Macchiato NA.msstyles",
+      "size": 1252352
+    },
+    {
+      "blobId": "22171ebe1632d100ab29584b51e8829547b2eac1",
+      "contentSha256": "08b803d06b195c60c049bc9ebb7f313e79a2ecc9c106748c701178980313eff6",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Catppuccin - Macchiato Night NA.msstyles",
+      "size": 1131008
+    },
+    {
+      "blobId": "bf50b5cf8996027674e787f27168fe292a2e2ab2",
+      "contentSha256": "71d12b43c7084ee0a52d4f76bb35e89a03ff5d844875e8e4695a049f071fe15e",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Catppuccin - Macchiato Night.msstyles",
+      "size": 1136640
+    },
+    {
+      "blobId": "089b48f762cc1384fc8fd78ba0aa2bad05a64a57",
+      "contentSha256": "4c98ae3329de20fed317cd19fa513c056cddebcddd7d3a1ba785b6775173019d",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Catppuccin - Macchiato.msstyles",
+      "size": 1256960
+    },
+    {
+      "blobId": "c479da014b4e4a2e10ac4d742406cae2477cff5b",
+      "contentSha256": "de0161222bce37558f4599f2c03ac215c4b8005136ee6d471ed349da4e85d8e7",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Catppuccin - Mocha NA.msstyles",
+      "size": 1251328
+    },
+    {
+      "blobId": "8bfea69195dd435be304a501a6decc3873b72db6",
+      "contentSha256": "963e85a063b8ddf87fea903c7a5e03d083be22ae89e1c9ab2d14f628c72ec491",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Catppuccin - Mocha Night NA.msstyles",
+      "size": 1130496
+    },
+    {
+      "blobId": "a52e89dbdca4771fcfbddcb17618f44d881a80ab",
+      "contentSha256": "085feb053db6b908b3600ab37c3f455fdd71c9f22dc5603a0a331475336e3796",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Catppuccin - Mocha Night.msstyles",
+      "size": 1135616
+    },
+    {
+      "blobId": "6eb4055105482c7b4a844b95929b47fe955199ec",
+      "contentSha256": "f571dea56d6e755bc09a99ec79216e467f140b45674d533150163fa886b2733d",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Catppuccin - Mocha.msstyles",
+      "size": 1256448
+    },
+    {
+      "blobId": "b6313bd7f514c25cb6eea75d07047ee432846500",
+      "contentSha256": "56fa8c8019d03185183279efb0ba1de24f154b2b6006b4e77288758ec534ce73",
+      "duplicateGroup": "56fa8c8019d03185183279efb0ba1de24f154b2b6006b4e77288758ec534ce73",
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Icons/Frappe/This PC.ico",
+      "size": 46177
+    },
+    {
+      "blobId": "6c3686c6c6c77eded178a0408f02a8e764de66c1",
+      "contentSha256": "260d61fe0cb23f71bafe3e3f965534f059a956ef38667ebc549bf88a8fc18ac1",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Icons/Latte/This PC.ico",
+      "size": 46168
+    },
+    {
+      "blobId": "b6313bd7f514c25cb6eea75d07047ee432846500",
+      "contentSha256": "56fa8c8019d03185183279efb0ba1de24f154b2b6006b4e77288758ec534ce73",
+      "duplicateGroup": "56fa8c8019d03185183279efb0ba1de24f154b2b6006b4e77288758ec534ce73",
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Icons/Macchiato/This PC.ico",
+      "size": 46177
+    },
+    {
+      "blobId": "b6313bd7f514c25cb6eea75d07047ee432846500",
+      "contentSha256": "56fa8c8019d03185183279efb0ba1de24f154b2b6006b4e77288758ec534ce73",
+      "duplicateGroup": "56fa8c8019d03185183279efb0ba1de24f154b2b6006b4e77288758ec534ce73",
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Icons/Mocha/This PC.ico",
+      "size": 46177
+    },
+    {
+      "blobId": "2a3076b1d71eda3a05fb4878c18075d7c45fb1fa",
+      "contentSha256": "69ee365214f8b277c77661e8752f775db1d58d2286487b0cbad889ab1e3097a9",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Previews/Frappe/Frappe NA.png",
+      "size": 1651
+    },
+    {
+      "blobId": "2071162f32aedd284273f21952549949334740a2",
+      "contentSha256": "0ec4681403a97cfd7a61471025d077ac1e2e36f88a07ff450e562816687aefda",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Previews/Frappe/Frappe.png",
+      "size": 2644
+    },
+    {
+      "blobId": "273eefbadc532be64341b75b8e123e53ce53d40d",
+      "contentSha256": "92970f43272abc2cca1c7910de85667b5604287f8f89d72f11bb4e27fb6cf8ef",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Previews/Latte/Latte NA.png",
+      "size": 1649
+    },
+    {
+      "blobId": "c2a0168f06a784232e7f9941951751ec01371fab",
+      "contentSha256": "81d55226b2a5ea5c48197a2267784941e4815b1145a8e958d79cc9ea237eef01",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Previews/Latte/Latte.png",
+      "size": 2537
+    },
+    {
+      "blobId": "b127b6db526d964abf03d61786913b2df3fd09e8",
+      "contentSha256": "7bc8cf4a177a0186d6d91bb1f185369be3b14669832cd16720e4c39e9b890eb7",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Previews/Macchiato/Macchiato NA.png",
+      "size": 1652
+    },
+    {
+      "blobId": "38860a1126d789701b0b0c5d50016fe4a7630f94",
+      "contentSha256": "68a78edbf69c51c81953b4141f77a4258b3570c8e9f0516d7b12a3e97ef8089e",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Previews/Macchiato/Macchiato.png",
+      "size": 2628
+    },
+    {
+      "blobId": "9e7ca05cd358d03f169ca8a0798f2535acb9d2c2",
+      "contentSha256": "5186313bad5e41f56d24c60eb5a9e0106c140d3d1f4d08bbf9d5567d31768d19",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Previews/Mocha/Mocha NA.png",
+      "size": 1667
+    },
+    {
+      "blobId": "f42d5f89c408e99aba37dcd974f4174dfd5b5955",
+      "contentSha256": "7f207b065d2c6a4b46574445c8766cf8a2450b36cea0f51a591a15e33aecd568",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Previews/Mocha/Mocha.png",
+      "size": 2644
+    },
+    {
+      "blobId": "f425ef6900929ee0068eac8a0aea581b934381df",
+      "contentSha256": "4fca2231de0232ed6fec4a20c0b896b6c63768c0cc6c51d9bb0bfe30b4d150e3",
+      "duplicateGroup": null,
+      "familyId": "shellstyle",
+      "path": "themes/Catppuccin/Shell/NormalColor/shellstyle.dll",
+      "size": 1603584
+    },
+    {
+      "blobId": "098caf683e7fdc11c7c7005e561eefa47313354a",
+      "contentSha256": "2eb836a91f19b68e1af69a4e0c48a5b0cf4e7deb4fc7c0afe68bb37d5cb35744",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Frappe/Frappe Blue.png",
+      "size": 65384
+    },
+    {
+      "blobId": "5df94a88cf6991282c1b0c34065a5c07aed0b914",
+      "contentSha256": "fa7b01577879933070fac4c021a1435f11e47224e11eeea23a707a2cf9361bc5",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Frappe/Frappe Dark.png",
+      "size": 61975
+    },
+    {
+      "blobId": "2072bb764e62d1721fdf9eacbe893369935f5b88",
+      "contentSha256": "d9f0841fb1d691c83b2f92a8e76641f9923442af882dbc0d12ff190b2a946112",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Frappe/Frappe Flamingo.png",
+      "size": 65342
+    },
+    {
+      "blobId": "eec377fd3717bfb506b998486a76b32e1ecb28ae",
+      "contentSha256": "a62d74d54f311af42721189718350ceb8e30e60854e03606328bda0374168f0d",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Frappe/Frappe Green.png",
+      "size": 65340
+    },
+    {
+      "blobId": "791e7493d886d457c578e0458e230f09d96eee9a",
+      "contentSha256": "f4b76cfed53f2c70d8dc9f34a7bd60260cd13a5687f4979d64fd916e1aa4c356",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Frappe/Frappe Grey.png",
+      "size": 65450
+    },
+    {
+      "blobId": "1ae68b4356f0b09e2bcad4bd5bdc2799d8718538",
+      "contentSha256": "c90006e4dde0b6dfe4c5c0656455929ed4b10b2a6cff55afcdefd1ff26f8aee4",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Frappe/Frappe Lavendar.png",
+      "size": 65401
+    },
+    {
+      "blobId": "848bd75a1c1c069b905ef9ba865000a5f74edaa0",
+      "contentSha256": "2f5d705b3fc1d78cd5833d418355e7b4fb4aeb9e00fe98a6b4ffa634fc6284ac",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Frappe/Frappe Light.png",
+      "size": 65379
+    },
+    {
+      "blobId": "bfbea31e1e9d72a6c02b912e24802c9119aa2bfb",
+      "contentSha256": "9f6d2982a524bb3cd8475d2f58b6ea311407602fefee1ce6a486591c56a7c73e",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Frappe/Frappe Maroon.png",
+      "size": 65283
+    },
+    {
+      "blobId": "d0e66b7f1706ec392bcd0cf7d6298214c07b2840",
+      "contentSha256": "7fc8bedfab376cba30b8f8c9eea90c4366636d729565038f8e77001166d22cbd",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Frappe/Frappe Mauve.png",
+      "size": 65320
+    },
+    {
+      "blobId": "2b42ec4cc694282194c32edfcda467e1b1c91dc9",
+      "contentSha256": "704f4ef233db994d5509a300c886c85059309b071b29344278713be59a4bdafc",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Frappe/Frappe Peach.png",
+      "size": 65104
+    },
+    {
+      "blobId": "ae30d281566c6cadd00b9564b169795890acd8eb",
+      "contentSha256": "4f508a6f19636403ede4b1988b0d2575f0f8351818779d58a1c8b252d7614c4a",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Frappe/Frappe Red.png",
+      "size": 65304
+    },
+    {
+      "blobId": "9853273f702a2f83da257b5c5e91ab3189d3af3e",
+      "contentSha256": "2172aca092490877e18d90e5c0531915af2c5f7369264c792292e8ab136bb5bf",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Frappe/Frappe Rosewater.png",
+      "size": 65348
+    },
+    {
+      "blobId": "427b23813998b2d96b7e49584f350b71471985cd",
+      "contentSha256": "ee6fc4ae4fcb3b5d53133e9fc9b606f761e9abe8dc5242b7059cff7a45114f3c",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Frappe/Frappe Saphirre.png",
+      "size": 65347
+    },
+    {
+      "blobId": "eaf8c1fe9b2490e47061d681ecb599e49d0ca0dd",
+      "contentSha256": "b406491ba0c2136fbb8f56f374a0b5c235ded28f805f8d93aa43f590fb775594",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Frappe/Frappe Sky.png",
+      "size": 65315
+    },
+    {
+      "blobId": "08a1a7bc89f96ed2908ea9c278d3ebfcae693c02",
+      "contentSha256": "60eb8f260e45c9ab8c7fcbbeb89a8a6764bf0fb8f9aaefada249dfb8b4fdb5cb",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Frappe/Frappe Teal.png",
+      "size": 65376
+    },
+    {
+      "blobId": "58071ae117bd8f2e0e86b95b4853efec7f0c7f48",
+      "contentSha256": "79c11266cf9c1b8d659f9b9c1752eec514ee46b0b1d6c8a3c989eee1105b6c2a",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Frappe/Frappe Yellow.png",
+      "size": 65266
+    },
+    {
+      "blobId": "c7e80a2bdbd72c1fb8debbb45db5681150fda83f",
+      "contentSha256": "01ca7b93d525feec197b21164c27e1ebd94ef7d784cc2ac2cce00d8605f28ffb",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Frappe/Frappe pink.png",
+      "size": 65279
+    },
+    {
+      "blobId": "015e2f9d1aa76680c69711bc8eaf17c6a02608a1",
+      "contentSha256": "ca376b73a389d3bd9ac5b31a94078e375999ec1595bd86549086d55a31dea700",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Latte/Latte Blue.png",
+      "size": 62342
+    },
+    {
+      "blobId": "2cc5c47100152a0ccc7ec710ebe650be0781889e",
+      "contentSha256": "e25e1ad1cd0684a10dc0f4bd3619cccf5f92d53f47bfaa0d775a4d4ec04be9e5",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Latte/Latte Dark.png",
+      "size": 64583
+    },
+    {
+      "blobId": "efc520705d0587c42086736aab776b5f327334a9",
+      "contentSha256": "1f03a5762ad8d80e2fc7121fc8c890d35f658626ab08941c9d9877f349609f8c",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Latte/Latte Flamingo.png",
+      "size": 63150
+    },
+    {
+      "blobId": "740eb178ee3253fa8f4d95afc3cd70e86a568b00",
+      "contentSha256": "4a133b6a990f58d3cad9b323aa7859555a0faa7a4a036269b23c449e751e0227",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Latte/Latte Green.png",
+      "size": 64425
+    },
+    {
+      "blobId": "be32eca16b49c2f9816c8064c1a04e72f1c21436",
+      "contentSha256": "1339e7f221cdc535379102c0b433ebb829ca85973cd0d2e878cdcba76325ad78",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Latte/Latte Grey.png",
+      "size": 64037
+    },
+    {
+      "blobId": "f41882543631b927df7b9422930618fc644abf4a",
+      "contentSha256": "bedfc88475b0e05b225716b1120d7576fb758191efbfb70dabff53f404dcd4ec",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Latte/Latte Lavendar.png",
+      "size": 62503
+    },
+    {
+      "blobId": "a383821a682fc8550e802f5897b4221bfa38b635",
+      "contentSha256": "353cb47c3119452fe828f41ecf1d3bcd68a396ea6d62126faae9b20f4ca3fc31",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Latte/Latte Light.png",
+      "size": 60459
+    },
+    {
+      "blobId": "685f445f813c828f5b0b863c49b5e6ec1567ff35",
+      "contentSha256": "0334bbb01197c7ee9b341e84c7ce7227db2446a2a03c62049d79770021d445a7",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Latte/Latte Maroon.png",
+      "size": 63268
+    },
+    {
+      "blobId": "35e567ff61c4dfbea60236f2ed9880b9cf5051dc",
+      "contentSha256": "a06cfc86dbb056cc1ed679963f50e150fb6fc8b1379007031e30cdf5cdde7e92",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Latte/Latte Mauve.png",
+      "size": 62644
+    },
+    {
+      "blobId": "ab8d638edac2fb921dd1b31a9ecc1dec59d967bb",
+      "contentSha256": "28158d4b449a2b49d01f1b677d28039d754ba7919b0ff330c620c7d6bee7f3e6",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Latte/Latte Peach.png",
+      "size": 63544
+    },
+    {
+      "blobId": "7a0fa7752806e3eebdd73e19b1db321ab0f5f427",
+      "contentSha256": "6113e59d3dcc2551773688331b459c67b674726811658d6a5fd9857bd5243e87",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Latte/Latte Red.png",
+      "size": 65367
+    },
+    {
+      "blobId": "edf1cea0ac3b6d800bcde82084c5b9884753011e",
+      "contentSha256": "22f3c54647cb225598b24a0d6d3b759e1e0342334367a34994d6bc58a878fb14",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Latte/Latte Rosewater.png",
+      "size": 63063
+    },
+    {
+      "blobId": "bf0d177fe350765c2e5a0ef772a73584ed0c3aa2",
+      "contentSha256": "eaad4a972235a1221ee7231ae4f246f8dec9d8364ded1401421d5b91a62e7527",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Latte/Latte Saphirre.png",
+      "size": 63666
+    },
+    {
+      "blobId": "19d7feb7925685b00edbb06f8662a43a851ec6dc",
+      "contentSha256": "2887b0f75223faf5dab95d6c5bce29512cc3e84ca665f4679c485651b0bbaf71",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Latte/Latte Sky.png",
+      "size": 62896
+    },
+    {
+      "blobId": "e475e06479f2a82036a27b1298034d144d5d3dd9",
+      "contentSha256": "bb236078490ee0544985e0359ef2dfef95d6878bdb112e3f3ade4c65ca1d1e62",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Latte/Latte Teal.png",
+      "size": 64093
+    },
+    {
+      "blobId": "b66225f1a92594d22c74428efa204c65311df334",
+      "contentSha256": "efa74bfad340776a5bfb2dbacbea2659fdd0cd6c5b4995f80a8eda656b97f651",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Latte/Latte Yellow.png",
+      "size": 63343
+    },
+    {
+      "blobId": "73f9d2fe39159a94c2cf373c177d4f47c5d9054b",
+      "contentSha256": "0c380ecd5f6166ec6a5b2a5af621107ad139d6e698d65fb02dd5f5ecb321522d",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Latte/Latte pink.png",
+      "size": 61875
+    },
+    {
+      "blobId": "96e7f01a7531826fa70d32164626cfc455cc40f0",
+      "contentSha256": "8addd2952758605ce1e1b31e61edebd23903c97c3b11dac4f08f930c2d86193a",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Macchiato/Macchiatoe Blue.png",
+      "size": 65384
+    },
+    {
+      "blobId": "48bd341d06f652b13a1ecfe3da5d67157ccbc89c",
+      "contentSha256": "ec21937d9ad29c71e559e7e69ec8add0ef6fbcf5fc7953fe200cedf40f43d615",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Macchiato/Macchiatoe Dark.png",
+      "size": 62745
+    },
+    {
+      "blobId": "bcd463cd8b4e2006bbbd1d7f4c0b1eaf6594c36a",
+      "contentSha256": "2efa9bd329c64dced28f8db8e2d7b3ab6d145873c1c49051672ee39f1f836ba8",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Macchiato/Macchiatoe Flamingo.png",
+      "size": 65319
+    },
+    {
+      "blobId": "aedbea1a27490ff0d075c167b9a95da25b51e987",
+      "contentSha256": "2172395dea6ebc7640fbfd5cf4bd01064af60b0c69061da86cb14df20558fe6e",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Macchiato/Macchiatoe Green.png",
+      "size": 65328
+    },
+    {
+      "blobId": "dc46a3a067b99975f32f57da058cd16b2f1a0878",
+      "contentSha256": "9267e1fc9f8d883e74b03232bc836d91608e25280eea5220ce22ce596f5765d5",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Macchiato/Macchiatoe Grey.png",
+      "size": 65346
+    },
+    {
+      "blobId": "b8e1bbe24ee322bdfef20dba3c35db4d47420951",
+      "contentSha256": "12feaad476f1cd6560df26bb1d4034c9e02a02efefea3e605e6476d856b7f01a",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Macchiato/Macchiatoe Lavendar.png",
+      "size": 65377
+    },
+    {
+      "blobId": "ef11f1a4e3146b4da440ee63f7bda6e95786bfb8",
+      "contentSha256": "4af3ba286c7bca6f9d6f8f7c6ee583c4c89b02d304abb76baf2529d85fab31d3",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Macchiato/Macchiatoe Light.png",
+      "size": 65387
+    },
+    {
+      "blobId": "92b26faf9f5d214b0ff2f712a478ece909968fb1",
+      "contentSha256": "ebdacbc11e9eea8ec5fdc09bd5a5e50698ebc67cb1143cdd0717a2763184984c",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Macchiato/Macchiatoe Maroon.png",
+      "size": 65280
+    },
+    {
+      "blobId": "4173f072325a9425904cf1a843e9a3ae53c8b8f2",
+      "contentSha256": "47adf5bdc298391beb4ac44bd843cadebe63279ada598ab0c21196bac04ad67d",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Macchiato/Macchiatoe Mauve.png",
+      "size": 65404
+    },
+    {
+      "blobId": "01a6f487fbd7af1778580af0d678ad537258a7a7",
+      "contentSha256": "f04e49f0ac691f8e8fd859d4a8972b4cee03f3914da5efc3f29a214f819a9533",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Macchiato/Macchiatoe Peach.png",
+      "size": 65175
+    },
+    {
+      "blobId": "1dce45e0796cc7d747a96645d5c7f3b71dd048ef",
+      "contentSha256": "bfa230647a90055cc9425669614e58df0c7b5521363ed8a3e22ee33d46fe67ec",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Macchiato/Macchiatoe Red.png",
+      "size": 65228
+    },
+    {
+      "blobId": "b8f4fd932e64d1c6749f74cc929a88b6ef56d1bf",
+      "contentSha256": "d14b3d79a1f248d393eb08a93c1914d860884ed97bc65fdb396f380476ad820f",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Macchiato/Macchiatoe Rosewater.png",
+      "size": 65349
+    },
+    {
+      "blobId": "6a86c0bd302b2c07a9a43e3f66e4030396b77268",
+      "contentSha256": "00b55af707ad597d96d0fa7b41496a38a79048999b68b4c066a95277c4c387f6",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Macchiato/Macchiatoe Saphirre.png",
+      "size": 65216
+    },
+    {
+      "blobId": "c7216dad7dd8fb9c4d66ca0baca0969964dce187",
+      "contentSha256": "c73ec9bf20a10f78a52d85a4709aa633a010047c9b19598023e1e28a4c412dd5",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Macchiato/Macchiatoe Sky.png",
+      "size": 65356
+    },
+    {
+      "blobId": "890ddbe7b340ba0b5eb7c4bbb8538772be4ab502",
+      "contentSha256": "f645285edac6633333718744524da2dae15a8513f8bac189251da68c459976b5",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Macchiato/Macchiatoe Teal.png",
+      "size": 65339
+    },
+    {
+      "blobId": "56addd335b15fd836046233994aa23e27502e15d",
+      "contentSha256": "1b4b59bba58e8b9f33d524537423f09000e9562a0c7efec98d7d3c09f4ae3955",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Macchiato/Macchiatoe Yellow.png",
+      "size": 65254
+    },
+    {
+      "blobId": "af210671331f54afd300a0306981b7cc2e536551",
+      "contentSha256": "a21b4ad96972ea6bdc56ad849d1a5913734d67077a603b20cc2954d1aec0bf3c",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Macchiato/Macchiatoe pink.png",
+      "size": 65364
+    },
+    {
+      "blobId": "c32d6f64fa089cfe09ab10cb36f3a66aacbe2786",
+      "contentSha256": "c9026e3ea5f0a7978478e529404ab24f7c620e610fdf22e44aa9f626c0b2f7ae",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Mocha/Mocha Blue.png",
+      "size": 65333
+    },
+    {
+      "blobId": "e72e7bd8334a3b45849b3d847394dc6a3572d687",
+      "contentSha256": "c363cc8b984503a5987f4b6c5657292f23a2e7be822f152b401d2655b551eddb",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Mocha/Mocha Dark.png",
+      "size": 63507
+    },
+    {
+      "blobId": "d66aa0d0ac3d61f2cb3519f6952dd4c65e931c1e",
+      "contentSha256": "1b1c42400a74e6b70fdeb9326abf60aa0e5e352092ae790a747bf760da60bd78",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Mocha/Mocha Flamingo.png",
+      "size": 65338
+    },
+    {
+      "blobId": "b0800a3c47c99a78172f11c7e28681844143d3cb",
+      "contentSha256": "545d2cd6f0139ffc6d0c27382f97c41e801a96e04cddb241a1b598f8c8e5b80a",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Mocha/Mocha Green.png",
+      "size": 65270
+    },
+    {
+      "blobId": "39ca748d52b76abbdb27b27fe05a391e7c84539f",
+      "contentSha256": "55178474263e7bce3ed8b4eed9eafa73ad5d79b164edfc55c83697af2c0458c1",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Mocha/Mocha Grey.png",
+      "size": 65446
+    },
+    {
+      "blobId": "4909b9561204d614a2fd2721dc68aa52c2bbdf48",
+      "contentSha256": "2752989806cf93c7ae7c841b65355d4bdfd8054d8dc79a9eb0dfafa03573300b",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Mocha/Mocha Lavendar.png",
+      "size": 65360
+    },
+    {
+      "blobId": "ad8fac8b95f369cb5524609d02bfe8ab2e2a7a0e",
+      "contentSha256": "100e6cb3c372adcff0c010133c74c68a466ec514698417ef130ac29a7d79b48b",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Mocha/Mocha Light.png",
+      "size": 65411
+    },
+    {
+      "blobId": "cbae21c7f1ef804f1d3e22f2c8669ae763eec910",
+      "contentSha256": "1b221b8476180eb868f986375ee034e4705acd8be1d150aa108c6c20ca4afe51",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Mocha/Mocha Maroon.png",
+      "size": 65232
+    },
+    {
+      "blobId": "b591f544829625c939a0d6471879624d1dbfd956",
+      "contentSha256": "30dfda93d8381df9d58b2d4a6f62b6344483cf83a7b76422c2ca30af38805d25",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Mocha/Mocha Mauve.png",
+      "size": 65361
+    },
+    {
+      "blobId": "f731f358be21182d37fa9821328f367d5ae795ce",
+      "contentSha256": "94fd255e53d04056a6188186e9cb87ab7cf48468c6f4ddcbd8cfa5e4163297c3",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Mocha/Mocha Peach.png",
+      "size": 65142
+    },
+    {
+      "blobId": "d6b2441c249e167c86636ef94b0f68478ee1dcb7",
+      "contentSha256": "e2211cc8d411624f01b01f71cf4203451eb6d45a92195de860d3d2ccfc7938a6",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Mocha/Mocha Red.png",
+      "size": 65267
+    },
+    {
+      "blobId": "c70c6e047190dc78dc86c2082b3f350fecb3ac38",
+      "contentSha256": "425570e5a50ef4919bd8db6f7496bc3561bbb3f87f77ca3818672208def80718",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Mocha/Mocha Rosewater.png",
+      "size": 65341
+    },
+    {
+      "blobId": "a25e12d4552a606fceb43304a89eec658732b55f",
+      "contentSha256": "287d1b55c7d4cf9f4e74e287f16cc2f332377fe7dc0e109e8537e88f0b99f8db",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Mocha/Mocha Saphirre.png",
+      "size": 65273
+    },
+    {
+      "blobId": "cfe968ddf6b8c9e6e612515f23f1e61b3a4f0764",
+      "contentSha256": "81f349713f813f7d331bd8538ebe8a0e3594f51f49ea0dcd2e9adbed96919189",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Mocha/Mocha Sky.png",
+      "size": 65323
+    },
+    {
+      "blobId": "f0ab4b5067bd943a5ef8c829cb12d84201add06d",
+      "contentSha256": "35da918e434e47e51f694727a33650fc0fbfe2420d6385f9ffc7c533732e2aac",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Mocha/Mocha Teal.png",
+      "size": 65330
+    },
+    {
+      "blobId": "d1f286ac46e7863daebcdf9602b358734d2c779e",
+      "contentSha256": "bc1acc119ae76437f71477985bd9bade3a60946d261c4ba0830ea6168b0bcea3",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Mocha/Mocha Yellow.png",
+      "size": 65266
+    },
+    {
+      "blobId": "bb1e72fc91d6d13a6d9caf9e699f172c2c1cdc8b",
+      "contentSha256": "b53aa990aa19f60efc34e3711110c1ae14ce44d1fc8003b1851b6da0ebcbe667",
+      "duplicateGroup": null,
+      "familyId": "themes-payload",
+      "path": "themes/Catppuccin/Wallpapers/Mocha/Mocha pink.png",
+      "size": 65364
+    },
+    {
+      "blobId": "6ef68f9101ec15c93aaf889f277704174eb7b865",
+      "contentSha256": "3418e8c4b4be46b05bf7e99e5f91714449b4053f0ee41406d7ef61b30b508007",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black2-fg-blue.png",
+      "size": 61335
+    },
+    {
+      "blobId": "8d147d3df4bd463c71c5356b2addab03e5fb78de",
+      "contentSha256": "dc40e55d37623499ef4da35649732b171354a366d688e0527ee2f239e71df3bf",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black2-fg-flamingo.png",
+      "size": 61410
+    },
+    {
+      "blobId": "de3e28711ae330f8c154e62e14fc36f3a3340778",
+      "contentSha256": "26bb4c8d4783820aab38244d26b7eef3734fbca449925843c1337e43b8196511",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black2-fg-green.png",
+      "size": 61326
+    },
+    {
+      "blobId": "fddc0ffd90102385f1087fe8bd881d54907f3809",
+      "contentSha256": "c9066c4ae80a7f01c45c2c3f27da8c6fd67f7a2543865a5ffb13299e3aa0ba2f",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black2-fg-lavender.png",
+      "size": 61420
+    },
+    {
+      "blobId": "c3ea7764021936352e515c0f0103f7e97e8eb0ef",
+      "contentSha256": "741f99712a7f06e2535ec27297621951d718aaa3cd04a0b6187cc7e99a168f3f",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black2-fg-maroon.png",
+      "size": 61218
+    },
+    {
+      "blobId": "7570f69e792256d0b6eeeee82b9fcdefe0bcfd6d",
+      "contentSha256": "019bcad569943685917dfb08597a67ec12541fca307fe8ec3ddc5862069b9540",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black2-fg-mauve.png",
+      "size": 61532
+    },
+    {
+      "blobId": "c7ec6dce2b8c2dbe2ba480ee5eac61363e0912cc",
+      "contentSha256": "333b028320c6f9ef39452e6826bc43efa1cbe6ad910a0102af9fe8b5d3565d39",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black2-fg-peach.png",
+      "size": 61153
+    },
+    {
+      "blobId": "eb713c845aedbabafe11b60f42ef32f9f1f83521",
+      "contentSha256": "2247e420e481a000527bc0f803d577efb747b938d306bfa8bb46ef2231245643",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black2-fg-pink.png",
+      "size": 61541
+    },
+    {
+      "blobId": "70c03617e33acc76c11b458197c76fac9aebf9e3",
+      "contentSha256": "4e0457678f37ad65756e4791c16e4d48eb931df47f598480c13afc18eee34821",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black2-fg-red.png",
+      "size": 61020
+    },
+    {
+      "blobId": "7f7531c2dfa50a353f236bd23dbb7a4ecb952dc3",
+      "contentSha256": "f0b76278a2c8d5b457fdfd2e1df87ccbc194e91fa677e71f58e51a927532aa6e",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black2-fg-rosewater.png",
+      "size": 61535
+    },
+    {
+      "blobId": "ef5fc8e9766f0d3c7a67d15d6f2811233dc3f62e",
+      "contentSha256": "500b24dcfc3b56e728d2c4b21ebf06e66b56e10860ccf074fddadbfbbd0f2a27",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black2-fg-sky.png",
+      "size": 61312
+    },
+    {
+      "blobId": "76087a585861e44f4d81b79704b5b66a65d4aa98",
+      "contentSha256": "d6a6dd3cabad7ef9d48a5697425900d715fffb2ce4468a6374670c88900bc4d6",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black2-fg-teal.png",
+      "size": 61483
+    },
+    {
+      "blobId": "2bf4665219a64686a3841224ac9175dcb52ab2d6",
+      "contentSha256": "a0cba928f26b9d7249291619e5baf29084ea7a399aac1af2e64e778ae84048c0",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black2-fg-white.png",
+      "size": 61526
+    },
+    {
+      "blobId": "b2a0364f278121c44ca235f1a2a0cd80b85c6e78",
+      "contentSha256": "cd9f3516e97e462072e927c797f524c598a863e82cc04a4da5e52201265cd1ab",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black2-fg-yellow.png",
+      "size": 61316
+    },
+    {
+      "blobId": "42b12b57e65d6e58bc1ae7212924bb026308c23d",
+      "contentSha256": "b9449a27748595626167e1430ebc2434abad0c0cd9b45c55aa30964faf01e163",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black3-fg-blue.png",
+      "size": 61274
+    },
+    {
+      "blobId": "af7de8de8f23d7a26a54c38d8c2e7e5778fdcd36",
+      "contentSha256": "a6153ba0a956c2fff272a7ec4bf7427e1867a3ea7c9101e8469e2916594d9c49",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black3-fg-flamingo.png",
+      "size": 61400
+    },
+    {
+      "blobId": "521f9a21efc16e3b8ee6d987d6e0ee454be4d8ee",
+      "contentSha256": "c5e099d8a583ae746ad682fe50e9d8a33b05fe360bf0070a1e210e9a9af86af1",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black3-fg-green.png",
+      "size": 61085
+    },
+    {
+      "blobId": "205e8b189c9a6c2f139980779f2abdacf64b8443",
+      "contentSha256": "aca1bd2aa09635924d7dbaa3fd8c45e61032bfff6004569fa1ffa0de31148f30",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black3-fg-lavender.png",
+      "size": 61423
+    },
+    {
+      "blobId": "fe207f089a1adc78eab2d5f5e0d1acfcd3ce9be8",
+      "contentSha256": "a772253390e3719bc47d61049d4eb8cff6cb0d8dd90c3b7d561774477a5cc482",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black3-fg-maroon.png",
+      "size": 60907
+    },
+    {
+      "blobId": "a0fd169fb63daa8d920d4ef79eee38285b798055",
+      "contentSha256": "5bac681ceee8f12799dd84e88a7d58e28363bfa4249b7ed8fadf3403dfdc13ee",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black3-fg-mauve.png",
+      "size": 61460
+    },
+    {
+      "blobId": "deaf9c53f647b47370a5070a04e47b6767b58383",
+      "contentSha256": "aec6498231971535ab825ea97d392fdfc6b96a3c6df046ee2550c59c7c058ce4",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black3-fg-peach.png",
+      "size": 60940
+    },
+    {
+      "blobId": "83f1a9d8a5b08428eef5890437b40a0737ac9de4",
+      "contentSha256": "63ff0baa642f2e0fa593a65217049f1fafb304242d3b9ff7474aea8352b4c35e",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black3-fg-pink.png",
+      "size": 61554
+    },
+    {
+      "blobId": "ff98f33bfcaeb992c144dff80c52b052895be7b2",
+      "contentSha256": "f247977db683c3148f51560a948ac6eccaf0d4b33b51c07d0549a326b988bc02",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black3-fg-red.png",
+      "size": 60855
+    },
+    {
+      "blobId": "9897126967e9c468fe320b587d79856e97159bf8",
+      "contentSha256": "5446758bea22a78089c3bd83a32ff8a4efe3f36ca11ca131fbb21eafe2b5ea36",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black3-fg-rosewater.png",
+      "size": 61547
+    },
+    {
+      "blobId": "462b196ef2d122e54b78e8f8388adbbf5aea6c1f",
+      "contentSha256": "104861236165029efea0b5f47155a782a7b5f8d0edabe6d8eae9c4261598bd50",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black3-fg-sky.png",
+      "size": 61149
+    },
+    {
+      "blobId": "46c8e8d704b57b32b89859a5b887ed8bff92d7f9",
+      "contentSha256": "697576a056be7e3d5e5d713dde6b0496f8fb628105ccf8faf70808bf51dec4de",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black3-fg-teal.png",
+      "size": 61359
+    },
+    {
+      "blobId": "0bbb16ba10843adc634d7616e70ec2c3661134cc",
+      "contentSha256": "635b771391f7f9a3165c49d50da6bdc786832039e1eba4d015eb27e449ea2382",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black3-fg-white.png",
+      "size": 61488
+    },
+    {
+      "blobId": "2a493e68a1cf3bafa7a63187ee10b5f1ef1854e8",
+      "contentSha256": "fd8284334db25c2e6aa5ef0665cdf38049f3139efd457415fef113cef61c655a",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-black3-fg-yellow.png",
+      "size": 61293
+    },
+    {
+      "blobId": "c58e15f2502223ce9fce8fc26b0545d8ef73d072",
+      "contentSha256": "3923da7dfeaefbe98f9702b2237830fed048cba47298fddd7c8e2187c89da443",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-blue-fg-black2.png",
+      "size": 61085
+    },
+    {
+      "blobId": "c63679b8ad9314f62aced54e4d3be17c0fa219f2",
+      "contentSha256": "d981744b46d37a4983bbf10793984146ee0c9318afad63934966c2a032affcb1",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-flamingo-fg-black2.png",
+      "size": 61129
+    },
+    {
+      "blobId": "d45d8e661b20761aecbf38b0593104d023b6acc5",
+      "contentSha256": "632d6b14b2c80922ba769d0f64d6d34da96ce3bda3f1fa0b82282e64141ff74d",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-green-fg-black2.png",
+      "size": 61029
+    },
+    {
+      "blobId": "10457d0f9b7f9d941f212f153d5bd544ef817767",
+      "contentSha256": "71e2eae32ac9676f4606a92f5dbc0ec94e5f68bed8cecfaf06c6b6a50da40670",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-lavender-fg-black2.png",
+      "size": 61144
+    },
+    {
+      "blobId": "4141b006d918c77daf9f22373289b40c3cfe1906",
+      "contentSha256": "8daeafb9039d8475b6b134a6e2c425158df207010577edb6d9e933eb90375267",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-maroon-fg-black2.png",
+      "size": 60980
+    },
+    {
+      "blobId": "f69c3ad0ab7275cc4f4b424c1b4bf5b173d8cf99",
+      "contentSha256": "bb0618e81c96d68f32da19e0d275fc4046a0996da9d23748f8c4438e2bb7d668",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-mauve-fg-black2.png",
+      "size": 61213
+    },
+    {
+      "blobId": "b723e2ca1e690ae2b1aaf3cac7b3b67e7521e7fe",
+      "contentSha256": "8610f5ba4218ecc36e76d45353bf7f289f799f4db57f8f7b753769e213c6d316",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-peach-fg-black2.png",
+      "size": 60944
+    },
+    {
+      "blobId": "795f30bfe9e10e3c3526509068fcf94087224614",
+      "contentSha256": "e86f8d1263bb1e6591ff6b9984274cfc2e578aeb300f98135df7612aab04b8c1",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-pink-fg-black2.png",
+      "size": 61223
+    },
+    {
+      "blobId": "f6ee1f740f4affbb59c98cad69e3bfd6cc5e759b",
+      "contentSha256": "2a4b3491e8dc604668318d7b3f642b01ec91e9ee923b642ea7786515bf018d4e",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-red-fg-black2.png",
+      "size": 60842
+    },
+    {
+      "blobId": "33a5db25d23d2bcfb9545e398602d5d963179fcd",
+      "contentSha256": "022c20aa98f0e214c2fdda26c1caa1a34a93df83529ac36ebffc3224309df675",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-rosewater-fg-black2.png",
+      "size": 61275
+    },
+    {
+      "blobId": "be50311b1c1bedea60a2423100b2d9b3cce2ac86",
+      "contentSha256": "b16ef1c29e0f31f94dd110ce1668ade1b4def61bf4240f4599ae77c64dbebae0",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-rosewater-fg-black3.png",
+      "size": 61294
+    },
+    {
+      "blobId": "fb9a06e870975c9faff1d91d2da23970aeec9f56",
+      "contentSha256": "b56f18aaffcbe419ea43a16d1117d696d7a8d138880aecec0081708216b24f09",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-sky-fg-black2.png",
+      "size": 61053
+    },
+    {
+      "blobId": "cbd51f360c69994e67efe8d892d96a0307ecdd1a",
+      "contentSha256": "99b21e45ab8194983a53463f5ac6ed58dfcd4c5540515e745725148fcc576087",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-teal-fg-black2.png",
+      "size": 61235
+    },
+    {
+      "blobId": "2c414aeca05c730874b655ee92a6562fe8ea411b",
+      "contentSha256": "fad02ba55d77f7295f655364b80eda9e007950df2368f98b79364df4e40deca4",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-white-fg-black2.png",
+      "size": 61224
+    },
+    {
+      "blobId": "fc67a2b4525ac44d80d50b6fc4fcf9d571d39fe0",
+      "contentSha256": "027b59e82abe404f8776ae4b9fccf83cd58158f4c2a614e5a1d5002c161402eb",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-yellow-fg-black2.png",
+      "size": 61136
+    },
+    {
+      "blobId": "236ac41d684d4b7ab7f9482e194329aba52401f3",
+      "contentSha256": "6bc2b40f400bd726230954043d4a886d4b7cf3fbc79d65ca4316fdf389fdb134",
+      "duplicateGroup": null,
+      "familyId": "cat-wallpapers",
+      "path": "wallpapers/cat/cat-bg-yellow-fg-black3.png",
+      "size": 61043
+    },
+    {
+      "blobId": "a09a3ef0fddfcf8e5b3fd945562a41c72d4f309a",
+      "contentSha256": "4cbdc64d3d651e8fcfb64d08735903d8aa843360f70e21a3837c8f4c16d22f6d",
+      "duplicateGroup": null,
+      "familyId": "gradients",
+      "path": "wallpapers/gradients/bkg1_bkg5.png",
+      "size": 92276
+    },
+    {
+      "blobId": "08a31d209938b96bced9e630838aac77b9a391b5",
+      "contentSha256": "cad3e20d3782f428776cd9545e866ad6bff3b8c3cce5c95b312cc13269139c7f",
+      "duplicateGroup": null,
+      "familyId": "gradients",
+      "path": "wallpapers/gradients/bkg3_bkg5.png",
+      "size": 99430
+    },
+    {
+      "blobId": "ce23c72829adaab57b02f6ed35c2ea9e1e349386",
+      "contentSha256": "8e4e041a0376cf3ff6eb1fe71eac2fe937e71fe786014655e3cb3535aa0e5b8d",
+      "duplicateGroup": null,
+      "familyId": "gradients",
+      "path": "wallpapers/gradients/blue_bkg5.png",
+      "size": 178963
+    },
+    {
+      "blobId": "deef307fe38b3718137427016e99183dfa57ae1e",
+      "contentSha256": "2783aabaa4d551c349fe6d7bef2f90f70d30bb4f4cd6a028f70f33603daf474f",
+      "duplicateGroup": null,
+      "familyId": "gradients",
+      "path": "wallpapers/gradients/cyan_bkg5.png",
+      "size": 203410
+    },
+    {
+      "blobId": "13efffae354670373cb387561fdfad4a54560bd9",
+      "contentSha256": "735f723b545a476c65a06bddfb8ba4081a2d490f449f1a2befcb03051f4a536d",
+      "duplicateGroup": null,
+      "familyId": "gradients",
+      "path": "wallpapers/gradients/flamingo_bkg1.png",
+      "size": 228823
+    },
+    {
+      "blobId": "9b8ef8f1b713e789a0e8b73341f6142256889756",
+      "contentSha256": "0d492d9a4a26f08a03918f70a2489a8f1426698529d215d081ded4e489dcdcec",
+      "duplicateGroup": null,
+      "familyId": "gradients",
+      "path": "wallpapers/gradients/flamingo_bkg5.png",
+      "size": 162599
+    },
+    {
+      "blobId": "edda366cfaae5552ba748b18ba8276e97df5ea5b",
+      "contentSha256": "1c360cba402c2add1581956bd4dd03f46b640f345555d39c682b4fabb9e1a15e",
+      "duplicateGroup": null,
+      "familyId": "gradients",
+      "path": "wallpapers/gradients/flamingo_peach.png",
+      "size": 82125
+    },
+    {
+      "blobId": "984278f004fe2cd7296311b0ea6863aa4f0fe5dd",
+      "contentSha256": "65a48e3e8ca4a39da8cdef3fe0c7fd7c587b81e7bbaf5ddec43ffad9d762474a",
+      "duplicateGroup": null,
+      "familyId": "gradients",
+      "path": "wallpapers/gradients/green_bkg5.png",
+      "size": 164403
+    },
+    {
+      "blobId": "eaa3431eecd767e0436040afaf03f0c2cfc81168",
+      "contentSha256": "4c1b83eeaa9ffc13c8ad81d50dafe81f6bf06dbf52e9b2750b0503cd4b77b0ca",
+      "duplicateGroup": null,
+      "familyId": "gradients",
+      "path": "wallpapers/gradients/magenta_blue.png",
+      "size": 82493
+    },
+    {
+      "blobId": "092f2955c08baac0519c56faaa681fc0840025f9",
+      "contentSha256": "a35fb9249bb6f6fb0d66c091c76387ce131b6a6f68034fb6adb52dda8f161099",
+      "duplicateGroup": null,
+      "familyId": "gradients",
+      "path": "wallpapers/gradients/magenta_pink.png",
+      "size": 65809
+    },
+    {
+      "blobId": "27a7ea843f0e5713b54db1dcdb0a1db4254f254d",
+      "contentSha256": "15532556cd70421af84697bf8a76a334be20fb4466d654e89f7e473b0bbe68a3",
+      "duplicateGroup": null,
+      "familyId": "gradients",
+      "path": "wallpapers/gradients/peach_bkg5.png",
+      "size": 176449
+    },
+    {
+      "blobId": "74db81f12351668280cd0130e97fc1108a72a0b5",
+      "contentSha256": "5da98837d2502893bf0d0a08645578589ac507cf1f9d0ea5c8debac5fcb0bf25",
+      "duplicateGroup": null,
+      "familyId": "gradients",
+      "path": "wallpapers/gradients/red_bkg5.png",
+      "size": 143435
+    },
+    {
+      "blobId": "ae4303a75666cdf53d45781e8e7e07c441f5c2d8",
+      "contentSha256": "5a4dc7b4aa184ef0306a93a8f4aada524734a5a1bc4f1b2384203f8d493cb10f",
+      "duplicateGroup": null,
+      "familyId": "gradients",
+      "path": "wallpapers/gradients/red_peach.png",
+      "size": 84855
+    },
+    {
+      "blobId": "0163ff6d975a85785733c9f4a7ca79c33dc43f33",
+      "contentSha256": "68ef75a6f2dd9e8ecc2f36bc7ffa05d379ea345f376f20b7d4b48fc05f28221c",
+      "duplicateGroup": null,
+      "familyId": "gradients",
+      "path": "wallpapers/gradients/red_pink.png",
+      "size": 92064
+    }
+  ],
+  "method": "git-ls-tree-v1"
+}
