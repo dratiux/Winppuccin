@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/dratiux/Winppuccin">
-  <img src="https://github.com/dratiux/Winppuccin/blob/main/assets/logos/winppuccin.png?raw=true" width="120" alt="Winppuccin" />
+  <img src="https://github.com/dratiux/Winppuccin/blob/main/assets/logos/winppuccin.png?raw=true" width="100" alt="Winppuccin" />
 </a>
 
 <p>&nbsp;</p>
@@ -16,20 +16,27 @@ by default; exceptions are stated in the credit entry in
 provenance/registry.json. Inclusion or linking does not imply endorsement
 by the listed project.
 
+<p>
 [![OS](https://img.shields.io/badge/OS-Windows_10_%2F_11-1A2332?style=flat&logo=windows&logoColor=0078D6)](https://github.com/dratiux/Winppuccin)
 [![Palette](https://img.shields.io/badge/Palette-Catppuccin_Macchiato-1A2332?style=flat&logo=catppuccin&logoColor=CBA6F7)](https://github.com/catppuccin/catppuccin)
+</p>
+
+<p>
 Licence: MIT is claimed in NOTICE.md only for owner-created material listed
 there and in provenance/registry.json. Quoted material, third-party files
 and content depicted in screenshots are excluded; use the terms recorded
 in the registry for that material, and do not treat material with no
 recorded terms as MIT-licensed. The text of LICENSE is unchanged; GitHub's
 repository licence display is not changed by NOTICE.md.
+</p>
 
 [Repository](https://github.com/dratiux/Winppuccin) · [Setup](#setup) · [Wallpapers](#wallpapers)
 
 <p>&nbsp;</p>
 
-<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/d09787dd98ca6fba08af5ef2ae94a7e09f17daca/assets/palette/macchiato.png" width="400" alt="Catppuccin Macchiato Palette" />
+<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/d09787dd98ca6fba08af5ef2ae94a7e09f17daca/assets/palette/macchiato.png" width="320" alt="Catppuccin Macchiato Palette" />
+
+</div>
 
 Palette image: upstream repository `catppuccin/catppuccin`, commit
 `d09787dd98ca6fba08af5ef2ae94a7e09f17daca`, path
@@ -43,8 +50,6 @@ not claim that this PNG file is covered by the upstream MIT License, and
 the hotlink-notice position remains unresolved. Winppuccin is not affiliated
 with the Catppuccin project.
 
-</div>
-
 ---
 
 ## Overview
@@ -52,7 +57,7 @@ with the Catppuccin project.
 Winppuccin is a Windows customization project inspired by the [Catppuccin](https://github.com/catppuccin/) color palette, focused on delivering a cozy, elegant, and visually consistent desktop experience.
 
 <p align="center">
-  <img src="https://github.com/dratiux/Winppuccin/blob/main/assets/banners/banner-01.webp?raw=true" width="800" alt="Winppuccin Preview" />
+  <img src="https://github.com/dratiux/Winppuccin/blob/main/assets/banners/banner-01.webp?raw=true" width="720" alt="Winppuccin Preview" />
 </p>
 
 ## Supported Software
@@ -241,7 +246,7 @@ For a personalized Catppuccin start page:
 A collection of carefully selected wallpapers designed to complement the Catppuccin color palette and complete the Winppuccin desktop look.
 
 <p align="center">
-  <img src="https://github.com/dratiux/Winppuccin/blob/main/assets/banners/banner-02.webp?raw=true" width="800" alt="Winppuccin Wallpapers" />
+  <img src="https://github.com/dratiux/Winppuccin/blob/main/assets/banners/banner-02.webp?raw=true" width="720" alt="Winppuccin Wallpapers" />
 </p>
 
 ### Download
@@ -251,7 +256,9 @@ A collection of carefully selected wallpapers designed to complement the Catppuc
 
 ## Credits
 
-![Catppuccin logo](assets/logos/catppuccin.png)
+<p align="center">
+  <img src="assets/logos/catppuccin.png" width="120" alt="Catppuccin logo" />
+</p>
 
 Catppuccin marks belong to the Catppuccin project. Winppuccin is unofficial and not affiliated.
 
