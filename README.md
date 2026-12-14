@@ -1,54 +1,21 @@
 <div align="center">
 
 <a href="https://github.com/dratiux/Winppuccin">
-  <img src="https://github.com/dratiux/Winppuccin/blob/main/assets/logos/winppuccin.png?raw=true" width="100" alt="Winppuccin" />
+  <img src="https://github.com/dratiux/Winppuccin/blob/main/assets/logos/winppuccin.png?raw=true" width="100" alt="Winppuccin logo" />
 </a>
-
-<p>&nbsp;</p>
 
 **Winppuccin — Catppuccin-Inspired Themes for Windows**
 
-Winppuccin is an independent, unofficial index of Windows customization
-resources, maintained at github.com/dratiux/Winppuccin. Winppuccin is an independent project and is not a Dratiux project. Winppuccin is not
-affiliated with, or endorsed by, the Catppuccin project or by any upstream
-author credited in provenance/registry.json. Upstream projects are linked
-by default; exceptions are stated in the credit entry in
-provenance/registry.json. Inclusion or linking does not imply endorsement
-by the listed project.
+An independent, unofficial Windows customization project. Not a Dratiux project and not affiliated with or endorsed by Catppuccin or its upstream authors.
 
 <p>
-[![OS](https://img.shields.io/badge/OS-Windows_10_%2F_11-1A2332?style=flat&logo=windows&logoColor=0078D6)](https://github.com/dratiux/Winppuccin)
-[![Palette](https://img.shields.io/badge/Palette-Catppuccin_Macchiato-1A2332?style=flat&logo=catppuccin&logoColor=CBA6F7)](https://github.com/catppuccin/catppuccin)
+<a href="https://github.com/dratiux/Winppuccin"><img src="https://img.shields.io/badge/OS-Windows_10_%2F_11-1A2332?style=flat&logo=windows&logoColor=0078D6" alt="OS: Windows 10 / 11" /></a>
+<a href="https://github.com/catppuccin/catppuccin"><img src="https://img.shields.io/badge/Palette-Catppuccin_Macchiato-1A2332?style=flat&logo=catppuccin&logoColor=CBA6F7" alt="Palette: Catppuccin Macchiato" /></a>
 </p>
 
-<p>
-Licence: MIT is claimed in NOTICE.md only for owner-created material listed
-there and in provenance/registry.json. Quoted material, third-party files
-and content depicted in screenshots are excluded; use the terms recorded
-in the registry for that material, and do not treat material with no
-recorded terms as MIT-licensed. The text of LICENSE is unchanged; GitHub's
-repository licence display is not changed by NOTICE.md.
-</p>
-
-[Repository](https://github.com/dratiux/Winppuccin) · [Setup](#setup) · [Wallpapers](#wallpapers)
-
-<p>&nbsp;</p>
-
-<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/d09787dd98ca6fba08af5ef2ae94a7e09f17daca/assets/palette/macchiato.png" width="320" alt="Catppuccin Macchiato Palette" />
+[Repository](https://github.com/dratiux/Winppuccin) · [Setup](#setup) · [Wallpapers](#wallpapers) · [Credits](#credits)
 
 </div>
-
-Palette image: upstream repository `catppuccin/catppuccin`, commit
-`d09787dd98ca6fba08af5ef2ae94a7e09f17daca`, path
-`assets/palette/macchiato.png`. The upstream `LICENSE` file at that commit
-is the MIT License and states "Copyright (c) 2021 Catppuccin". The upstream
-README footer at that commit reads "Copyright © 2021-present Catppuccin
-Org". The holder discrepancy is unresolved; the two strings are not
-harmonised or blended, and no "Catppuccin Project" copyright holder is
-asserted. That quotation identifies the upstream licence holder; it does
-not claim that this PNG file is covered by the upstream MIT License, and
-the hotlink-notice position remains unresolved. Winppuccin is not affiliated
-with the Catppuccin project.
 
 ---
 
@@ -253,6 +220,28 @@ A collection of carefully selected wallpapers designed to complement the Catppuc
 - Gradient Wallpapers (local folder retained; not currently approved for distribution — see provenance/registry.json)
 - Cat Wallpapers (local folder retained; not currently approved for distribution — see provenance/registry.json for the upstream record)
 - [More Wallpapers](https://github.com/orangci/walls-catppuccin-mocha)
+
+## Licensing & Attribution
+
+Winppuccin contains owner-created material and third-party resources. Licensing and redistribution terms vary by item. See [NOTICE.md](NOTICE.md) for the intended owner-created MIT scope and [provenance/registry.json](provenance/registry.json) for item-level provenance, attribution, and distribution status. Upstream projects are linked by default; exceptions are identified in the relevant credit entries in provenance/registry.json, and inclusion or linking does not imply endorsement by the listed project. Quoted material, third-party files, and content depicted in screenshots are excluded from the intended owner-created MIT scope; follow the terms recorded for each item in provenance/registry.json, and do not treat material with no recorded terms as MIT-licensed. Do not assume that unverified material is approved for redistribution. The repository [LICENSE](LICENSE) text remains unchanged, and NOTICE.md does not change GitHub's repository licence display.
+
+### Catppuccin Palette Attribution
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/d09787dd98ca6fba08af5ef2ae94a7e09f17daca/assets/palette/macchiato.png" width="260" alt="Catppuccin Macchiato Palette" />
+</p>
+
+Palette image: upstream repository `catppuccin/catppuccin`, commit
+`d09787dd98ca6fba08af5ef2ae94a7e09f17daca`, path
+`assets/palette/macchiato.png`. The upstream `LICENSE` file at that commit
+is the MIT License and states "Copyright (c) 2021 Catppuccin". The upstream
+README footer at that commit reads "Copyright © 2021-present Catppuccin
+Org". The holder discrepancy is unresolved; the two strings are not
+harmonised or blended, and no "Catppuccin Project" copyright holder is
+asserted. That quotation identifies the upstream licence holder; it does
+not claim that this PNG file is covered by the upstream MIT License, and
+the hotlink-notice position remains unresolved. Winppuccin is not affiliated
+with the Catppuccin project.
 
 ## Credits
 
