@@ -8,15 +8,40 @@
 
 **Winppuccin — Catppuccin-Inspired Themes for Windows**
 
+Winppuccin is an independent, unofficial index of Windows customization
+resources, maintained at github.com/dratiux/Winppuccin. Winppuccin is an independent project and is not a Dratiux project. Winppuccin is not
+affiliated with, or endorsed by, the Catppuccin project or by any upstream
+author credited in provenance/registry.json. Upstream projects are linked
+by default; exceptions are stated in the credit entry in
+provenance/registry.json. Inclusion or linking does not imply endorsement
+by the listed project.
+
 [![OS](https://img.shields.io/badge/OS-Windows_10_%2F_11-1A2332?style=flat&logo=windows&logoColor=0078D6)](https://github.com/dratiux/Winppuccin)
 [![Palette](https://img.shields.io/badge/Palette-Catppuccin_Macchiato-1A2332?style=flat&logo=catppuccin&logoColor=CBA6F7)](https://github.com/catppuccin/catppuccin)
-[![License](https://img.shields.io/badge/License-MIT-1A2332?style=flat)](https://github.com/dratiux/Winppuccin/blob/main/LICENSE)
+Licence: MIT is claimed in NOTICE.md only for owner-created material listed
+there and in provenance/registry.json. Quoted material, third-party files
+and content depicted in screenshots are excluded; use the terms recorded
+in the registry for that material, and do not treat material with no
+recorded terms as MIT-licensed. The text of LICENSE is unchanged; GitHub's
+repository licence display is not changed by NOTICE.md.
 
 [Repository](https://github.com/dratiux/Winppuccin) · [Setup](#setup) · [Wallpapers](#wallpapers)
 
 <p>&nbsp;</p>
 
-<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/palette/macchiato.png" width="400" alt="Catppuccin Macchiato Palette" />
+<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/d09787dd98ca6fba08af5ef2ae94a7e09f17daca/assets/palette/macchiato.png" width="400" alt="Catppuccin Macchiato Palette" />
+
+Palette image: upstream repository `catppuccin/catppuccin`, commit
+`d09787dd98ca6fba08af5ef2ae94a7e09f17daca`, path
+`assets/palette/macchiato.png`. The upstream `LICENSE` file at that commit
+is the MIT License and states "Copyright (c) 2021 Catppuccin". The upstream
+README footer at that commit reads "Copyright © 2021-present Catppuccin
+Org". The holder discrepancy is unresolved; the two strings are not
+harmonised or blended, and no "Catppuccin Project" copyright holder is
+asserted. That quotation identifies the upstream licence holder; it does
+not claim that this PNG file is covered by the upstream MIT License, and
+the hotlink-notice position remains unresolved. Winppuccin is not affiliated
+with the Catppuccin project.
 
 </div>
 
@@ -55,11 +80,7 @@ Step-by-step guides and configuration files to help you apply Winppuccin themes 
 1. Download [**SecureUxTheme**](https://github.com/namazso/SecureUxTheme/releases).  
 2. Run **SecureUxTheme** as administrator.  
 3. Restart your computer when prompted.  
-4. Copy all themes from [`themes/`](themes/) into:  
-   ```
-   C:\Windows\Resources\Themes
-   ```
-5. Right-click desktop → **Personalize** → **Themes** → Apply your preferred Catppuccin theme.  
+4. The local [`themes/`](themes/) files are retained in this repository but are not currently approved for distribution.
 
 </details>
 
@@ -94,8 +115,7 @@ Step-by-step guides and configuration files to help you apply Winppuccin themes 
 <summary><strong>Rainmeter</strong></summary>
 
 1. Download & Install [**Rainmeter**](https://github.com/rainmeter/rainmeter/releases).  
-2. Run skin [`winppuccin-vis.rmskin`](rainmeter/winppuccin-vis.rmskin).  
-3. Customize widgets from Rainmeter tray icon.  
+2. The local [`winppuccin-vis.rmskin`](rainmeter/winppuccin-vis.rmskin) file is retained in this repository but is not currently approved for distribution.
 
 </details>
 
@@ -108,32 +128,14 @@ Step-by-step guides and configuration files to help you apply Winppuccin themes 
    C:\Program Files\7tsp
    ```
 3. Rename `7tsp GUI v0.6(2019).ee` → `7tsp GUI v0.6(2019).exe`.  
-4. Run the program and load icon pack from [`7tsp/`](7tsp).  
-5. Click **Start Patching** → Restart when prompted.  
+4. The local [`7tsp/`](7tsp) icon packs are retained in this repository but are not currently approved for distribution.
 
 </details>
 
 <details>
 <summary><strong>Cursor Themes</strong></summary>
 
-### 1. Choose Your Cursor Theme
-
-Browse the [`cursors/`](cursors/) folder and pick your favorite variant, such as:
-
-- `qogir-catppuccin-macchiato`  
-- `qogir-catppuccin-peach`  
-- `capitaine-white`  
-- `capitaine`  
-…and more.
-
-### 2. Install the Cursor
-
-1. Open the folder of your chosen cursor theme.  
-2. Right-click on the file named `install.inf`.  
-3. Select **Install** from the context menu.  
-4. Open **Settings → Personalization → Themes → Mouse Cursor**.  
-5. In the **Pointers** tab, choose your new cursor scheme from the dropdown.  
-6. Click **Apply** and enjoy your new look!
+The local cursor folders under [`cursors/`](cursors/) (including the Qogir and Capitaine variants) are retained in this repository but are not currently approved for distribution.
 
 </details>
 
@@ -141,14 +143,7 @@ Browse the [`cursors/`](cursors/) folder and pick your favorite variant, such as
 <summary><strong>StartIsBack</strong></summary>
 
 1. Download & Install [**StartIsBack**](https://www.startisback.com/).  
-2. Copy [`startisback/Orbs`](startisback/Orbs) & [`startisback/Styles`](startisback/Styles) into:  
-   ```
-   %USERPROFILE%\AppData\Local\StartIsBack
-   ```
-3. Open **StartIsBack** → Select Catppuccin style → Import orb icon:  
-   ```
-   %USERPROFILE%\AppData\Local\StartIsBack\Orbs\StartIsBack-Winppuccin.png
-   ```
+2. The local [`startisback/Orbs`](startisback/Orbs) and [`startisback/Styles`](startisback/Styles) files are retained in this repository but are not currently approved for distribution.
 
 </details>
 
@@ -156,12 +151,7 @@ Browse the [`cursors/`](cursors/) folder and pick your favorite variant, such as
 <summary><strong>Nilesoft Shell</strong></summary>
 
 1. Download & Install [**Nilesoft Shell**](https://nilesoft.org/download/shell).  
-2. Copy the file [`nilesoft-shell/theme.nss`](nilesoft-shell/theme.nss) into:  
-   ```
-   C:\Program Files\Nilesoft Shell\imports\
-   ```
-3. Open **Nilesoft Shell**.  
-4. Click **Restart Explorer** to apply the Catppuccin context menu styling.
+2. The local [`nilesoft-shell/theme.nss`](nilesoft-shell/theme.nss) file is retained in this repository but is not currently approved for distribution.
 
 </details>
 
@@ -195,11 +185,7 @@ Browse the [`cursors/`](cursors/) folder and pick your favorite variant, such as
 <summary><strong>Flow Launcher</strong></summary>
 
 1. Download [**Flow Launcher**](https://github.com/Flow-Launcher/Flow.Launcher/releases).  
-2. Copy the contents of the [`flow-launcher/`](flow-launcher/) folder (including `Settings` and `Themes`) into:  
-   ```
-   %APPDATA%\FlowLauncher\
-   ```
-3. Restart **Flow Launcher** to apply the Catppuccin theme.  
+2. The local [`flow-launcher/`](flow-launcher/) files (including `Settings` and `Themes`) are retained in this repository but are not currently approved for distribution.
 
 </details>
 
@@ -259,13 +245,21 @@ A collection of carefully selected wallpapers designed to complement the Catppuc
 </p>
 
 ### Download
-- [Gradient Wallpapers](./wallpapers/gradients)
-- [Cat Wallpapers](./wallpapers/cat)
+- Gradient Wallpapers (local folder retained; not currently approved for distribution — see provenance/registry.json)
+- Cat Wallpapers (local folder retained; not currently approved for distribution — see provenance/registry.json for the upstream record)
 - [More Wallpapers](https://github.com/orangci/walls-catppuccin-mocha)
 
+## Credits
+
+![Catppuccin logo](assets/logos/catppuccin.png)
+
+Catppuccin marks belong to the Catppuccin project. Winppuccin is unofficial and not affiliated.
+
+Third-party credit and licence records are listed in NOTICE.md and
+provenance/registry.json, under the terms recorded there where available.
 
 ---
 
 <p align="center">
-  © 2026 <a href="https://github.com/dratiux">Abdullah K.</a> • Released under the MIT License
+  © 2026 Abdullah K. for the material listed as owner-created in NOTICE.md • Third-party material will be credited in the prospective provenance/registry.json, under the terms recorded there where available.
 </p>
