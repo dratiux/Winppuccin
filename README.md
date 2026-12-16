@@ -8,6 +8,10 @@
 
 An independent, unofficial Windows customization project. Not a Dratiux project and not affiliated with or endorsed by Catppuccin or its upstream authors.
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/d09787dd98ca6fba08af5ef2ae94a7e09f17daca/assets/palette/macchiato.png" width="260" alt="Catppuccin Macchiato Palette" />
+</p>
+
 <p>
 <a href="https://github.com/dratiux/Winppuccin"><img src="https://img.shields.io/badge/OS-Windows_10_%2F_11-1A2332?style=flat&logo=windows&logoColor=0078D6" alt="OS: Windows 10 / 11" /></a>
 <a href="https://github.com/catppuccin/catppuccin"><img src="https://img.shields.io/badge/Palette-Catppuccin_Macchiato-1A2332?style=flat&logo=catppuccin&logoColor=CBA6F7" alt="Palette: Catppuccin Macchiato" /></a>
@@ -226,10 +230,6 @@ A collection of carefully selected wallpapers designed to complement the Catppuc
 Winppuccin contains owner-created material and third-party resources. Licensing and redistribution terms vary by item. See [NOTICE.md](NOTICE.md) for the intended owner-created MIT scope and [provenance/registry.json](provenance/registry.json) for item-level provenance, attribution, and distribution status. Upstream projects are linked by default; exceptions are identified in the relevant credit entries in provenance/registry.json, and inclusion or linking does not imply endorsement by the listed project. Quoted material, third-party files, and content depicted in screenshots are excluded from the intended owner-created MIT scope; follow the terms recorded for each item in provenance/registry.json, and do not treat material with no recorded terms as MIT-licensed. Do not assume that unverified material is approved for redistribution. The repository [LICENSE](LICENSE) text remains unchanged, and NOTICE.md does not change GitHub's repository licence display.
 
 ### Catppuccin Palette Attribution
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/d09787dd98ca6fba08af5ef2ae94a7e09f17daca/assets/palette/macchiato.png" width="260" alt="Catppuccin Macchiato Palette" />
-</p>
 
 Palette image: upstream repository `catppuccin/catppuccin`, commit
 `d09787dd98ca6fba08af5ef2ae94a7e09f17daca`, path
